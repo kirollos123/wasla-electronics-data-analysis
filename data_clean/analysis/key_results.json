@@ -1,0 +1,36 @@
+{
+  "headline": {
+    "2025": {
+      "NetRevenue": 61940641.0,
+      "ProductCost": 53590694,
+      "Shipping": 320515,
+      "Handling": 359162,
+      "GrossProfit": 8349947.0,
+      "Profit": 7670270.0,
+      "GrossMargin": 0.1348,
+      "ProfitMargin": 0.1238
+    },
+    "2026": {
+      "NetRevenue": 80967257.1,
+      "ProductCost": 71901850,
+      "Shipping": 587125,
+      "Handling": 797269,
+      "GrossProfit": 9065407.1,
+      "Profit": 7681013.1,
+      "GrossMargin": 0.112,
+      "ProfitMargin": 0.0949
+    }
+  },
+  "gm_bridge": {
+    "gm2025": 0.1348056278590982,
+    "gm2026": 0.11196386569948413,
+    "mix_effect": 0.0003991228544461679,
+    "rate_effect": -0.023240885014060228
+  },
+  "products_with_price_change": 275,
+  "customers_any_order": 19170,
+  "customers_completed": 18856,
+  "repeat_rate": 0.2618153364632238,
+  "median_recency": 292.0,
+  "champions": 649
+}

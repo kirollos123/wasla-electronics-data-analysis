@@ -1,0 +1,143 @@
+Results of Wasla_Phase2_Analysis.sql, run on SQL Server (Docker, mssql/server 2025) against WaslaDB loaded by the package script. Pipe-separated.
+OrderYear|NetRevenue|ProductCost|Shipping|Handling|Profit|ProfitMargin
+---------|----------|-----------|--------|--------|------|------------
+2025|25452661.50|22265614|320515|188618|2677914.50|.1052
+2026|41060104.70|36836941|587125|518411|3117627.70|.0759
+
+(2 rows affected)
+Category|NetRevenue2026|RevenueShare2026|GrossMargin2026|GrossMargin2025
+--------|--------------|----------------|---------------|---------------
+Smartphones and Tablets|13142572.90|.3201|.0484|.0814
+Laptops and Computers|12745496.70|.3104|.0586|.0903
+TVs and Home Entertainment|7890774.00|.1922|.1107|.1344
+Audio and Wearables|3338608.10|.0813|.1570|.1729
+Smart Home and Security|2516352.20|.0613|.2717|.2816
+Power and Accessories|1426300.80|.0347|.5321|.5399
+
+(6 rows affected)
+OrderYear|OrderType|Orders|OrderShare|NetRevenue|DiscountGiven|Profit|ProfitMargin
+---------|---------|------|----------|----------|-------------|------|------------
+2025|Coupon|1126|.2407|6170940.50|568209.50|356214.50|.0577
+2025|No coupon|3552|.7593|19281721.00|383729.00|2321700.00|.1204
+2026|Coupon|2559|.3090|13946537.50|1444152.50|367881.50|.0264
+2026|No coupon|5722|.6910|27113567.20|849012.80|2749746.20|.1014
+
+(4 rows affected)
+DeliveryCity|Orders2025|ShipPerOrder2025|Orders2026|ShipPerOrder2026
+------------|----------|----------------|----------|----------------
+Mansoura|728|102.7|1252|106.5
+Assiut|580|102.5|1127|106.4
+Cairo|1712|55.0|3015|56.8
+Alexandria|950|55.8|1573|56.6
+Giza|708|55.2|1314|56.0
+
+(5 rows affected)
+Category|ReturnRate2025|ReturnRate2026|ReturnedLines2026
+--------|--------------|--------------|-----------------
+Power and Accessories|.0902|.1241|649
+TVs and Home Entertainment|.0710|.0899|56
+Smartphones and Tablets|.0453|.0766|119
+Laptops and Computers|.0600|.0564|47
+Audio and Wearables|.0423|.0447|116
+Smart Home and Security|.0476|.0423|71
+
+(6 rows affected)
+Grp|MonthStart|PriceIndex|CostIndex|CostShareOfPrice|DiscountRate
+---|----------|----------|---------|----------------|------------
+All products|2025-01-01|1.000|1.000|.8436|.0386
+All products|2025-02-01|1.139|1.140|.8441|.0359
+All products|2025-03-01|.998|.993|.8392|.0327
+All products|2025-04-01|1.136|1.136|.8438|.0359
+All products|2025-05-01|1.130|1.136|.8482|.0391
+All products|2025-06-01|.948|.944|.8398|.0331
+All products|2025-07-01|1.058|1.060|.8453|.0345
+All products|2025-08-01|1.094|1.088|.8384|.0210
+All products|2025-09-01|.986|.986|.8437|.0337
+All products|2025-10-01|1.138|1.144|.8477|.0311
+All products|2025-11-01|1.033|1.029|.8406|.0551
+All products|2025-12-01|.925|.917|.8358|.0372
+All products|2026-01-01|.889|.878|.8336|.0472
+All products|2026-02-01|.995|.993|.8414|.0487
+All products|2026-03-01|.967|.987|.8604|.0540
+All products|2026-04-01|.922|.922|.8440|.0483
+All products|2026-05-01|.990|.989|.8431|.0549
+All products|2026-06-01|1.167|1.180|.8534|.0503
+All products|2026-07-01|.965|.966|.8448|.0392
+All products|2026-08-01|.938|.957|.8604|.0460
+All products|2026-09-01|.940|.945|.8485|.0547
+All products|2026-10-01|1.039|1.050|.8523|.0551
+All products|2026-11-01|1.130|1.144|.8538|.0696
+Laptops and Computers|2025-01-01|1.000|1.000|.8761|.0523
+Laptops and Computers|2025-02-01|.997|.997|.8761|.0452
+Laptops and Computers|2025-03-01|1.049|1.048|.8761|.0206
+Laptops and Computers|2025-04-01|.985|.985|.8761|.0452
+Laptops and Computers|2025-05-01|1.007|1.007|.8761|.0377
+Laptops and Computers|2025-06-01|1.089|1.089|.8761|.0399
+Laptops and Computers|2025-07-01|.954|.954|.8761|.0361
+Laptops and Computers|2025-08-01|1.045|1.045|.8761|.0143
+Laptops and Computers|2025-09-01|.871|.871|.8761|.0334
+Laptops and Computers|2025-10-01|1.011|1.011|.8761|.0303
+Laptops and Computers|2025-11-01|.995|.995|.8761|.0554
+Laptops and Computers|2025-12-01|.923|.923|.8761|.0403
+Laptops and Computers|2026-01-01|.933|.933|.8761|.0530
+Laptops and Computers|2026-02-01|.960|.960|.8761|.0466
+Laptops and Computers|2026-03-01|.995|1.021|.8998|.0599
+Laptops and Computers|2026-04-01|1.095|1.105|.8835|.0478
+Laptops and Computers|2026-05-01|1.023|1.032|.8838|.0613
+Laptops and Computers|2026-06-01|.958|.967|.8843|.0507
+Laptops and Computers|2026-07-01|1.053|1.063|.8846|.0392
+Laptops and Computers|2026-08-01|.968|1.001|.9055|.0587
+Laptops and Computers|2026-09-01|1.067|1.083|.8888|.0640
+Laptops and Computers|2026-10-01|.989|1.003|.8888|.0535
+Laptops and Computers|2026-11-01|1.048|1.064|.8888|.0747
+Smartphones and Tablets|2025-01-01|1.000|1.000|.8847|.0436
+Smartphones and Tablets|2025-02-01|1.015|1.015|.8847|.0351
+Smartphones and Tablets|2025-03-01|1.102|1.102|.8847|.0414
+Smartphones and Tablets|2025-04-01|1.207|1.207|.8847|.0353
+Smartphones and Tablets|2025-05-01|.961|.961|.8847|.0409
+Smartphones and Tablets|2025-06-01|.875|.875|.8847|.0233
+Smartphones and Tablets|2025-07-01|.924|.924|.8847|.0354
+Smartphones and Tablets|2025-08-01|1.059|1.059|.8847|.0291
+Smartphones and Tablets|2025-09-01|1.161|1.161|.8847|.0368
+Smartphones and Tablets|2025-10-01|1.163|1.163|.8847|.0332
+Smartphones and Tablets|2025-11-01|1.001|1.001|.8847|.0490
+Smartphones and Tablets|2025-12-01|1.010|1.010|.8847|.0294
+Smartphones and Tablets|2026-01-01|.875|.875|.8847|.0519
+Smartphones and Tablets|2026-02-01|.977|.977|.8847|.0556
+Smartphones and Tablets|2026-03-01|.983|1.010|.9086|.0540
+Smartphones and Tablets|2026-04-01|.896|.903|.8923|.0568
+Smartphones and Tablets|2026-05-01|.925|.933|.8926|.0474
+Smartphones and Tablets|2026-06-01|1.116|1.126|.8930|.0624
+Smartphones and Tablets|2026-07-01|1.061|1.071|.8933|.0405
+Smartphones and Tablets|2026-08-01|.901|.931|.9143|.0503
+Smartphones and Tablets|2026-09-01|1.039|1.054|.8975|.0571
+Smartphones and Tablets|2026-10-01|1.119|1.135|.8975|.0612
+Smartphones and Tablets|2026-11-01|1.084|1.100|.8975|.0768
+
+(69 rows affected)
+OrderYear|Payment|Orders|RevenueShare|ProfitMargin
+---------|-------|------|------------|------------
+2025|Installments|509|.2612|.0548
+2025|Card|1672|.2727|.1192
+2025|Cash|1678|.3165|.1242
+2025|Wallet|819|.1495|.1276
+2026|Installments|1382|.4186|.0333
+2026|Card|2647|.2294|.1028
+2026|Cash|2919|.2459|.1065
+2026|Wallet|1333|.1061|.1152
+
+(8 rows affected)
+OrderYear|DeliveryCity|Orders|NetRevenue|Profit|ProfitMargin
+---------|------------|------|----------|------|------------
+2025|Alexandria|950|5568039.50|626049.50|.1124
+2026|Alexandria|1573|7760349.80|626280.80|.0807
+2025|Assiut|580|3312400.00|329399.00|.0994
+2026|Assiut|1127|5383507.70|409562.70|.0761
+2025|Cairo|1712|8639416.50|935596.50|.1083
+2026|Cairo|3015|14768026.90|1162969.90|.0787
+2025|Giza|708|4185068.00|437776.00|.1046
+2026|Giza|1314|6953522.30|520594.30|.0749
+2025|Mansoura|728|3747737.50|349093.50|.0931
+2026|Mansoura|1252|6194698.00|398220.00|.0643
+
+(10 rows affected)

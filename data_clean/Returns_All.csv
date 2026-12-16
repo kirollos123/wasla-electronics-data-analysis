@@ -1,0 +1,3162 @@
+OrderID,ProductID,Quantity,ReturnDate,Reason,HandlingCost,SourceSystem
+WS-000025,P293,3,2025-01-10,Changed mind,140,Online
+WS-000155,P243,2,2025-01-10,Defective,345,Online
+WS-000150,P057,1,2025-01-12,Changed mind,100,Online
+WS-000052,P171,2,2025-01-13,Changed mind,140,Online
+WS-000124,P026,1,2025-01-13,Changed mind,135,Online
+WS-000241,P005,1,2025-01-15,Defective,847,Online
+WS-000176,P256,1,2025-01-20,Wrong model,102,Online
+WS-000107,P258,1,2025-01-20,Wrong model,138,Online
+WS-000126,P290,3,2025-01-20,Changed mind,135,Online
+WS-000365,P195,1,2025-01-21,Changed mind,95,Online
+WS-000423,P210,1,2025-01-22,Changed mind,90,Online
+WS-000152,P296,1,2025-01-22,Wrong model,104,Online
+WS-000185,P222,2,2025-01-23,Defective,345,Online
+WS-000467,P243,1,2025-01-23,Defective,215,Online
+WS-000323,P261,1,2025-01-25,Wrong model,97,Online
+WS-000393,P274,3,2025-01-26,Wrong model,105,Online
+WS-000623,P040,1,2025-01-28,Defective,723,Online
+WS-000553,P254,2,2025-01-28,Wrong model,111,Online
+WS-000266,P298,1,2025-01-29,Wrong model,103,Online
+WS-000357,P202,1,2025-01-29,Defective,263,Online
+WS-000625,P290,1,2025-01-30,Wrong model,116,Online
+WS-000511,P282,3,2025-01-31,Changed mind,95,Online
+WS-000330,P278,3,2025-02-01,Changed mind,135,Online
+WS-000502,P064,1,2025-02-01,Defective,1887,Online
+WS-000750,P094,1,2025-02-02,Defective,2425,Online
+WS-000344,P256,1,2025-02-02,Wrong model,137,Online
+WS-000576,P275,1,2025-02-03,Changed mind,95,Online
+WS-000820,P066,1,2025-02-06,Changed mind,135,Online
+WS-000524,P039,1,2025-02-07,Changed mind,95,Online
+WS-000672,P054,1,2025-02-09,Defective,811,Online
+WS-000628,P293,1,2025-02-09,Changed mind,95,Online
+WS-000831,P076,1,2025-02-11,Changed mind,140,Online
+WS-000990,P274,1,2025-02-11,Changed mind,145,Online
+WS-000550,P254,1,2025-02-12,Wrong model,103,Online
+WS-000741,P289,2,2025-02-12,Wrong model,102,Online
+WS-000907,P234,1,2025-02-15,Changed mind,130,Online
+WS-000702,P258,1,2025-02-15,Wrong model,93,Online
+WS-000837,P290,3,2025-02-16,Changed mind,100,Online
+WS-001187,P243,1,2025-02-18,Changed mind,95,Online
+WS-001083,P184,1,2025-02-18,Changed mind,95,Online
+WS-000784,P027,1,2025-02-19,Defective,665,Online
+WS-001117,P271,1,2025-02-20,Wrong model,137,Online
+WS-001179,P257,1,2025-02-20,Changed mind,90,Online
+WS-001113,P290,3,2025-02-21,Changed mind,95,Online
+WS-000890,P278,1,2025-02-21,Changed mind,95,Online
+WS-000935,P274,2,2025-02-24,Changed mind,100,Online
+WS-001077,P060,1,2025-02-25,Changed mind,95,Online
+WS-000923,P285,1,2025-02-25,Changed mind,100,Online
+WS-001361,P276,1,2025-02-25,Wrong model,97,Online
+WS-001268,P292,1,2025-02-26,Changed mind,140,Online
+WS-001187,P224,1,2025-02-27,Changed mind,95,Online
+WS-001294,P091,1,2025-02-28,Defective,6485,Online
+WS-001490,P255,1,2025-03-01,Changed mind,95,Online
+WS-001452,P243,1,2025-03-02,Defective,255,Online
+WS-001562,P279,1,2025-03-02,Changed mind,130,Online
+WS-001389,P210,1,2025-03-02,Changed mind,95,Online
+WS-001221,P225,1,2025-03-03,Changed mind,90,Online
+WS-001594,P184,1,2025-03-04,Changed mind,95,Online
+WS-001263,P297,1,2025-03-04,Changed mind,95,Online
+WS-001409,P281,1,2025-03-05,Wrong model,104,Online
+WS-001672,P275,2,2025-03-09,Changed mind,95,Online
+WS-001315,P049,1,2025-03-09,Changed mind,95,Online
+WS-001526,P172,1,2025-03-10,Changed mind,95,Online
+WS-001696,P120,1,2025-03-11,Damaged,4404,Online
+WS-001486,P225,1,2025-03-11,Defective,213,Online
+WS-001818,P255,1,2025-03-13,Wrong model,96,Online
+WS-001489,P277,2,2025-03-13,Changed mind,90,Online
+WS-001475,P121,1,2025-03-13,Changed mind,235,Online
+WS-001751,P275,1,2025-03-14,Changed mind,90,Online
+WS-001936,P272,1,2025-03-14,Wrong model,102,Online
+WS-001700,P234,1,2025-03-14,Defective,190,Online
+WS-001783,P261,2,2025-03-15,Changed mind,100,Online
+WS-001451,P179,1,2025-03-15,Changed mind,95,Online
+WS-001501,P213,1,2025-03-15,Defective,197,Online
+WS-001815,P075,1,2025-03-16,Changed mind,95,Online
+WS-001568,P206,1,2025-03-17,Defective,248,Online
+WS-001626,P197,1,2025-03-17,Changed mind,100,Online
+WS-002000,P168,1,2025-03-17,Changed mind,95,Online
+WS-001903,P185,1,2025-03-18,Defective,640,Online
+WS-001720,P069,1,2025-03-19,Changed mind,95,Online
+WS-001863,P039,2,2025-03-20,Changed mind,100,Online
+WS-001773,P210,1,2025-03-23,Defective,234,Online
+WS-002178,P168,1,2025-03-23,Changed mind,135,Online
+WS-002125,P092,1,2025-03-23,Changed mind,90,Online
+WS-001723,P239,1,2025-03-24,Changed mind,95,Online
+WS-001785,P152,1,2025-03-25,Changed mind,95,Online
+WS-002266,P268,1,2025-03-26,Wrong model,140,Online
+WS-001913,P274,1,2025-03-26,Wrong model,103,Online
+WS-002121,P290,2,2025-03-29,Wrong model,122,Online
+WS-002270,P290,2,2025-03-31,Wrong model,162,Online
+WS-002393,P268,1,2025-03-31,Wrong model,94,Online
+WS-001938,P036,1,2025-03-31,Defective,2183,Online
+WS-002589,P252,3,2025-04-01,Defective,127,Online
+WS-002007,P196,1,2025-04-01,Changed mind,95,Online
+WS-002141,P282,1,2025-04-01,Wrong model,97,Online
+WS-002396,P064,1,2025-04-01,Changed mind,100,Online
+WS-002112,P257,3,2025-04-02,Changed mind,145,Online
+WS-002378,P061,1,2025-04-03,Defective,7135,Online
+WS-002649,P195,1,2025-04-03,Changed mind,95,Online
+WS-002626,P290,2,2025-04-03,Changed mind,95,Online
+WS-002724,P171,1,2025-04-08,Changed mind,90,Online
+WS-002301,P075,1,2025-04-08,Defective,6493,Online
+WS-002691,P298,2,2025-04-08,Changed mind,95,Online
+WS-002687,P297,1,2025-04-09,Wrong model,92,Online
+WS-002723,P290,1,2025-04-10,Changed mind,95,Online
+WS-002853,P270,1,2025-04-11,Defective,113,Online
+WS-002870,P297,1,2025-04-11,Wrong model,102,Online
+WS-002696,P147,1,2025-04-11,Changed mind,100,Online
+WS-002579,P275,2,2025-04-11,Wrong model,92,Online
+WS-002712,P260,1,2025-04-13,Wrong model,92,Online
+WS-002878,P022,1,2025-04-13,Changed mind,95,Online
+WS-002574,P257,3,2025-04-13,Wrong model,100,Online
+WS-003001,P278,1,2025-04-14,Wrong model,103,Online
+WS-002915,P264,3,2025-04-14,Wrong model,112,Online
+WS-002948,P291,2,2025-04-15,Wrong model,144,Online
+WS-002978,P060,1,2025-04-16,Defective,2087,Online
+WS-002935,P296,1,2025-04-16,Changed mind,100,Online
+WS-003009,P183,1,2025-04-16,Defective,199,Online
+WS-003121,P291,1,2025-04-16,Wrong model,94,Online
+WS-002581,P289,3,2025-04-16,Changed mind,145,Online
+WS-002779,P047,1,2025-04-17,Defective,1150,Online
+WS-003163,P288,1,2025-04-19,Wrong model,147,Online
+WS-003187,P270,2,2025-04-19,Defective,127,Online
+WS-003095,P169,1,2025-04-20,Changed mind,145,Online
+WS-002976,P276,2,2025-04-20,Wrong model,100,Online
+WS-003006,P043,1,2025-04-20,Defective,4833,Online
+WS-003147,P221,1,2025-04-21,Defective,159,Online
+WS-003273,P251,1,2025-04-22,Wrong model,144,Online
+WS-003191,P161,1,2025-04-22,Changed mind,90,Online
+WS-002949,P244,1,2025-04-22,Defective,211,Online
+WS-002828,P166,1,2025-04-22,Changed mind,95,Online
+WS-002893,P245,1,2025-04-22,Changed mind,100,Online
+WS-003249,P261,1,2025-04-23,Wrong model,142,Online
+WS-003229,P169,1,2025-04-23,Changed mind,90,Online
+WS-002931,P204,1,2025-04-23,Changed mind,95,Online
+WS-003370,P108,1,2025-04-24,Damaged,14560,Online
+WS-003377,P259,1,2025-04-24,Changed mind,95,Online
+WS-003244,P155,1,2025-04-26,Changed mind,95,Online
+WS-002961,P260,1,2025-04-26,Changed mind,95,Online
+WS-002958,P199,1,2025-04-26,Changed mind,90,Online
+WS-003330,P277,3,2025-04-26,Wrong model,98,Online
+WS-003362,P237,1,2025-04-27,Changed mind,95,Online
+WS-002948,P290,3,2025-04-27,Changed mind,135,Online
+WS-003198,P090,1,2025-04-28,Defective,2891,Online
+WS-003360,P278,1,2025-04-29,Wrong model,98,Online
+WS-003398,P275,1,2025-04-30,Defective,94,Online
+WS-003216,P001,1,2025-04-30,Defective,7460,Online
+WS-003084,P200,2,2025-04-30,Changed mind,90,Online
+WS-003236,P008,1,2025-04-30,Changed mind,90,Online
+WS-003121,P300,3,2025-05-02,Wrong model,97,Online
+WS-003638,P289,1,2025-05-03,Wrong model,91,Online
+WS-003420,P282,1,2025-05-03,Changed mind,135,Online
+WS-003420,P294,1,2025-05-03,Changed mind,135,Online
+WS-003321,P295,1,2025-05-06,Wrong model,102,Online
+WS-003405,P279,1,2025-05-06,Wrong model,142,Online
+WS-003241,P278,1,2025-05-06,Changed mind,95,Online
+WS-003716,P289,2,2025-05-06,Changed mind,100,Online
+WS-003252,P049,1,2025-05-07,Defective,1346,Online
+WS-003810,P170,1,2025-05-08,Changed mind,100,Online
+WS-003606,P240,1,2025-05-09,Changed mind,130,Online
+WS-003732,P279,3,2025-05-09,Changed mind,95,Online
+WS-003795,P279,2,2025-05-09,Changed mind,145,Online
+WS-003554,P010,1,2025-05-09,Defective,2754,Online
+WS-003396,P151,1,2025-05-09,Changed mind,95,Online
+WS-003488,P238,1,2025-05-11,Changed mind,100,Online
+WS-003579,P163,1,2025-05-12,Changed mind,95,Online
+WS-003852,P232,1,2025-05-12,Defective,307,Online
+WS-003940,P290,1,2025-05-12,Defective,163,Online
+WS-003662,P026,1,2025-05-13,Changed mind,95,Online
+WS-003756,P298,1,2025-05-14,Changed mind,95,Online
+WS-004038,P076,1,2025-05-15,Changed mind,90,Online
+WS-003849,P086,1,2025-05-16,Changed mind,100,Online
+WS-003569,P265,1,2025-05-17,Wrong model,101,Online
+WS-003856,P292,1,2025-05-18,Changed mind,95,Online
+WS-003989,P118,1,2025-05-18,Damaged,9054,Online
+WS-003738,P175,1,2025-05-20,Changed mind,95,Online
+WS-003946,P166,1,2025-05-20,Changed mind,95,Online
+WS-004277,P272,2,2025-05-21,Wrong model,94,Online
+WS-004109,P289,1,2025-05-21,Changed mind,130,Online
+WS-004220,P178,1,2025-05-23,Defective,220,Online
+WS-004233,P295,1,2025-05-24,Wrong model,97,Online
+WS-003808,P030,1,2025-05-24,Defective,1432,Online
+WS-004177,P273,1,2025-05-25,Wrong model,91,Online
+WS-004027,P292,1,2025-05-26,Wrong model,97,Online
+WS-004173,P278,2,2025-05-27,Changed mind,145,Online
+WS-004263,P030,1,2025-05-27,Defective,1427,Online
+WS-004442,P280,2,2025-05-27,Wrong model,102,Online
+WS-004146,P009,1,2025-05-29,Defective,1268,Online
+WS-004207,P293,1,2025-05-30,Changed mind,130,Online
+WS-004033,P290,2,2025-05-30,Changed mind,95,Online
+WS-004463,P162,1,2025-05-31,Changed mind,145,Online
+WS-004347,P290,1,2025-06-01,Defective,158,Online
+WS-004417,P183,1,2025-06-02,Changed mind,145,Online
+WS-004192,P290,1,2025-06-04,Wrong model,161,Online
+WS-004375,P163,1,2025-06-04,Defective,170,Online
+WS-004357,P300,2,2025-06-06,Wrong model,104,Online
+WS-004501,P057,1,2025-06-07,Defective,2916,Online
+WS-004488,P264,3,2025-06-10,Changed mind,140,Online
+WS-004548,P297,1,2025-06-11,Wrong model,152,Online
+WS-004391,P092,1,2025-06-11,Defective,1860,Online
+WS-004697,P084,1,2025-06-12,Defective,1970,Online
+WS-004759,P287,2,2025-06-13,Changed mind,135,Online
+WS-004632,P150,1,2025-06-13,Changed mind,145,Online
+WS-004836,P221,1,2025-06-14,Defective,204,Online
+WS-004736,P289,1,2025-06-14,Defective,149,Online
+WS-004573,P268,2,2025-06-15,Wrong model,154,Online
+WS-004898,P282,1,2025-06-16,Wrong model,147,Online
+WS-004961,P290,2,2025-06-19,Wrong model,167,Online
+WS-005051,P292,2,2025-06-20,Wrong model,104,Online
+WS-004668,P234,1,2025-06-20,Changed mind,130,Online
+WS-004924,P227,1,2025-06-20,Changed mind,100,Online
+WS-005191,P022,2,2025-06-21,Defective,1674,Online
+WS-005223,P273,3,2025-06-21,Wrong model,98,Online
+WS-004981,P114,1,2025-06-22,Defective,3302,Online
+WS-005026,P285,1,2025-06-22,Wrong model,137,Online
+WS-005027,P255,2,2025-06-23,Wrong model,106,Online
+WS-005032,P272,3,2025-06-23,Wrong model,97,Online
+WS-005246,P169,1,2025-06-23,Changed mind,95,Online
+WS-005245,P169,1,2025-06-24,Changed mind,100,Online
+WS-004873,P171,1,2025-06-24,Changed mind,135,Online
+WS-005429,P082,1,2025-06-26,Changed mind,135,Online
+WS-004991,P255,1,2025-06-27,Wrong model,101,Online
+WS-005031,P138,1,2025-06-27,Changed mind,230,Online
+WS-004959,P071,1,2025-06-28,Defective,1812,Online
+WS-005588,P159,2,2025-07-02,Defective,303,Online
+WS-005169,P279,1,2025-07-02,Changed mind,100,Online
+WS-005188,P167,1,2025-07-02,Changed mind,100,Online
+WS-005229,P171,1,2025-07-02,Changed mind,100,Online
+WS-005047,P074,1,2025-07-02,Changed mind,145,Online
+WS-005134,P298,3,2025-07-04,Wrong model,105,Online
+WS-005182,P255,1,2025-07-05,Wrong model,101,Online
+WS-005724,P262,1,2025-07-08,Wrong model,97,Online
+WS-005271,P278,1,2025-07-08,Changed mind,135,Online
+WS-005720,P260,1,2025-07-09,Wrong model,97,Online
+WS-005352,P289,2,2025-07-11,Changed mind,95,Online
+WS-005531,P117,1,2025-07-11,Changed mind,260,Online
+WS-005807,P121,1,2025-07-12,Defective,2244,Online
+WS-005470,P293,2,2025-07-13,Wrong model,104,Online
+WS-005709,P290,2,2025-07-14,Wrong model,167,Online
+WS-005688,P297,3,2025-07-15,Wrong model,147,Online
+WS-005532,P290,1,2025-07-16,Wrong model,106,Online
+WS-005568,P272,1,2025-07-17,Wrong model,97,Online
+WS-005999,P202,1,2025-07-18,Changed mind,95,Online
+WS-005766,P136,1,2025-07-19,Changed mind,230,Online
+WS-005858,P164,1,2025-07-19,Changed mind,150,Online
+WS-005683,P147,1,2025-07-19,Changed mind,100,Online
+WS-005667,P188,2,2025-07-20,Defective,218,Online
+WS-005774,P209,2,2025-07-20,Changed mind,135,Online
+WS-005779,P297,1,2025-07-21,Changed mind,100,Online
+WS-006134,P042,1,2025-07-22,Changed mind,90,Online
+WS-006055,P263,1,2025-07-22,Wrong model,134,Online
+WS-006135,P270,2,2025-07-25,Changed mind,100,Online
+WS-006291,P249,1,2025-07-25,Changed mind,95,Online
+WS-006323,P297,3,2025-07-25,Changed mind,95,Online
+WS-006074,P261,1,2025-07-28,Wrong model,92,Online
+WS-006382,P277,2,2025-07-30,Wrong model,92,Online
+WS-006200,P278,1,2025-07-31,Wrong model,93,Online
+WS-006295,P298,2,2025-07-31,Changed mind,100,Online
+WS-006637,P049,1,2025-08-06,Changed mind,135,Online
+WS-006665,P293,1,2025-08-07,Wrong model,142,Online
+WS-006693,P192,1,2025-08-08,Changed mind,95,Online
+WS-006701,P094,1,2025-08-08,Changed mind,100,Online
+WS-006382,P290,1,2025-08-08,Wrong model,106,Online
+WS-006775,P102,1,2025-08-10,Defective,1936,Online
+WS-006511,P292,1,2025-08-10,Changed mind,140,Online
+WS-006715,P066,1,2025-08-10,Changed mind,95,Online
+WS-006424,P214,1,2025-08-11,Defective,151,Online
+WS-006410,P042,1,2025-08-13,Changed mind,150,Online
+WS-006558,P050,1,2025-08-15,Defective,861,Online
+WS-006943,P071,1,2025-08-16,Changed mind,150,Online
+WS-006986,P258,3,2025-08-17,Wrong model,100,Online
+WS-006843,P060,1,2025-08-19,Changed mind,95,Online
+WS-006892,P125,1,2025-08-19,Changed mind,235,Online
+WS-006751,P279,1,2025-08-20,Wrong model,97,Online
+WS-006978,P137,1,2025-08-21,Changed mind,135,Online
+WS-007081,P286,2,2025-08-21,Wrong model,94,Online
+WS-007193,P278,3,2025-08-21,Defective,180,Online
+WS-007188,P198,1,2025-08-23,Changed mind,135,Online
+WS-007298,P282,2,2025-08-25,Changed mind,95,Online
+WS-006895,P279,1,2025-08-25,Changed mind,95,Online
+WS-006872,P249,1,2025-08-25,Changed mind,90,Online
+WS-007327,P258,1,2025-08-26,Changed mind,100,Online
+WS-007114,P023,1,2025-08-27,Defective,878,Online
+WS-007020,P241,2,2025-08-28,Defective,610,Online
+WS-007462,P290,2,2025-08-30,Changed mind,135,Online
+WS-007271,P299,1,2025-08-30,Wrong model,98,Online
+WS-007062,P194,1,2025-08-31,Changed mind,100,Online
+WS-007306,P277,1,2025-09-02,Defective,99,Online
+WS-007158,P043,1,2025-09-02,Changed mind,100,Online
+WS-007327,P278,1,2025-09-02,Wrong model,103,Online
+WS-007601,P257,3,2025-09-04,Wrong model,105,Online
+WS-007525,P290,1,2025-09-05,Wrong model,106,Online
+WS-007437,P278,1,2025-09-05,Wrong model,93,Online
+WS-007712,P282,1,2025-09-05,Changed mind,145,Online
+WS-007633,P259,2,2025-09-06,Wrong model,100,Online
+WS-007695,P209,1,2025-09-06,Changed mind,90,Online
+WS-007543,P200,1,2025-09-06,Changed mind,95,Online
+WS-007246,P293,1,2025-09-06,Changed mind,95,Online
+WS-007502,P262,1,2025-09-06,Wrong model,97,Online
+WS-007566,P292,2,2025-09-08,Changed mind,90,Online
+WS-007248,P143,1,2025-09-09,Changed mind,125,Online
+WS-007395,P181,1,2025-09-10,Changed mind,140,Online
+WS-007598,P149,1,2025-09-10,Changed mind,100,Online
+WS-007771,P281,1,2025-09-11,Changed mind,140,Online
+WS-007462,P271,2,2025-09-11,Wrong model,140,Online
+WS-007762,P296,1,2025-09-12,Defective,131,Online
+WS-007925,P252,1,2025-09-12,Wrong model,102,Online
+WS-007570,P163,1,2025-09-12,Changed mind,95,Online
+WS-007615,P290,2,2025-09-13,Changed mind,100,Online
+WS-007979,P279,1,2025-09-13,Wrong model,102,Online
+WS-007594,P290,1,2025-09-14,Changed mind,95,Online
+WS-007732,P276,1,2025-09-14,Changed mind,145,Online
+WS-007755,P277,1,2025-09-14,Changed mind,100,Online
+WS-007674,P282,3,2025-09-15,Wrong model,97,Online
+WS-008047,P244,1,2025-09-15,Changed mind,90,Online
+WS-007546,P291,1,2025-09-16,Defective,113,Online
+WS-007590,P279,1,2025-09-16,Defective,144,Online
+WS-008029,P104,1,2025-09-16,Changed mind,125,Online
+WS-007885,P169,1,2025-09-17,Changed mind,95,Online
+WS-008060,P290,3,2025-09-17,Wrong model,142,Online
+WS-008060,P296,1,2025-09-17,Defective,131,Online
+WS-007708,P196,1,2025-09-17,Defective,1133,Online
+WS-007840,P259,2,2025-09-18,Changed mind,90,Online
+WS-007884,P290,1,2025-09-18,Changed mind,95,Online
+WS-007803,P249,1,2025-09-19,Defective,680,Online
+WS-007687,P114,1,2025-09-19,Changed mind,140,Online
+WS-007836,P259,1,2025-09-19,Changed mind,100,Online
+WS-007954,P271,1,2025-09-21,Defective,144,Online
+WS-008301,P275,3,2025-09-22,Wrong model,98,Online
+WS-008197,P276,2,2025-09-23,Changed mind,135,Online
+WS-008373,P238,2,2025-09-24,Changed mind,95,Online
+WS-008288,P258,1,2025-09-24,Wrong model,103,Online
+WS-008139,P288,1,2025-09-25,Changed mind,145,Online
+WS-008283,P286,2,2025-09-26,Changed mind,95,Online
+WS-008493,P278,1,2025-09-27,Wrong model,103,Online
+WS-008567,P290,1,2025-09-27,Wrong model,111,Online
+WS-008189,P214,1,2025-09-27,Changed mind,100,Online
+WS-007919,P105,1,2025-09-27,Damaged,2153,Online
+WS-008092,P298,3,2025-09-27,Wrong model,100,Online
+WS-008242,P283,1,2025-09-27,Wrong model,103,Online
+WS-008524,P120,1,2025-09-28,Changed mind,125,Online
+WS-008618,P290,2,2025-09-29,Changed mind,135,Online
+WS-008633,P289,1,2025-09-30,Changed mind,90,Online
+WS-008451,P292,1,2025-09-30,Wrong model,107,Online
+WS-008090,P272,2,2025-09-30,Defective,118,Online
+WS-008410,P137,1,2025-09-30,Changed mind,135,Online
+WS-008082,P298,1,2025-09-30,Wrong model,138,Online
+WS-008623,P279,1,2025-10-01,Wrong model,147,Online
+WS-008197,P290,1,2025-10-02,Wrong model,151,Online
+WS-008695,P037,2,2025-10-02,Defective,3846,Online
+WS-008816,P237,1,2025-10-02,Defective,290,Online
+WS-008399,P296,2,2025-10-04,Wrong model,118,Online
+WS-008340,P155,1,2025-10-05,Changed mind,135,Online
+WS-008725,P255,2,2025-10-05,Wrong model,106,Online
+WS-008818,P278,2,2025-10-06,Wrong model,152,Online
+WS-008396,P255,1,2025-10-06,Wrong model,101,Online
+WS-008893,P250,1,2025-10-07,Changed mind,140,Online
+WS-008556,P015,1,2025-10-07,Defective,803,Online
+WS-008599,P258,1,2025-10-07,Defective,108,Online
+WS-008390,P055,1,2025-10-07,Defective,829,Online
+WS-008910,P289,1,2025-10-08,Wrong model,101,Online
+WS-008894,P271,1,2025-10-08,Wrong model,102,Online
+WS-008539,P046,1,2025-10-09,Changed mind,95,Online
+WS-008968,P121,1,2025-10-11,Changed mind,250,Online
+WS-008746,P120,1,2025-10-11,Changed mind,135,Online
+WS-008888,P262,1,2025-10-12,Defective,99,Online
+WS-008617,P273,2,2025-10-13,Defective,144,Online
+WS-008937,P298,1,2025-10-16,Wrong model,98,Online
+WS-009255,P291,1,2025-10-16,Wrong model,150,Online
+WS-009396,P297,3,2025-10-18,Wrong model,107,Online
+WS-009211,P093,1,2025-10-19,Defective,2294,Online
+WS-009464,P261,1,2025-10-20,Wrong model,97,Online
+WS-008886,P191,1,2025-10-20,Defective,146,Online
+WS-009168,P290,3,2025-10-20,Wrong model,142,Online
+WS-009153,P169,1,2025-10-21,Defective,148,Online
+WS-009101,P251,1,2025-10-21,Wrong model,94,Online
+WS-009014,P290,3,2025-10-21,Wrong model,142,Online
+WS-009018,P297,1,2025-10-23,Wrong model,97,Online
+WS-009421,P238,2,2025-10-24,Changed mind,95,Online
+WS-009666,P199,1,2025-10-24,Changed mind,145,Online
+WS-009242,P297,1,2025-10-24,Wrong model,92,Online
+WS-009283,P290,3,2025-10-24,Changed mind,100,Online
+WS-009332,P291,1,2025-10-27,Changed mind,135,Online
+WS-009743,P090,1,2025-10-28,Defective,2891,Online
+WS-009691,P291,2,2025-10-28,Wrong model,104,Online
+WS-009251,P049,1,2025-10-29,Changed mind,90,Online
+WS-009312,P010,1,2025-10-30,Changed mind,150,Online
+WS-009788,P275,1,2025-10-31,Changed mind,90,Online
+WS-009917,P282,1,2025-10-31,Wrong model,97,Online
+WS-009612,P243,1,2025-10-31,Changed mind,130,Online
+WS-009886,P257,1,2025-11-02,Wrong model,98,Online
+WS-009612,P232,1,2025-11-03,Changed mind,130,Online
+WS-009977,P278,1,2025-11-03,Wrong model,98,Online
+WS-010047,P237,1,2025-11-04,Changed mind,95,Online
+WS-009611,P159,1,2025-11-05,Changed mind,130,Online
+WS-010044,P246,1,2025-11-05,Changed mind,135,Online
+WS-009684,P268,1,2025-11-05,Wrong model,100,Online
+WS-009547,P184,1,2025-11-05,Defective,215,Online
+WS-009895,P103,1,2025-11-06,Damaged,4738,Online
+WS-009499,P234,1,2025-11-06,Changed mind,140,Online
+WS-009920,P243,1,2025-11-07,Changed mind,90,Online
+WS-009652,P270,1,2025-11-07,Changed mind,140,Online
+WS-009927,P266,1,2025-11-07,Defective,104,Online
+WS-009898,P277,2,2025-11-08,Wrong model,147,Online
+WS-010159,P266,1,2025-11-08,Wrong model,147,Online
+WS-010237,P275,1,2025-11-10,Changed mind,130,Online
+WS-009920,P280,2,2025-11-10,Changed mind,90,Online
+WS-009978,P040,1,2025-11-11,Defective,728,Online
+WS-010215,P285,2,2025-11-12,Changed mind,100,Online
+WS-009906,P168,1,2025-11-12,Changed mind,90,Online
+WS-010116,P010,1,2025-11-13,Changed mind,95,Online
+WS-010153,P278,1,2025-11-14,Wrong model,143,Online
+WS-009918,P252,1,2025-11-15,Wrong model,147,Online
+WS-010229,P279,1,2025-11-15,Wrong model,102,Online
+WS-010370,P298,1,2025-11-16,Changed mind,135,Online
+WS-010450,P268,3,2025-11-17,Wrong model,144,Online
+WS-010162,P255,4,2025-11-17,Changed mind,130,Online
+WS-010571,P293,1,2025-11-21,Wrong model,92,Online
+WS-010368,P255,1,2025-11-22,Wrong model,146,Online
+WS-010152,P279,1,2025-11-23,Changed mind,135,Online
+WS-010359,P292,1,2025-11-23,Wrong model,107,Online
+WS-010281,P198,1,2025-11-24,Changed mind,100,Online
+WS-010665,P051,1,2025-11-25,Changed mind,90,Online
+WS-010365,P051,1,2025-11-25,Defective,1445,Online
+WS-010438,P237,1,2025-11-25,Changed mind,95,Online
+WS-010573,P254,1,2025-11-26,Changed mind,140,Online
+WS-010384,P157,2,2025-11-28,Defective,1250,Online
+WS-010970,P023,1,2025-11-29,Defective,843,Online
+WS-010589,P195,1,2025-11-29,Changed mind,95,Online
+WS-010954,P118,1,2025-11-30,Changed mind,225,Online
+WS-011056,P268,1,2025-12-01,Wrong model,140,Online
+WS-010743,P209,1,2025-12-01,Defective,251,Online
+WS-010852,P299,1,2025-12-02,Changed mind,90,Online
+WS-011132,P017,2,2025-12-03,Changed mind,145,Online
+WS-011291,P290,3,2025-12-03,Changed mind,140,Online
+WS-010785,P264,1,2025-12-04,Changed mind,90,Online
+WS-010883,P261,1,2025-12-04,Wrong model,97,Online
+WS-010899,P086,1,2025-12-04,Changed mind,95,Online
+WS-010599,P271,1,2025-12-04,Wrong model,152,Online
+WS-010741,P272,2,2025-12-04,Changed mind,145,Online
+WS-011435,P207,1,2025-12-05,Defective,206,Online
+WS-010556,P251,2,2025-12-05,Changed mind,90,Online
+WS-010656,P022,1,2025-12-05,Changed mind,100,Online
+WS-010734,P290,1,2025-12-05,Changed mind,100,Online
+WS-011295,P084,1,2025-12-08,Changed mind,100,Online
+WS-010812,P139,1,2025-12-08,Damaged,4215,Online
+WS-011035,P290,2,2025-12-09,Defective,221,Online
+WS-010650,P033,1,2025-12-09,Defective,1294,Online
+WS-011584,P258,1,2025-12-09,Defective,108,Online
+WS-011552,P275,2,2025-12-10,Changed mind,100,Online
+WS-011415,P214,1,2025-12-10,Changed mind,95,Online
+WS-010723,P014,1,2025-12-10,Changed mind,145,Online
+WS-011591,P297,2,2025-12-11,Changed mind,95,Online
+WS-010948,P108,1,2025-12-11,Changed mind,130,Online
+WS-011501,P279,1,2025-12-12,Wrong model,137,Online
+WS-011684,P265,1,2025-12-12,Wrong model,106,Online
+WS-010900,P081,1,2025-12-12,Defective,2390,Online
+WS-011422,P217,1,2025-12-12,Changed mind,95,Online
+WS-010839,P200,2,2025-12-13,Defective,1416,Online
+WS-011638,P277,1,2025-12-13,Wrong model,96,Online
+WS-010874,P171,1,2025-12-13,Changed mind,95,Online
+WS-011508,P272,1,2025-12-14,Wrong model,152,Online
+WS-011039,P293,3,2025-12-15,Wrong model,152,Online
+WS-011386,P093,1,2025-12-15,Changed mind,95,Online
+WS-011625,P293,2,2025-12-15,Wrong model,94,Online
+WS-011098,P004,1,2025-12-15,Changed mind,90,Online
+WS-011522,P258,1,2025-12-15,Changed mind,90,Online
+WS-011704,P194,2,2025-12-15,Changed mind,90,Online
+WS-011832,P290,2,2025-12-16,Changed mind,100,Online
+WS-011455,P268,1,2025-12-16,Changed mind,135,Online
+WS-011201,P252,1,2025-12-16,Defective,109,Online
+WS-011790,P292,1,2025-12-17,Wrong model,102,Online
+WS-011671,P254,1,2025-12-17,Changed mind,95,Online
+WS-011440,P291,1,2025-12-18,Changed mind,95,Online
+WS-011233,P261,1,2025-12-18,Changed mind,90,Online
+WS-011249,P275,1,2025-12-18,Changed mind,90,Online
+WS-011760,P176,1,2025-12-18,Changed mind,135,Online
+WS-011350,P289,1,2025-12-18,Changed mind,100,Online
+WS-011967,P171,1,2025-12-20,Changed mind,135,Online
+WS-011479,P262,1,2025-12-20,Changed mind,95,Online
+WS-011304,P041,1,2025-12-20,Defective,1223,Online
+WS-011855,P155,1,2025-12-21,Defective,156,Online
+WS-011735,P195,1,2025-12-22,Changed mind,95,Online
+WS-011685,P258,1,2025-12-23,Changed mind,150,Online
+WS-011893,P053,1,2025-12-23,Defective,2143,Online
+WS-011789,P255,1,2025-12-24,Wrong model,156,Online
+WS-012096,P279,1,2025-12-24,Changed mind,95,Online
+WS-011886,P298,1,2025-12-24,Changed mind,95,Online
+WS-011768,P065,1,2025-12-25,Defective,5414,Online
+WS-012052,P277,2,2025-12-26,Changed mind,90,Online
+WS-012042,P186,1,2025-12-26,Changed mind,145,Online
+WS-011798,P257,1,2025-12-27,Wrong model,93,Online
+WS-011711,P103,1,2025-12-28,Changed mind,125,Online
+WS-012013,P253,1,2025-12-28,Wrong model,141,Online
+WS-011700,P253,2,2025-12-29,Wrong model,97,Online
+WS-011991,P293,1,2025-12-29,Changed mind,100,Online
+WS-011705,P278,1,2025-12-30,Wrong model,98,Online
+WS-012175,P243,1,2025-12-31,Changed mind,90,Online
+WS-011891,P220,1,2026-01-01,Defective,146,Online
+WS-012158,P124,1,2026-01-01,Changed mind,130,Online
+WS-012154,P247,1,2026-01-01,Changed mind,150,Online
+WS-012410,P291,1,2026-01-04,Changed mind,95,Online
+WS-012143,P291,1,2026-01-04,Wrong model,100,Online
+WS-012210,P272,2,2026-01-05,Wrong model,94,Online
+WS-012327,P299,1,2026-01-08,Changed mind,100,Online
+WS-012678,P171,1,2026-01-09,Changed mind,130,Online
+WS-012596,P277,2,2026-01-09,Wrong model,132,Online
+WS-012652,P270,3,2026-01-09,Wrong model,105,Online
+WS-012357,P164,1,2026-01-12,Changed mind,95,Online
+WS-012619,P207,1,2026-01-12,Changed mind,145,Online
+WS-012715,P258,1,2026-01-13,Wrong model,103,Online
+WS-012856,P279,1,2026-01-13,Defective,104,Online
+WS-012601,P093,1,2026-01-13,Defective,2334,Online
+WS-012791,P192,1,2026-01-15,Changed mind,100,Online
+WS-012491,P268,1,2026-01-15,Changed mind,90,Online
+WS-012555,P266,1,2026-01-17,Wrong model,142,Online
+WS-012536,P266,1,2026-01-17,Wrong model,97,Online
+WS-012689,P285,1,2026-01-18,Wrong model,92,Online
+WS-012781,P212,1,2026-01-19,Changed mind,135,Online
+WS-013090,P268,1,2026-01-19,Wrong model,94,Online
+WS-012523,P109,1,2026-01-20,Changed mind,160,Online
+WS-012615,P293,1,2026-01-20,Wrong model,132,Online
+WS-012917,P279,1,2026-01-21,Changed mind,90,Online
+WS-012755,P278,1,2026-01-21,Wrong model,153,Online
+WS-012918,P270,2,2026-01-22,Wrong model,107,Online
+WS-013188,P290,1,2026-01-22,Wrong model,106,Online
+WS-012598,P290,2,2026-01-22,Wrong model,132,Online
+WS-013042,P076,1,2026-01-22,Defective,1891,Online
+WS-013210,P253,1,2026-01-22,Changed mind,100,Online
+WS-012998,P297,1,2026-01-24,Wrong model,97,Online
+WS-013285,P274,1,2026-01-24,Wrong model,98,Online
+WS-013034,P252,1,2026-01-25,Wrong model,92,Online
+WS-013298,P201,2,2026-01-25,Changed mind,145,Online
+WS-012907,P283,1,2026-01-25,Changed mind,140,Online
+WS-012799,P288,2,2026-01-26,Changed mind,90,Online
+WS-012828,P196,1,2026-01-27,Changed mind,145,Online
+WS-013228,P026,1,2026-01-27,Defective,2055,Online
+WS-013380,P196,1,2026-01-28,Changed mind,130,Online
+WS-013419,P274,1,2026-01-28,Wrong model,98,Online
+WS-013075,P296,1,2026-01-29,Changed mind,100,Online
+WS-013127,P010,1,2026-01-29,Changed mind,95,Online
+WS-013028,P293,1,2026-01-29,Defective,109,Online
+WS-013230,P275,1,2026-01-30,Defective,99,Online
+WS-013224,P257,1,2026-01-30,Wrong model,103,Online
+WS-013175,P255,1,2026-01-31,Changed mind,90,Online
+WS-013018,P102,1,2026-01-31,Damaged,3133,Online
+WS-013546,P296,2,2026-01-31,Changed mind,140,Online
+WS-012977,P270,2,2026-02-01,Wrong model,107,Online
+WS-013064,P290,1,2026-02-01,Wrong model,111,Online
+WS-013507,P209,1,2026-02-01,Defective,211,Online
+WS-013021,P088,1,2026-02-02,Changed mind,100,Online
+WS-013205,P268,3,2026-02-03,Changed mind,140,Online
+WS-013183,P259,3,2026-02-03,Changed mind,140,Online
+WS-013697,P299,1,2026-02-03,Wrong model,103,Online
+WS-013535,P209,1,2026-02-04,Changed mind,100,Online
+WS-013758,P024,1,2026-02-05,Changed mind,145,Online
+WS-013674,P261,1,2026-02-05,Wrong model,102,Online
+WS-013285,P290,1,2026-02-05,Wrong model,111,Online
+WS-013252,P169,1,2026-02-05,Changed mind,95,Online
+WS-013138,P175,1,2026-02-05,Defective,143,Online
+WS-013273,P290,2,2026-02-06,Changed mind,100,Online
+WS-013320,P274,3,2026-02-07,Wrong model,105,Online
+WS-013245,P286,1,2026-02-07,Wrong model,97,Online
+WS-013808,P056,1,2026-02-09,Defective,2680,Online
+WS-013883,P282,2,2026-02-09,Wrong model,94,Online
+WS-013912,P290,3,2026-02-09,Changed mind,95,Online
+WS-013255,P016,1,2026-02-09,Defective,922,Online
+WS-013440,P027,1,2026-02-09,Defective,710,Online
+WS-013381,P241,1,2026-02-09,Changed mind,90,Online
+WS-013795,P274,1,2026-02-09,Wrong model,103,Online
+WS-013846,P278,1,2026-02-10,Changed mind,100,Online
+WS-013942,P176,1,2026-02-10,Changed mind,95,Online
+WS-013648,P188,1,2026-02-10,Changed mind,100,Online
+WS-013846,P297,2,2026-02-10,Wrong model,104,Online
+WS-013554,P273,2,2026-02-10,Defective,149,Online
+WS-013616,P290,1,2026-02-10,Wrong model,111,Online
+WS-013444,P250,2,2026-02-11,Changed mind,90,Online
+WS-013453,P010,1,2026-02-12,Changed mind,135,Online
+WS-013377,P252,1,2026-02-12,Changed mind,100,Online
+WS-013975,P278,1,2026-02-12,Wrong model,98,Online
+WS-013744,P096,1,2026-02-12,Changed mind,100,Online
+WS-013685,P171,2,2026-02-12,Changed mind,95,Online
+WS-013645,P008,1,2026-02-13,Defective,1197,Online
+WS-013804,P278,1,2026-02-13,Wrong model,98,Online
+WS-013785,P279,1,2026-02-13,Wrong model,102,Online
+WS-013511,P252,3,2026-02-14,Wrong model,97,Online
+WS-014165,P270,1,2026-02-15,Changed mind,100,Online
+WS-013920,P022,1,2026-02-15,Defective,865,Online
+WS-013484,P093,1,2026-02-15,Defective,2344,Online
+WS-013915,P261,1,2026-02-15,Wrong model,97,Online
+WS-013639,P300,1,2026-02-16,Changed mind,100,Online
+WS-013952,P148,2,2026-02-16,Changed mind,135,Online
+WS-013958,P050,1,2026-02-17,Defective,861,Online
+WS-013711,P279,1,2026-02-18,Wrong model,92,Online
+WS-013974,P158,1,2026-02-18,Changed mind,95,Online
+WS-014076,P252,1,2026-02-19,Wrong model,92,Online
+WS-014096,P273,1,2026-02-19,Wrong model,96,Online
+WS-013632,P176,2,2026-02-19,Changed mind,145,Online
+WS-014098,P267,4,2026-02-20,Wrong model,167,Online
+WS-013650,P052,1,2026-02-20,Defective,799,Online
+WS-013770,P036,1,2026-02-20,Defective,2148,Online
+WS-014090,P039,1,2026-02-20,Defective,2342,Online
+WS-013770,P163,1,2026-02-20,Defective,135,Online
+WS-013992,P274,1,2026-02-21,Changed mind,150,Online
+WS-013743,P278,2,2026-02-22,Wrong model,142,Online
+WS-014287,P262,1,2026-02-22,Wrong model,102,Online
+WS-014181,P252,1,2026-02-22,Wrong model,147,Online
+WS-013987,P157,1,2026-02-22,Defective,728,Online
+WS-014448,P272,1,2026-02-23,Defective,154,Online
+WS-014161,P181,1,2026-02-23,Changed mind,145,Online
+WS-014047,P259,1,2026-02-23,Wrong model,147,Online
+WS-013824,P281,1,2026-02-23,Wrong model,150,Online
+WS-014404,P279,1,2026-02-24,Wrong model,142,Online
+WS-014112,P257,1,2026-02-24,Wrong model,153,Online
+WS-014267,P292,2,2026-02-25,Wrong model,108,Online
+WS-014039,P280,2,2026-02-25,Wrong model,97,Online
+WS-014394,P191,1,2026-02-26,Changed mind,130,Online
+WS-014612,P171,1,2026-02-26,Changed mind,150,Online
+WS-013930,P189,1,2026-02-26,Changed mind,100,Online
+WS-014099,P274,1,2026-02-27,Wrong model,98,Online
+WS-014037,P094,1,2026-02-27,Changed mind,100,Online
+WS-014158,P187,1,2026-02-27,Changed mind,95,Online
+WS-014355,P026,1,2026-02-27,Defective,2055,Online
+WS-014672,P278,1,2026-02-28,Wrong model,93,Online
+WS-014138,P171,1,2026-02-28,Changed mind,150,Online
+WS-014339,P246,1,2026-02-28,Changed mind,90,Online
+WS-014126,P269,2,2026-03-01,Wrong model,113,Online
+WS-014415,P259,1,2026-03-01,Wrong model,97,Online
+WS-014114,P126,2,2026-03-02,Changed mind,150,Online
+WS-014689,P277,3,2026-03-02,Wrong model,93,Online
+WS-014506,P294,1,2026-03-02,Changed mind,90,Online
+WS-014778,P278,3,2026-03-02,Wrong model,110,Online
+WS-014552,P290,1,2026-03-02,Changed mind,90,Online
+WS-014235,P277,1,2026-03-03,Defective,149,Online
+WS-014123,P185,2,2026-03-03,Changed mind,95,Online
+WS-014820,P163,1,2026-03-05,Changed mind,95,Online
+WS-014581,P290,1,2026-03-06,Defective,158,Online
+WS-014535,P268,2,2026-03-06,Wrong model,99,Online
+WS-014618,P262,1,2026-03-06,Wrong model,97,Online
+WS-014908,P121,1,2026-03-06,Damaged,4081,Online
+WS-014884,P282,3,2026-03-06,Wrong model,107,Online
+WS-014713,P284,1,2026-03-07,Wrong model,115,Online
+WS-014866,P298,1,2026-03-07,Defective,154,Online
+WS-014299,P175,1,2026-03-07,Changed mind,100,Online
+WS-014514,P290,1,2026-03-07,Wrong model,111,Online
+WS-014470,P054,1,2026-03-07,Changed mind,95,Online
+WS-015083,P266,1,2026-03-08,Changed mind,140,Online
+WS-014804,P259,2,2026-03-08,Wrong model,144,Online
+WS-014606,P296,1,2026-03-09,Wrong model,104,Online
+WS-015127,P115,1,2026-03-09,Changed mind,165,Online
+WS-014820,P196,1,2026-03-11,Changed mind,95,Online
+WS-014833,P065,1,2026-03-11,Defective,5374,Online
+WS-014931,P235,1,2026-03-11,Changed mind,95,Online
+WS-014753,P295,1,2026-03-11,Wrong model,147,Online
+WS-014478,P259,1,2026-03-11,Wrong model,147,Online
+WS-015112,P171,1,2026-03-11,Changed mind,145,Online
+WS-014447,P138,1,2026-03-12,Damaged,3740,Online
+WS-015040,P261,2,2026-03-12,Wrong model,100,Online
+WS-014670,P259,2,2026-03-12,Wrong model,94,Online
+WS-014954,P279,1,2026-03-12,Wrong model,137,Online
+WS-014552,P270,1,2026-03-12,Defective,103,Online
+WS-014991,P285,1,2026-03-14,Wrong model,92,Online
+WS-014871,P290,1,2026-03-15,Wrong model,106,Online
+WS-014752,P231,1,2026-03-15,Changed mind,145,Online
+WS-014896,P281,2,2026-03-16,Wrong model,109,Online
+WS-015370,P221,1,2026-03-16,Changed mind,95,Online
+WS-014696,P173,1,2026-03-16,Changed mind,95,Online
+WS-014749,P192,1,2026-03-16,Changed mind,135,Online
+WS-014922,P252,1,2026-03-17,Wrong model,142,Online
+WS-015250,P265,3,2026-03-17,Defective,239,Online
+WS-015294,P238,1,2026-03-17,Defective,217,Online
+WS-015316,P290,1,2026-03-17,Wrong model,111,Online
+WS-015383,P275,1,2026-03-17,Changed mind,100,Online
+WS-015060,P278,1,2026-03-17,Wrong model,98,Online
+WS-014829,P136,1,2026-03-18,Damaged,2033,Online
+WS-015299,P255,1,2026-03-18,Wrong model,136,Online
+WS-015156,P115,1,2026-03-18,Changed mind,155,Online
+WS-015448,P172,1,2026-03-18,Changed mind,90,Online
+WS-015182,P289,1,2026-03-19,Wrong model,96,Online
+WS-014935,P289,2,2026-03-19,Changed mind,100,Online
+WS-014877,P210,1,2026-03-19,Defective,236,Online
+WS-015414,P254,1,2026-03-20,Wrong model,108,Online
+WS-015166,P169,1,2026-03-21,Changed mind,95,Online
+WS-015193,P288,1,2026-03-21,Defective,173,Online
+WS-014978,P277,1,2026-03-21,Wrong model,96,Online
+WS-015330,P300,2,2026-03-22,Wrong model,100,Online
+WS-015325,P268,1,2026-03-22,Wrong model,135,Online
+WS-015611,P292,1,2026-03-22,Wrong model,97,Online
+WS-015623,P257,3,2026-03-23,Wrong model,145,Online
+WS-015566,P225,1,2026-03-23,Changed mind,140,Online
+WS-014997,P279,1,2026-03-23,Wrong model,97,Online
+WS-015286,P179,1,2026-03-24,Changed mind,100,Online
+WS-015604,P176,1,2026-03-24,Changed mind,90,Online
+WS-015136,P237,1,2026-03-24,Defective,333,Online
+WS-015546,P277,1,2026-03-24,Changed mind,100,Online
+WS-015557,P100,1,2026-03-25,Defective,2793,Online
+WS-015704,P266,2,2026-03-25,Wrong model,100,Online
+WS-015224,P017,2,2026-03-25,Defective,6923,Online
+WS-015615,P278,1,2026-03-26,Wrong model,93,Online
+WS-015622,P275,1,2026-03-26,Wrong model,96,Online
+WS-015627,P227,1,2026-03-27,Changed mind,95,Online
+WS-015770,P269,1,2026-03-27,Changed mind,155,Online
+WS-015485,P268,1,2026-03-27,Changed mind,90,Online
+WS-015572,P268,2,2026-03-28,Changed mind,95,Online
+WS-015528,P003,1,2026-03-28,Defective,1884,Online
+WS-015483,P297,2,2026-03-28,Changed mind,95,Online
+WS-015449,P299,3,2026-03-28,Wrong model,124,Online
+WS-015895,P277,1,2026-03-29,Wrong model,131,Online
+WS-015409,P148,1,2026-03-29,Defective,225,Online
+WS-015724,P257,2,2026-03-29,Wrong model,152,Online
+WS-015975,P278,1,2026-03-29,Wrong model,93,Online
+WS-015461,P150,1,2026-03-30,Changed mind,90,Online
+WS-015932,P299,1,2026-03-30,Changed mind,95,Online
+WS-015893,P291,1,2026-03-30,Wrong model,95,Online
+WS-015730,P268,1,2026-03-30,Wrong model,140,Online
+WS-016073,P259,1,2026-03-31,Defective,99,Online
+WS-015355,P034,1,2026-03-31,Defective,1140,Online
+WS-015788,P279,1,2026-04-01,Wrong model,147,Online
+WS-015791,P273,2,2026-04-01,Wrong model,97,Online
+WS-016245,P065,2,2026-04-03,Defective,10929,Online
+WS-015862,P290,3,2026-04-03,Wrong model,148,Online
+WS-015594,P110,1,2026-04-03,Damaged,2715,Online
+WS-015532,P160,1,2026-04-04,Changed mind,140,Online
+WS-015615,P279,2,2026-04-04,Wrong model,95,Online
+WS-015905,P263,1,2026-04-04,Wrong model,105,Online
+WS-016165,P284,1,2026-04-05,Wrong model,116,Online
+WS-016099,P024,1,2026-04-05,Changed mind,90,Online
+WS-016067,P265,1,2026-04-05,Wrong model,147,Online
+WS-015736,P229,1,2026-04-05,Changed mind,100,Online
+WS-015744,P275,2,2026-04-05,Wrong model,92,Online
+WS-015960,P258,3,2026-04-05,Wrong model,145,Online
+WS-016126,P292,1,2026-04-06,Wrong model,107,Online
+WS-015692,P282,1,2026-04-07,Wrong model,147,Online
+WS-015804,P271,3,2026-04-07,Wrong model,102,Online
+WS-016103,P290,1,2026-04-08,Changed mind,150,Online
+WS-016450,P053,1,2026-04-08,Changed mind,150,Online
+WS-015999,P293,2,2026-04-08,Wrong model,95,Online
+WS-016536,P063,1,2026-04-09,Defective,3331,Online
+WS-016457,P289,1,2026-04-09,Wrong model,146,Online
+WS-016062,P252,1,2026-04-09,Wrong model,142,Online
+WS-016200,P272,2,2026-04-10,Wrong model,135,Online
+WS-016513,P297,1,2026-04-10,Wrong model,97,Online
+WS-016147,P299,3,2026-04-11,Wrong model,119,Online
+WS-016060,P286,2,2026-04-11,Wrong model,100,Online
+WS-016130,P275,1,2026-04-11,Wrong model,91,Online
+WS-016381,P039,1,2026-04-11,Defective,2370,Online
+WS-016089,P248,1,2026-04-11,Changed mind,140,Online
+WS-015895,P276,1,2026-04-11,Wrong model,132,Online
+WS-015935,P257,3,2026-04-13,Changed mind,95,Online
+WS-016148,P260,1,2026-04-13,Wrong model,142,Online
+WS-016099,P028,1,2026-04-13,Defective,871,Online
+WS-016781,P255,2,2026-04-15,Wrong model,102,Online
+WS-016330,P010,1,2026-04-15,Changed mind,95,Online
+WS-016648,P060,1,2026-04-16,Defective,2150,Online
+WS-016175,P255,2,2026-04-16,Wrong model,102,Online
+WS-016220,P237,1,2026-04-16,Defective,293,Online
+WS-016339,P290,2,2026-04-16,Wrong model,177,Online
+WS-016326,P208,1,2026-04-17,Changed mind,95,Online
+WS-016428,P131,1,2026-04-17,Defective,2113,Online
+WS-016317,P254,1,2026-04-17,Wrong model,103,Online
+WS-016733,P294,1,2026-04-18,Changed mind,95,Online
+WS-016363,P269,1,2026-04-18,Wrong model,104,Online
+WS-016386,P144,1,2026-04-18,Defective,5014,Online
+WS-016200,P275,1,2026-04-18,Wrong model,131,Online
+WS-016459,P278,1,2026-04-18,Changed mind,95,Online
+WS-016645,P237,1,2026-04-19,Changed mind,135,Online
+WS-016449,P139,1,2026-04-19,Damaged,4342,Online
+WS-016900,P194,1,2026-04-19,Changed mind,135,Online
+WS-016254,P289,1,2026-04-20,Wrong model,96,Online
+WS-016875,P017,1,2026-04-20,Changed mind,90,Online
+WS-016986,P054,1,2026-04-21,Defective,801,Online
+WS-016352,P300,1,2026-04-22,Wrong model,147,Online
+WS-016404,P273,2,2026-04-22,Wrong model,97,Online
+WS-016459,P298,2,2026-04-22,Changed mind,95,Online
+WS-016431,P283,1,2026-04-22,Wrong model,143,Online
+WS-017022,P285,3,2026-04-23,Changed mind,95,Online
+WS-016412,P259,1,2026-04-23,Wrong model,92,Online
+WS-016466,P060,1,2026-04-23,Changed mind,130,Online
+WS-017064,P148,2,2026-04-24,Changed mind,140,Online
+WS-016846,P258,1,2026-04-24,Changed mind,95,Online
+WS-016797,P282,1,2026-04-25,Changed mind,145,Online
+WS-016605,P261,1,2026-04-25,Wrong model,97,Online
+WS-016800,P277,1,2026-04-25,Defective,95,Online
+WS-016542,P061,1,2026-04-26,Defective,7328,Online
+WS-016685,P254,1,2026-04-26,Wrong model,153,Online
+WS-016921,P298,1,2026-04-26,Changed mind,130,Online
+WS-017174,P291,2,2026-04-26,Changed mind,145,Online
+WS-017131,P283,1,2026-04-27,Wrong model,93,Online
+WS-017242,P268,1,2026-04-27,Wrong model,105,Online
+WS-017172,P212,1,2026-04-27,Changed mind,145,Online
+WS-017079,P107,1,2026-04-27,Damaged,3938,Online
+WS-017078,P296,3,2026-04-27,Wrong model,123,Online
+WS-017061,P186,1,2026-04-27,Changed mind,140,Online
+WS-016664,P274,2,2026-04-28,Wrong model,107,Online
+WS-017073,P279,3,2026-04-28,Changed mind,150,Online
+WS-016937,P297,1,2026-04-28,Wrong model,92,Online
+WS-017218,P289,2,2026-04-28,Wrong model,142,Online
+WS-016765,P285,1,2026-04-29,Wrong model,102,Online
+WS-016898,P279,1,2026-04-29,Changed mind,100,Online
+WS-016823,P200,1,2026-04-29,Changed mind,100,Online
+WS-016896,P279,1,2026-04-30,Wrong model,97,Online
+WS-016891,P262,1,2026-04-30,Defective,99,Online
+WS-017365,P060,1,2026-05-01,Defective,2150,Online
+WS-017493,P249,1,2026-05-01,Changed mind,90,Online
+WS-017196,P286,1,2026-05-02,Changed mind,140,Online
+WS-017293,P297,2,2026-05-02,Wrong model,100,Online
+WS-017183,P275,2,2026-05-03,Wrong model,97,Online
+WS-017104,P229,1,2026-05-03,Changed mind,95,Online
+WS-017005,P282,2,2026-05-03,Wrong model,105,Online
+WS-017029,P207,1,2026-05-03,Changed mind,100,Online
+WS-017229,P168,1,2026-05-04,Changed mind,145,Online
+WS-017488,P023,1,2026-05-04,Defective,864,Online
+WS-017641,P026,2,2026-05-05,Defective,4160,Online
+WS-017609,P290,1,2026-05-05,Changed mind,140,Online
+WS-017010,P290,1,2026-05-05,Changed mind,95,Online
+WS-017183,P290,2,2026-05-06,Wrong model,127,Online
+WS-017040,P290,1,2026-05-06,Wrong model,116,Online
+WS-017644,P022,1,2026-05-06,Defective,888,Online
+WS-017235,P300,1,2026-05-06,Wrong model,102,Online
+WS-017615,P269,1,2026-05-06,Wrong model,104,Online
+WS-017347,P039,1,2026-05-07,Defective,2370,Online
+WS-017299,P155,1,2026-05-07,Changed mind,90,Online
+WS-017329,P121,1,2026-05-08,Changed mind,305,Online
+WS-017567,P299,1,2026-05-08,Changed mind,90,Online
+WS-017563,P040,1,2026-05-08,Defective,786,Online
+WS-017746,P272,3,2026-05-08,Wrong model,102,Online
+WS-017351,P200,1,2026-05-08,Changed mind,95,Online
+WS-017823,P252,1,2026-05-09,Wrong model,92,Online
+WS-017537,P241,1,2026-05-09,Changed mind,100,Online
+WS-017311,P094,2,2026-05-10,Changed mind,95,Online
+WS-017439,P298,1,2026-05-10,Wrong model,93,Online
+WS-017808,P278,1,2026-05-10,Wrong model,308,Online
+WS-017486,P050,1,2026-05-10,Defective,878,Online
+WS-017398,P206,1,2026-05-10,Changed mind,90,Online
+WS-017239,P277,1,2026-05-11,Defective,105,Online
+WS-017599,P205,1,2026-05-11,Changed mind,100,Online
+WS-017828,P270,1,2026-05-12,Changed mind,90,Online
+WS-017362,P018,1,2026-05-12,Changed mind,95,Online
+WS-017780,P276,1,2026-05-12,Wrong model,92,Online
+WS-017986,P125,1,2026-05-13,Damaged,2560,Online
+WS-017309,P291,1,2026-05-13,Changed mind,130,Online
+WS-017980,P108,1,2026-05-13,Damaged,14913,Online
+WS-017613,P278,1,2026-05-13,Wrong model,93,Online
+WS-017535,P297,1,2026-05-15,Wrong model,92,Online
+WS-017549,P292,3,2026-05-15,Changed mind,95,Online
+WS-017952,P279,1,2026-05-16,Changed mind,95,Online
+WS-017592,P017,1,2026-05-16,Defective,3557,Online
+WS-018041,P171,1,2026-05-17,Defective,131,Online
+WS-018184,P016,1,2026-05-18,Defective,957,Online
+WS-017638,P010,2,2026-05-19,Defective,5543,Online
+WS-017646,P253,2,2026-05-19,Changed mind,90,Online
+WS-018012,P255,1,2026-05-19,Wrong model,146,Online
+WS-017903,P252,1,2026-05-19,Changed mind,90,Online
+WS-017696,P290,3,2026-05-19,Wrong model,189,Online
+WS-017896,P164,2,2026-05-19,Defective,182,Online
+WS-017578,P293,1,2026-05-19,Changed mind,145,Online
+WS-018008,P253,1,2026-05-20,Changed mind,100,Online
+WS-018244,P263,1,2026-05-20,Wrong model,145,Online
+WS-017613,P282,4,2026-05-20,Changed mind,90,Online
+WS-017665,P286,1,2026-05-20,Changed mind,90,Online
+WS-017594,P234,1,2026-05-20,Changed mind,95,Online
+WS-018219,P281,2,2026-05-20,Defective,132,Online
+WS-017675,P185,1,2026-05-20,Defective,609,Online
+WS-017913,P168,1,2026-05-21,Changed mind,90,Online
+WS-017743,P259,1,2026-05-21,Changed mind,95,Online
+WS-017835,P196,2,2026-05-21,Changed mind,150,Online
+WS-018060,P289,1,2026-05-22,Defective,95,Online
+WS-018097,P228,1,2026-05-22,Changed mind,90,Online
+WS-018105,P284,1,2026-05-22,Defective,173,Online
+WS-017735,P139,1,2026-05-22,Defective,2555,Online
+WS-018368,P157,1,2026-05-23,Changed mind,95,Online
+WS-018381,P033,1,2026-05-23,Defective,1289,Online
+WS-017737,P215,1,2026-05-23,Changed mind,150,Online
+WS-018306,P245,1,2026-05-24,Changed mind,145,Online
+WS-018451,P036,1,2026-05-24,Changed mind,95,Online
+WS-017775,P259,3,2026-05-25,Changed mind,95,Online
+WS-018072,P258,2,2026-05-25,Changed mind,100,Online
+WS-018415,P008,1,2026-05-25,Defective,1226,Online
+WS-017914,P279,2,2026-05-26,Changed mind,140,Online
+WS-018146,P265,1,2026-05-27,Defective,191,Online
+WS-018387,P289,1,2026-05-27,Changed mind,135,Online
+WS-018007,P282,1,2026-05-27,Changed mind,95,Online
+WS-018627,P234,1,2026-05-28,Defective,192,Online
+WS-018284,P261,2,2026-05-28,Defective,108,Online
+WS-018148,P283,1,2026-05-28,Wrong model,98,Online
+WS-018369,P250,1,2026-05-29,Changed mind,90,Online
+WS-018477,P255,2,2026-05-29,Wrong model,107,Online
+WS-018673,P103,1,2026-05-30,Damaged,5034,Online
+WS-018723,P258,1,2026-05-30,Wrong model,98,Online
+WS-018345,P290,1,2026-05-30,Changed mind,135,Online
+WS-018192,P290,1,2026-05-30,Wrong model,166,Online
+WS-018123,P198,1,2026-05-30,Defective,206,Online
+WS-018526,P014,1,2026-05-30,Defective,2438,Online
+WS-018128,P290,2,2026-05-31,Wrong model,162,Online
+WS-018639,P157,2,2026-05-31,Changed mind,100,Online
+WS-018545,P255,3,2026-05-31,Wrong model,107,Online
+WS-018499,P060,1,2026-05-31,Changed mind,95,Online
+WS-018641,P040,1,2026-06-01,Defective,737,Online
+WS-018915,P125,1,2026-06-02,Damaged,2735,Online
+WS-018846,P259,1,2026-06-02,Wrong model,137,Online
+WS-018354,P290,3,2026-06-02,Defective,284,Online
+WS-018370,P129,1,2026-06-03,Changed mind,160,Online
+WS-018836,P279,2,2026-06-03,Wrong model,100,Online
+WS-018428,P031,1,2026-06-03,Changed mind,90,Online
+WS-018785,P289,1,2026-06-03,Wrong model,96,Online
+WS-018445,P100,1,2026-06-04,Changed mind,145,Online
+WS-018284,P252,1,2026-06-04,Wrong model,92,Online
+WS-018673,P115,1,2026-06-04,Changed mind,295,Online
+WS-018677,P137,1,2026-06-04,Damaged,1879,Online
+WS-019102,P129,1,2026-06-06,Changed mind,150,Online
+WS-019094,P010,1,2026-06-06,Defective,2804,Online
+WS-018488,P279,1,2026-06-06,Wrong model,97,Online
+WS-018510,P289,1,2026-06-06,Wrong model,91,Online
+WS-018679,P254,2,2026-06-06,Wrong model,111,Online
+WS-018482,P080,1,2026-06-07,Defective,4935,Online
+WS-018775,P290,1,2026-06-07,Wrong model,111,Online
+WS-018943,P295,1,2026-06-07,Wrong model,97,Online
+WS-019050,P288,3,2026-06-07,Wrong model,111,Online
+WS-018663,P255,1,2026-06-08,Wrong model,101,Online
+WS-018394,P139,1,2026-06-08,Changed mind,160,Online
+WS-018643,P169,1,2026-06-08,Defective,139,Online
+WS-018800,P279,1,2026-06-08,Changed mind,95,Online
+WS-018609,P017,1,2026-06-09,Changed mind,140,Online
+WS-019054,P072,1,2026-06-09,Changed mind,100,Online
+WS-018977,P039,1,2026-06-09,Defective,2379,Online
+WS-019141,P286,2,2026-06-10,Wrong model,100,Online
+WS-019158,P178,1,2026-06-10,Changed mind,90,Online
+WS-018895,P028,1,2026-06-10,Changed mind,95,Online
+WS-018833,P290,1,2026-06-10,Wrong model,176,Online
+WS-018776,P275,3,2026-06-10,Changed mind,90,Online
+WS-018744,P227,1,2026-06-10,Changed mind,150,Online
+WS-019136,P175,1,2026-06-10,Changed mind,145,Online
+WS-019284,P290,1,2026-06-11,Wrong model,156,Online
+WS-019213,P290,2,2026-06-11,Defective,225,Online
+WS-018651,P257,1,2026-06-11,Wrong model,93,Online
+WS-019181,P104,1,2026-06-11,Damaged,3265,Online
+WS-018505,P279,1,2026-06-11,Wrong model,97,Online
+WS-019182,P296,1,2026-06-12,Wrong model,159,Online
+WS-019316,P171,1,2026-06-12,Changed mind,90,Online
+WS-018537,P291,1,2026-06-12,Wrong model,140,Online
+WS-019291,P130,1,2026-06-13,Damaged,5188,Online
+WS-018784,P297,1,2026-06-13,Changed mind,100,Online
+WS-018814,P029,1,2026-06-13,Defective,2566,Online
+WS-019066,P261,2,2026-06-13,Changed mind,135,Online
+WS-018704,P290,1,2026-06-14,Wrong model,111,Online
+WS-018857,P276,1,2026-06-14,Wrong model,102,Online
+WS-018970,P100,1,2026-06-14,Changed mind,145,Online
+WS-019038,P299,1,2026-06-14,Defective,127,Online
+WS-018814,P001,1,2026-06-15,Defective,7691,Online
+WS-019149,P251,2,2026-06-15,Changed mind,145,Online
+WS-019319,P290,1,2026-06-15,Changed mind,135,Online
+WS-018897,P273,1,2026-06-16,Wrong model,101,Online
+WS-018846,P289,1,2026-06-16,Wrong model,136,Online
+WS-019344,P060,1,2026-06-16,Changed mind,95,Online
+WS-019217,P253,1,2026-06-16,Wrong model,131,Online
+WS-019302,P255,2,2026-06-17,Wrong model,107,Online
+WS-018859,P049,1,2026-06-17,Defective,1395,Online
+WS-019420,P276,1,2026-06-17,Changed mind,140,Online
+WS-019587,P170,1,2026-06-17,Defective,694,Online
+WS-019228,P278,3,2026-06-17,Changed mind,95,Online
+WS-018916,P142,1,2026-06-18,Damaged,4229,Online
+WS-019004,P255,1,2026-06-18,Defective,113,Online
+WS-019042,P248,1,2026-06-18,Changed mind,150,Online
+WS-019013,P055,1,2026-06-19,Defective,903,Online
+WS-019129,P289,1,2026-06-19,Wrong model,146,Online
+WS-019327,P041,2,2026-06-19,Changed mind,150,Online
+WS-019043,P288,3,2026-06-19,Wrong model,166,Online
+WS-018907,P297,2,2026-06-19,Wrong model,100,Online
+WS-019295,P121,1,2026-06-19,Changed mind,300,Online
+WS-019260,P280,1,2026-06-21,Wrong model,101,Online
+WS-019120,P005,1,2026-06-21,Defective,866,Online
+WS-019049,P267,1,2026-06-21,Wrong model,153,Online
+WS-019525,P245,1,2026-06-22,Changed mind,95,Online
+WS-019782,P290,1,2026-06-23,Defective,200,Online
+WS-019674,P274,3,2026-06-23,Wrong model,105,Online
+WS-019278,P296,1,2026-06-23,Wrong model,104,Online
+WS-019282,P254,3,2026-06-23,Wrong model,119,Online
+WS-019260,P260,1,2026-06-24,Changed mind,100,Online
+WS-019854,P297,1,2026-06-24,Wrong model,92,Online
+WS-019197,P171,1,2026-06-24,Changed mind,135,Online
+WS-019245,P287,1,2026-06-25,Wrong model,150,Online
+WS-019408,P292,2,2026-06-25,Wrong model,104,Online
+WS-019673,P292,2,2026-06-25,Wrong model,109,Online
+WS-019685,P277,1,2026-06-26,Wrong model,146,Online
+WS-019857,P275,1,2026-06-27,Wrong model,96,Online
+WS-019658,P021,1,2026-06-27,Defective,766,Online
+WS-019886,P185,1,2026-06-28,Changed mind,100,Online
+WS-019712,P076,1,2026-06-28,Defective,1944,Online
+WS-019904,P276,1,2026-06-28,Changed mind,100,Online
+WS-019920,P257,3,2026-06-28,Wrong model,150,Online
+WS-019780,P173,1,2026-06-29,Changed mind,95,Online
+WS-019674,P291,1,2026-06-29,Changed mind,95,Online
+WS-019839,P147,1,2026-06-29,Changed mind,95,Online
+WS-019612,P121,1,2026-06-29,Damaged,3956,Online
+WS-019536,P291,2,2026-06-30,Wrong model,144,Online
+WS-019486,P264,2,2026-06-30,Wrong model,112,Online
+WS-019921,P275,1,2026-06-30,Wrong model,91,Online
+WS-020122,P274,1,2026-06-30,Wrong model,103,Online
+WS-020017,P252,1,2026-07-01,Wrong model,142,Online
+WS-020010,P261,1,2026-07-01,Wrong model,132,Online
+WS-019606,P279,1,2026-07-01,Wrong model,147,Online
+WS-019522,P076,1,2026-07-01,Defective,1954,Online
+WS-019810,P234,1,2026-07-01,Changed mind,90,Online
+WS-019561,P290,1,2026-07-01,Wrong model,151,Online
+WS-019574,P047,1,2026-07-03,Defective,1172,Online
+WS-019649,P298,2,2026-07-03,Defective,168,Online
+WS-020003,P003,1,2026-07-03,Defective,1889,Online
+WS-020232,P261,1,2026-07-03,Wrong model,142,Online
+WS-019964,P103,1,2026-07-03,Damaged,4902,Online
+WS-019717,P234,1,2026-07-03,Changed mind,95,Online
+WS-019792,P047,1,2026-07-04,Changed mind,95,Online
+WS-020015,P279,1,2026-07-04,Wrong model,97,Online
+WS-019769,P297,4,2026-07-04,Changed mind,100,Online
+WS-020049,P290,1,2026-07-04,Changed mind,90,Online
+WS-019625,P026,1,2026-07-05,Defective,2119,Online
+WS-020009,P269,1,2026-07-05,Wrong model,104,Online
+WS-020154,P281,1,2026-07-05,Wrong model,100,Online
+WS-019824,P298,1,2026-07-06,Changed mind,95,Online
+WS-019668,P290,1,2026-07-06,Wrong model,166,Online
+WS-020145,P037,1,2026-07-08,Changed mind,150,Online
+WS-020127,P241,2,2026-07-08,Changed mind,95,Online
+WS-019820,P273,1,2026-07-08,Wrong model,91,Online
+WS-020370,P020,1,2026-07-08,Changed mind,95,Online
+WS-020403,P162,1,2026-07-08,Changed mind,95,Online
+WS-020347,P282,2,2026-07-09,Defective,168,Online
+WS-020470,P296,1,2026-07-09,Defective,182,Online
+WS-020242,P279,1,2026-07-11,Changed mind,95,Online
+WS-020214,P289,3,2026-07-11,Wrong model,153,Online
+WS-020030,P155,1,2026-07-11,Changed mind,100,Online
+WS-020110,P269,1,2026-07-11,Wrong model,144,Online
+WS-020451,P278,2,2026-07-12,Changed mind,135,Online
+WS-020317,P279,1,2026-07-12,Changed mind,135,Online
+WS-019914,P004,1,2026-07-12,Defective,2309,Online
+WS-020327,P274,1,2026-07-13,Changed mind,100,Online
+WS-020531,P290,3,2026-07-13,Wrong model,194,Online
+WS-020054,P251,2,2026-07-13,Wrong model,144,Online
+WS-020349,P267,1,2026-07-13,Wrong model,143,Online
+WS-020326,P286,1,2026-07-13,Defective,109,Online
+WS-020379,P285,1,2026-07-14,Wrong model,102,Online
+WS-020509,P207,1,2026-07-14,Defective,173,Online
+WS-020483,P252,1,2026-07-14,Wrong model,152,Online
+WS-020342,P293,1,2026-07-14,Wrong model,142,Online
+WS-019964,P137,1,2026-07-14,Defective,1142,Online
+WS-020391,P254,1,2026-07-15,Wrong model,103,Online
+WS-020319,P252,1,2026-07-15,Changed mind,100,Online
+WS-020404,P290,1,2026-07-15,Wrong model,111,Online
+WS-020176,P050,1,2026-07-15,Defective,920,Online
+WS-020145,P297,1,2026-07-16,Wrong model,152,Online
+WS-020154,P259,1,2026-07-16,Wrong model,97,Online
+WS-020791,P270,1,2026-07-17,Wrong model,153,Online
+WS-020395,P289,3,2026-07-17,Defective,104,Online
+WS-020885,P290,1,2026-07-18,Changed mind,90,Online
+WS-020827,P291,1,2026-07-18,Wrong model,95,Online
+WS-020542,P270,1,2026-07-18,Wrong model,153,Online
+WS-020222,P024,1,2026-07-19,Changed mind,140,Online
+WS-020257,P299,1,2026-07-19,Wrong model,108,Online
+WS-020633,P270,3,2026-07-19,Wrong model,105,Online
+WS-020388,P277,1,2026-07-20,Defective,95,Online
+WS-020240,P042,1,2026-07-20,Changed mind,95,Online
+WS-020779,P290,1,2026-07-20,Defective,165,Online
+WS-020367,P209,1,2026-07-20,Changed mind,100,Online
+WS-020866,P296,1,2026-07-21,Wrong model,149,Online
+WS-020323,P001,1,2026-07-21,Changed mind,95,Online
+WS-021043,P049,1,2026-07-22,Defective,1394,Online
+WS-020291,P275,1,2026-07-22,Changed mind,90,Online
+WS-020667,P282,1,2026-07-22,Defective,104,Online
+WS-020570,P297,1,2026-07-22,Changed mind,95,Online
+WS-020325,P259,1,2026-07-23,Wrong model,132,Online
+WS-020552,P086,1,2026-07-23,Changed mind,95,Online
+WS-020938,P062,1,2026-07-23,Changed mind,100,Online
+WS-020592,P285,1,2026-07-24,Changed mind,90,Online
+WS-020905,P237,1,2026-07-24,Changed mind,145,Online
+WS-020898,P279,2,2026-07-25,Wrong model,150,Online
+WS-020676,P010,2,2026-07-25,Changed mind,100,Online
+WS-020998,P227,1,2026-07-25,Changed mind,95,Online
+WS-021000,P269,1,2026-07-25,Wrong model,149,Online
+WS-020648,P175,1,2026-07-25,Changed mind,90,Online
+WS-021026,P253,1,2026-07-25,Wrong model,91,Online
+WS-020487,P278,1,2026-07-25,Wrong model,103,Online
+WS-021039,P163,1,2026-07-26,Defective,136,Online
+WS-020477,P279,3,2026-07-26,Wrong model,152,Online
+WS-020650,P162,1,2026-07-26,Changed mind,140,Online
+WS-020639,P275,1,2026-07-26,Wrong model,146,Online
+WS-020802,P221,1,2026-07-26,Changed mind,100,Online
+WS-020783,P279,1,2026-07-27,Defective,104,Online
+WS-021056,P290,2,2026-07-27,Changed mind,95,Online
+WS-021003,P282,2,2026-07-27,Wrong model,105,Online
+WS-020852,P299,2,2026-07-28,Changed mind,90,Online
+WS-020947,P256,1,2026-07-28,Wrong model,152,Online
+WS-021348,P278,2,2026-07-29,Changed mind,135,Online
+WS-021217,P126,1,2026-07-29,Damaged,3942,Online
+WS-021108,P291,3,2026-07-29,Wrong model,104,Online
+WS-020591,P279,1,2026-07-29,Wrong model,137,Online
+WS-021234,P039,1,2026-07-30,Defective,2387,Online
+WS-021219,P107,1,2026-07-30,Damaged,4007,Online
+WS-021406,P014,1,2026-07-30,Changed mind,140,Online
+WS-020854,P285,2,2026-07-30,Changed mind,90,Online
+WS-020738,P055,1,2026-07-31,Defective,849,Online
+WS-021444,P171,1,2026-07-31,Changed mind,100,Online
+WS-021275,P051,1,2026-07-31,Defective,1490,Online
+WS-020738,P278,2,2026-08-01,Changed mind,90,Online
+WS-020796,P266,2,2026-08-02,Changed mind,140,Online
+WS-020962,P278,1,2026-08-02,Wrong model,143,Online
+WS-021159,P116,1,2026-08-03,Damaged,3636,Online
+WS-021434,P261,1,2026-08-03,Wrong model,152,Online
+WS-020834,P289,2,2026-08-03,Wrong model,97,Online
+WS-021474,P076,1,2026-08-03,Defective,1952,Online
+WS-021237,P290,3,2026-08-04,Wrong model,144,Online
+WS-021513,P289,1,2026-08-04,Wrong model,96,Online
+WS-021122,P038,1,2026-08-04,Defective,740,Online
+WS-021576,P184,1,2026-08-05,Changed mind,95,Online
+WS-021622,P244,1,2026-08-05,Changed mind,150,Online
+WS-021289,P290,1,2026-08-05,Wrong model,111,Online
+WS-021358,P092,1,2026-08-06,Changed mind,100,Online
+WS-021484,P279,1,2026-08-06,Wrong model,97,Online
+WS-021539,P275,1,2026-08-06,Wrong model,91,Online
+WS-021157,P179,2,2026-08-06,Changed mind,100,Online
+WS-021029,P299,1,2026-08-06,Changed mind,90,Online
+WS-021227,P060,1,2026-08-06,Defective,2166,Online
+WS-021000,P288,1,2026-08-06,Wrong model,147,Online
+WS-021043,P023,1,2026-08-08,Defective,863,Online
+WS-021055,P274,1,2026-08-08,Changed mind,140,Online
+WS-021026,P268,1,2026-08-08,Changed mind,90,Online
+WS-021158,P217,1,2026-08-08,Changed mind,95,Online
+WS-021402,P276,2,2026-08-08,Changed mind,90,Online
+WS-021187,P292,1,2026-08-08,Wrong model,107,Online
+WS-021738,P221,1,2026-08-08,Changed mind,100,Online
+WS-021354,P179,2,2026-08-09,Changed mind,95,Online
+WS-021330,P047,1,2026-08-09,Changed mind,90,Online
+WS-021691,P288,1,2026-08-10,Wrong model,102,Online
+WS-021457,P299,1,2026-08-10,Wrong model,143,Online
+WS-021538,P297,1,2026-08-11,Wrong model,97,Online
+WS-021805,P174,1,2026-08-11,Changed mind,90,Online
+WS-021249,P263,1,2026-08-11,Changed mind,135,Online
+WS-021768,P121,1,2026-08-12,Damaged,4198,Online
+WS-021894,P292,2,2026-08-13,Wrong model,109,Online
+WS-021415,P258,1,2026-08-13,Changed mind,90,Online
+WS-021715,P270,3,2026-08-13,Wrong model,100,Online
+WS-021770,P292,2,2026-08-13,Defective,197,Online
+WS-022030,P293,1,2026-08-14,Defective,154,Online
+WS-021939,P252,1,2026-08-15,Wrong model,92,Online
+WS-021790,P104,1,2026-08-15,Damaged,3178,Online
+WS-021958,P286,1,2026-08-15,Wrong model,102,Online
+WS-022066,P252,2,2026-08-16,Wrong model,145,Online
+WS-021961,P275,1,2026-08-16,Changed mind,90,Online
+WS-021626,P277,1,2026-08-16,Wrong model,146,Online
+WS-022084,P262,1,2026-08-16,Wrong model,102,Online
+WS-021756,P268,1,2026-08-17,Wrong model,100,Online
+WS-022192,P276,1,2026-08-17,Changed mind,95,Online
+WS-021939,P290,1,2026-08-18,Changed mind,90,Online
+WS-021977,P280,1,2026-08-18,Wrong model,91,Online
+WS-021922,P282,2,2026-08-18,Wrong model,95,Online
+WS-021802,P290,1,2026-08-18,Defective,156,Online
+WS-022023,P256,1,2026-08-19,Changed mind,100,Online
+WS-022078,P275,3,2026-08-19,Changed mind,130,Online
+WS-021960,P259,2,2026-08-19,Changed mind,90,Online
+WS-022148,P151,1,2026-08-20,Changed mind,100,Online
+WS-021661,P290,2,2026-08-20,Defective,223,Online
+WS-021577,P269,1,2026-08-20,Wrong model,154,Online
+WS-021555,P102,1,2026-08-20,Damaged,3225,Online
+WS-021962,P244,1,2026-08-20,Changed mind,140,Online
+WS-021633,P028,2,2026-08-21,Changed mind,90,Online
+WS-021958,P273,1,2026-08-21,Wrong model,101,Online
+WS-022078,P258,1,2026-08-22,Wrong model,134,Online
+WS-021712,P252,2,2026-08-22,Wrong model,105,Online
+WS-022376,P151,2,2026-08-22,Changed mind,145,Online
+WS-022381,P289,2,2026-08-22,Wrong model,152,Online
+WS-022319,P243,1,2026-08-22,Changed mind,90,Online
+WS-022037,P014,1,2026-08-23,Defective,2505,Online
+WS-022007,P287,1,2026-08-23,Wrong model,145,Online
+WS-022313,P045,1,2026-08-23,Changed mind,90,Online
+WS-021685,P292,1,2026-08-23,Wrong model,142,Online
+WS-022070,P297,3,2026-08-23,Changed mind,135,Online
+WS-022050,P273,1,2026-08-25,Wrong model,96,Online
+WS-022457,P282,2,2026-08-25,Defective,154,Online
+WS-022338,P188,1,2026-08-25,Changed mind,100,Online
+WS-021774,P284,1,2026-08-25,Wrong model,156,Online
+WS-022487,P017,1,2026-08-26,Changed mind,100,Online
+WS-022463,P297,1,2026-08-26,Wrong model,147,Online
+WS-021862,P026,1,2026-08-26,Changed mind,90,Online
+WS-022584,P266,3,2026-08-27,Wrong model,107,Online
+WS-021921,P271,2,2026-08-27,Changed mind,95,Online
+WS-022127,P184,1,2026-08-27,Defective,264,Online
+WS-022566,P279,1,2026-08-28,Changed mind,150,Online
+WS-022080,P258,1,2026-08-28,Wrong model,94,Online
+WS-022597,P171,1,2026-08-29,Changed mind,90,Online
+WS-021984,P282,1,2026-08-29,Wrong model,92,Online
+WS-022106,P286,1,2026-08-29,Wrong model,102,Online
+WS-022320,P275,2,2026-08-29,Changed mind,95,Online
+WS-022800,P290,2,2026-08-30,Wrong model,123,Online
+WS-022648,P168,1,2026-08-30,Defective,203,Online
+WS-021997,P281,2,2026-08-30,Wrong model,109,Online
+WS-022421,P023,2,2026-08-30,Defective,1675,Online
+WS-022143,P274,1,2026-08-31,Changed mind,100,Online
+WS-022653,P277,2,2026-08-31,Wrong model,97,Online
+WS-022209,P290,2,2026-08-31,Changed mind,90,Online
+WS-022904,P192,1,2026-08-31,Defective,171,Online
+WS-022752,P277,1,2026-09-01,Defective,100,Online
+WS-022191,P040,1,2026-09-01,Changed mind,90,Online
+WS-022756,P060,1,2026-09-01,Defective,2212,Online
+WS-022559,P290,1,2026-09-01,Changed mind,140,Online
+WS-022531,P155,1,2026-09-01,Changed mind,95,Online
+WS-022355,P271,1,2026-09-01,Wrong model,102,Online
+WS-022806,P216,1,2026-09-02,Defective,179,Online
+WS-022895,P300,1,2026-09-02,Wrong model,102,Online
+WS-022559,P289,1,2026-09-03,Wrong model,141,Online
+WS-022170,P105,1,2026-09-03,Changed mind,160,Online
+WS-022452,P115,1,2026-09-03,Damaged,2644,Online
+WS-022615,P273,1,2026-09-03,Wrong model,141,Online
+WS-022483,P063,1,2026-09-03,Defective,3424,Online
+WS-023040,P252,1,2026-09-03,Defective,149,Online
+WS-023023,P289,1,2026-09-03,Wrong model,91,Online
+WS-022376,P195,1,2026-09-04,Defective,319,Online
+WS-023041,P196,1,2026-09-04,Changed mind,95,Online
+WS-022676,P290,1,2026-09-04,Changed mind,90,Online
+WS-022355,P022,1,2026-09-05,Defective,916,Online
+WS-023094,P226,1,2026-09-05,Defective,227,Online
+WS-022813,P255,2,2026-09-07,Wrong model,162,Online
+WS-022975,P171,2,2026-09-07,Defective,173,Online
+WS-023277,P252,1,2026-09-08,Changed mind,90,Online
+WS-022495,P278,1,2026-09-08,Wrong model,144,Online
+WS-022528,P279,3,2026-09-08,Changed mind,90,Online
+WS-022557,P255,1,2026-09-08,Changed mind,100,Online
+WS-022583,P298,1,2026-09-08,Wrong model,104,Online
+WS-022764,P241,1,2026-09-08,Defective,361,Online
+WS-022639,P298,1,2026-09-09,Wrong model,104,Online
+WS-022712,P028,1,2026-09-09,Defective,901,Online
+WS-023053,P282,2,2026-09-09,Wrong model,95,Online
+WS-022587,P091,1,2026-09-09,Defective,6810,Online
+WS-023040,P293,1,2026-09-09,Changed mind,140,Online
+WS-022843,P253,1,2026-09-09,Changed mind,140,Online
+WS-022834,P283,2,2026-09-09,Wrong model,107,Online
+WS-022865,P280,1,2026-09-09,Defective,100,Online
+WS-022749,P037,1,2026-09-09,Defective,2083,Online
+WS-022605,P259,1,2026-09-10,Defective,139,Online
+WS-023219,P166,1,2026-09-10,Defective,449,Online
+WS-023327,P268,1,2026-09-10,Wrong model,155,Online
+WS-022890,P278,1,2026-09-12,Changed mind,100,Online
+WS-022967,P189,1,2026-09-12,Changed mind,130,Online
+WS-023348,P156,1,2026-09-13,Changed mind,90,Online
+WS-023418,P204,1,2026-09-13,Changed mind,100,Online
+WS-023421,P026,1,2026-09-13,Changed mind,135,Online
+WS-023458,P163,1,2026-09-13,Changed mind,140,Online
+WS-023187,P279,1,2026-09-13,Changed mind,95,Online
+WS-022802,P083,1,2026-09-13,Changed mind,100,Online
+WS-023011,P299,2,2026-09-13,Wrong model,162,Online
+WS-022925,P026,1,2026-09-14,Changed mind,90,Online
+WS-023461,P144,1,2026-09-14,Defective,5172,Online
+WS-023528,P297,1,2026-09-14,Changed mind,90,Online
+WS-023413,P273,1,2026-09-14,Wrong model,91,Online
+WS-023142,P272,1,2026-09-15,Wrong model,142,Online
+WS-022931,P261,1,2026-09-15,Changed mind,95,Online
+WS-022906,P292,1,2026-09-15,Wrong model,137,Online
+WS-023186,P138,1,2026-09-16,Damaged,3950,Online
+WS-022974,P279,1,2026-09-16,Changed mind,150,Online
+WS-023299,P199,1,2026-09-16,Changed mind,95,Online
+WS-023659,P063,1,2026-09-17,Defective,3484,Online
+WS-022915,P279,1,2026-09-18,Wrong model,142,Online
+WS-023675,P191,1,2026-09-18,Defective,203,Online
+WS-023567,P029,1,2026-09-18,Defective,2636,Online
+WS-023554,P151,1,2026-09-19,Defective,201,Online
+WS-023827,P265,1,2026-09-19,Wrong model,107,Online
+WS-023876,P262,1,2026-09-19,Wrong model,102,Online
+WS-023116,P296,1,2026-09-19,Wrong model,100,Online
+WS-022995,P250,1,2026-09-19,Changed mind,90,Online
+WS-023055,P262,1,2026-09-19,Wrong model,97,Online
+WS-023233,P292,1,2026-09-20,Defective,123,Online
+WS-023424,P296,1,2026-09-20,Defective,133,Online
+WS-023174,P268,1,2026-09-20,Defective,169,Online
+WS-023044,P259,2,2026-09-20,Wrong model,100,Online
+WS-023944,P172,1,2026-09-21,Changed mind,140,Online
+WS-023415,P290,1,2026-09-21,Wrong model,162,Online
+WS-023969,P255,1,2026-09-21,Changed mind,95,Online
+WS-023472,P274,2,2026-09-22,Wrong model,102,Online
+WS-023254,P280,1,2026-09-22,Wrong model,91,Online
+WS-023716,P279,3,2026-09-22,Wrong model,102,Online
+WS-023725,P001,2,2026-09-22,Changed mind,95,Online
+WS-024040,P122,1,2026-09-23,Defective,5581,Online
+WS-024015,P045,1,2026-09-23,Defective,901,Online
+WS-023283,P269,1,2026-09-23,Changed mind,95,Online
+WS-023842,P296,1,2026-09-23,Changed mind,100,Online
+WS-023513,P290,2,2026-09-23,Changed mind,95,Online
+WS-023459,P175,1,2026-09-23,Changed mind,135,Online
+WS-023887,P299,3,2026-09-24,Changed mind,95,Online
+WS-023300,P022,1,2026-09-24,Changed mind,100,Online
+WS-023261,P222,1,2026-09-24,Defective,220,Online
+WS-023461,P129,1,2026-09-24,Defective,1655,Online
+WS-023741,P294,1,2026-09-25,Changed mind,95,Online
+WS-023520,P293,2,2026-09-25,Wrong model,100,Online
+WS-023793,P273,2,2026-09-25,Wrong model,102,Online
+WS-023775,P271,1,2026-09-25,Wrong model,142,Online
+WS-023275,P255,1,2026-09-25,Defective,124,Online
+WS-023765,P209,2,2026-09-26,Defective,330,Online
+WS-023446,P292,1,2026-09-26,Defective,163,Online
+WS-024160,P195,1,2026-09-26,Changed mind,90,Online
+WS-023359,P290,1,2026-09-26,Defective,166,Online
+WS-024273,P130,1,2026-09-27,Damaged,5317,Online
+WS-023997,P298,1,2026-09-27,Wrong model,134,Online
+WS-024253,P085,1,2026-09-27,Changed mind,145,Online
+WS-024038,P290,1,2026-09-27,Wrong model,112,Online
+WS-023517,P200,1,2026-09-27,Changed mind,95,Online
+WS-023528,P254,1,2026-09-27,Wrong model,98,Online
+WS-023879,P275,1,2026-09-27,Changed mind,95,Online
+WS-024306,P252,1,2026-09-28,Wrong model,97,Online
+WS-024161,P253,1,2026-09-28,Wrong model,136,Online
+WS-024343,P252,1,2026-09-28,Changed mind,90,Online
+WS-023480,P199,1,2026-09-28,Changed mind,135,Online
+WS-023773,P262,1,2026-09-28,Changed mind,150,Online
+WS-024458,P291,2,2026-09-29,Wrong model,104,Online
+WS-024405,P171,1,2026-09-29,Changed mind,130,Online
+WS-023448,P282,2,2026-09-29,Wrong model,100,Online
+WS-023892,P296,1,2026-09-29,Defective,188,Online
+WS-024324,P137,1,2026-09-30,Changed mind,155,Online
+WS-023506,P293,1,2026-09-30,Defective,104,Online
+WS-023559,P184,2,2026-09-30,Changed mind,95,Online
+WS-023953,P297,2,2026-09-30,Wrong model,105,Online
+WS-024388,P024,1,2026-10-01,Changed mind,90,Online
+WS-024571,P289,1,2026-10-01,Wrong model,101,Online
+WS-023885,P175,1,2026-10-01,Changed mind,100,Online
+WS-023713,P297,1,2026-10-01,Wrong model,102,Online
+WS-023910,P028,1,2026-10-01,Defective,906,Online
+WS-023704,P279,1,2026-10-01,Wrong model,147,Online
+WS-023993,P297,1,2026-10-01,Defective,104,Online
+WS-023692,P259,1,2026-10-02,Changed mind,100,Online
+WS-023855,P296,1,2026-10-02,Wrong model,100,Online
+WS-023659,P084,1,2026-10-02,Changed mind,150,Online
+WS-024148,P282,1,2026-10-02,Wrong model,137,Online
+WS-024344,P221,1,2026-10-03,Changed mind,95,Online
+WS-024437,P227,1,2026-10-03,Changed mind,140,Online
+WS-024615,P288,1,2026-10-03,Changed mind,145,Online
+WS-024522,P284,1,2026-10-04,Wrong model,116,Online
+WS-024141,P279,3,2026-10-04,Wrong model,97,Online
+WS-024338,P171,1,2026-10-04,Changed mind,100,Online
+WS-024223,P270,1,2026-10-04,Wrong model,94,Online
+WS-024311,P273,2,2026-10-04,Changed mind,95,Online
+WS-024438,P266,1,2026-10-05,Changed mind,145,Online
+WS-024114,P272,1,2026-10-05,Changed mind,145,Online
+WS-024356,P293,3,2026-10-05,Changed mind,150,Online
+WS-023789,P033,1,2026-10-05,Changed mind,100,Online
+WS-024188,P286,2,2026-10-06,Changed mind,95,Online
+WS-024736,P171,1,2026-10-06,Defective,186,Online
+WS-024430,P291,1,2026-10-06,Wrong model,95,Online
+WS-024681,P273,1,2026-10-06,Changed mind,140,Online
+WS-024195,P047,1,2026-10-06,Defective,1155,Online
+WS-024844,P297,1,2026-10-07,Wrong model,92,Online
+WS-024393,P155,1,2026-10-07,Changed mind,95,Online
+WS-024454,P257,1,2026-10-07,Wrong model,148,Online
+WS-024479,P290,1,2026-10-07,Changed mind,95,Online
+WS-024732,P008,1,2026-10-09,Defective,1303,Online
+WS-024118,P269,3,2026-10-09,Changed mind,150,Online
+WS-024094,P074,2,2026-10-10,Changed mind,145,Online
+WS-024910,P284,1,2026-10-10,Changed mind,90,Online
+WS-024484,P195,2,2026-10-11,Changed mind,145,Online
+WS-024743,P278,2,2026-10-11,Wrong model,137,Online
+WS-024673,P115,1,2026-10-11,Damaged,2654,Online
+WS-024614,P253,2,2026-10-11,Wrong model,97,Online
+WS-024393,P262,1,2026-10-12,Defective,104,Online
+WS-024270,P017,1,2026-10-12,Defective,3621,Online
+WS-024874,P162,1,2026-10-12,Changed mind,95,Online
+WS-024815,P280,3,2026-10-13,Wrong model,98,Online
+WS-024464,P262,2,2026-10-14,Changed mind,95,Online
+WS-025088,P276,1,2026-10-14,Wrong model,97,Online
+WS-024885,P019,1,2026-10-15,Defective,1743,Online
+WS-024992,P265,1,2026-10-15,Wrong model,102,Online
+WS-024675,P257,2,2026-10-15,Changed mind,90,Online
+WS-024761,P103,1,2026-10-15,Changed mind,155,Online
+WS-024493,P299,2,2026-10-15,Wrong model,107,Online
+WS-024793,P087,1,2026-10-16,Defective,1869,Online
+WS-024497,P277,1,2026-10-16,Wrong model,141,Online
+WS-024995,P036,1,2026-10-16,Defective,2271,Online
+WS-024892,P294,1,2026-10-16,Wrong model,103,Online
+WS-024659,P238,1,2026-10-16,Changed mind,95,Online
+WS-025192,P023,1,2026-10-16,Changed mind,90,Online
+WS-024643,P255,1,2026-10-17,Wrong model,101,Online
+WS-025045,P275,1,2026-10-17,Defective,95,Online
+WS-025099,P297,1,2026-10-17,Wrong model,92,Online
+WS-025016,P258,1,2026-10-17,Wrong model,94,Online
+WS-025251,P032,1,2026-10-17,Defective,775,Online
+WS-025367,P016,2,2026-10-18,Defective,1898,Online
+WS-024697,P298,1,2026-10-18,Changed mind,135,Online
+WS-025030,P276,1,2026-10-18,Wrong model,102,Online
+WS-025361,P289,1,2026-10-19,Wrong model,101,Online
+WS-024600,P297,2,2026-10-19,Wrong model,100,Online
+WS-024859,P290,3,2026-10-20,Wrong model,195,Online
+WS-024932,P026,1,2026-10-20,Defective,2208,Online
+WS-025443,P274,2,2026-10-21,Wrong model,107,Online
+WS-024715,P277,2,2026-10-21,Wrong model,102,Online
+WS-025536,P163,1,2026-10-22,Defective,131,Online
+WS-025093,P229,1,2026-10-22,Defective,216,Online
+WS-025547,P128,1,2026-10-23,Damaged,2910,Online
+WS-025278,P253,1,2026-10-23,Wrong model,91,Online
+WS-024976,P297,1,2026-10-23,Changed mind,100,Online
+WS-025532,P261,2,2026-10-24,Wrong model,105,Online
+WS-025295,P290,2,2026-10-24,Wrong model,173,Online
+WS-024881,P108,1,2026-10-24,Damaged,15329,Online
+WS-025016,P290,1,2026-10-24,Changed mind,90,Online
+WS-025173,P010,1,2026-10-25,Defective,2871,Online
+WS-025625,P292,1,2026-10-25,Wrong model,107,Online
+WS-025438,P255,1,2026-10-25,Wrong model,101,Online
+WS-025361,P196,1,2026-10-25,Changed mind,100,Online
+WS-025135,P188,1,2026-10-25,Changed mind,95,Online
+WS-025598,P252,1,2026-10-26,Wrong model,97,Online
+WS-024965,P269,2,2026-10-26,Changed mind,140,Online
+WS-025585,P082,1,2026-10-27,Defective,2792,Online
+WS-025479,P091,1,2026-10-27,Changed mind,95,Online
+WS-025706,P097,1,2026-10-27,Defective,1864,Online
+WS-025425,P258,2,2026-10-27,Wrong model,137,Online
+WS-025738,P188,1,2026-10-28,Changed mind,90,Online
+WS-025414,P293,1,2026-10-28,Changed mind,135,Online
+WS-025359,P278,1,2026-10-28,Wrong model,98,Online
+WS-025468,P190,1,2026-10-28,Changed mind,130,Online
+WS-025638,P009,1,2026-10-29,Defective,1383,Online
+WS-025057,P181,1,2026-10-29,Changed mind,90,Online
+WS-025701,P092,1,2026-10-29,Defective,1971,Online
+WS-025456,P291,1,2026-10-29,Wrong model,105,Online
+WS-025753,P043,1,2026-10-30,Defective,5112,Online
+WS-025733,P291,1,2026-10-30,Wrong model,95,Online
+WS-025642,P290,1,2026-10-30,Changed mind,95,Online
+WS-025389,P263,1,2026-10-30,Changed mind,100,Online
+WS-025494,P289,2,2026-10-31,Wrong model,92,Online
+WS-025312,P212,1,2026-10-31,Changed mind,100,Online
+WS-025322,P210,1,2026-10-31,Defective,239,Online
+WS-025544,P284,1,2026-11-02,Wrong model,121,Online
+WS-025535,P273,2,2026-11-02,Changed mind,90,Online
+WS-025698,P299,1,2026-11-02,Wrong model,108,Online
+WS-025452,P279,2,2026-11-02,Changed mind,140,Online
+WS-025265,P231,1,2026-11-02,Changed mind,90,Online
+WS-026115,P186,1,2026-11-03,Changed mind,140,Online
+WS-025938,P275,1,2026-11-03,Changed mind,130,Online
+WS-026076,P254,2,2026-11-03,Changed mind,90,Online
+WS-025948,P017,1,2026-11-03,Defective,3616,Online
+WS-025361,P069,1,2026-11-03,Changed mind,100,Online
+WS-025369,P279,2,2026-11-04,Wrong model,95,Online
+WS-025388,P272,3,2026-11-04,Wrong model,97,Online
+WS-026023,P279,1,2026-11-05,Wrong model,97,Online
+WS-025753,P295,1,2026-11-05,Wrong model,97,Online
+WS-026224,P253,1,2026-11-06,Wrong model,151,Online
+WS-025898,P273,3,2026-11-06,Defective,114,Online
+WS-025947,P040,1,2026-11-07,Changed mind,95,Online
+WS-025924,P277,2,2026-11-08,Wrong model,97,Online
+WS-025681,P178,1,2026-11-08,Changed mind,135,Online
+WS-026152,P290,1,2026-11-08,Wrong model,152,Online
+WS-026042,P255,1,2026-11-09,Wrong model,96,Online
+WS-026329,P257,1,2026-11-09,Wrong model,94,Online
+WS-025584,P277,1,2026-11-09,Wrong model,96,Online
+WS-026410,P016,1,2026-11-10,Defective,976,Online
+WS-026182,P279,1,2026-11-10,Wrong model,97,Online
+WS-026151,P276,1,2026-11-11,Changed mind,95,Online
+WS-025723,P259,1,2026-11-11,Wrong model,97,Online
+WS-026280,P267,1,2026-11-11,Wrong model,148,Online
+WS-025720,P289,1,2026-11-11,Changed mind,145,Online
+WS-025964,P300,2,2026-11-11,Wrong model,145,Online
+WS-025939,P297,1,2026-11-11,Defective,99,Online
+WS-026473,P052,1,2026-11-12,Defective,841,Online
+WS-026224,P289,3,2026-11-12,Changed mind,150,Online
+WS-026138,P275,1,2026-11-12,Wrong model,131,Online
+WS-026454,P222,1,2026-11-13,Changed mind,95,Online
+WS-026211,P275,2,2026-11-14,Wrong model,97,Online
+WS-025849,P147,1,2026-11-14,Changed mind,100,Online
+WS-025976,P080,1,2026-11-14,Changed mind,90,Online
+WS-026161,P180,1,2026-11-14,Changed mind,95,Online
+WS-026629,P038,1,2026-11-15,Defective,786,Online
+WS-026629,P282,1,2026-11-15,Wrong model,132,Online
+WS-025979,P076,1,2026-11-15,Defective,1999,Online
+WS-026080,P196,1,2026-11-15,Defective,1179,Online
+WS-026226,P061,1,2026-11-15,Changed mind,100,Online
+WS-026356,P297,1,2026-11-15,Wrong model,102,Online
+WS-026339,P300,1,2026-11-16,Wrong model,132,Online
+WS-026601,P165,1,2026-11-17,Defective,214,Online
+WS-026730,P270,1,2026-11-17,Changed mind,140,Online
+WS-026751,P280,1,2026-11-17,Wrong model,101,Online
+WS-026755,P297,1,2026-11-18,Wrong model,97,Online
+WS-026717,P237,1,2026-11-18,Defective,302,Online
+WS-026247,P177,1,2026-11-18,Changed mind,100,Online
+WS-026126,P299,1,2026-11-19,Defective,333,Online
+WS-026480,P290,1,2026-11-19,Wrong model,112,Online
+WS-026731,P014,1,2026-11-19,Changed mind,90,Online
+WS-026162,P023,1,2026-11-19,Defective,883,Online
+WS-026723,P290,1,2026-11-20,Wrong model,157,Online
+WS-026894,P278,1,2026-11-20,Wrong model,98,Online
+WS-026893,P105,1,2026-11-20,Damaged,2304,Online
+WS-026219,P292,1,2026-11-20,Changed mind,145,Online
+WS-026454,P246,1,2026-11-20,Changed mind,95,Online
+WS-026612,P252,1,2026-11-21,Wrong model,102,Online
+WS-026157,P297,2,2026-11-21,Wrong model,100,Online
+WS-026787,P228,1,2026-11-21,Changed mind,150,Online
+WS-026275,P297,2,2026-11-21,Defective,109,Online
+WS-026687,P272,1,2026-11-22,Defective,99,Online
+WS-026274,P275,1,2026-11-22,Changed mind,145,Online
+WS-026998,P290,1,2026-11-23,Wrong model,112,Online
+WS-026597,P282,1,2026-11-23,Wrong model,152,Online
+WS-026910,P299,1,2026-11-24,Wrong model,98,Online
+WS-026472,P290,3,2026-11-24,Defective,294,Online
+WS-026685,P293,2,2026-11-25,Wrong model,140,Online
+WS-026874,P283,1,2026-11-25,Wrong model,144,Online
+WS-026883,P277,2,2026-11-25,Wrong model,97,Online
+WS-026913,P276,1,2026-11-25,Wrong model,142,Online
+WS-027027,P282,3,2026-11-26,Wrong model,102,Online
+WS-026989,P279,1,2026-11-26,Wrong model,142,Online
+WS-027308,P293,1,2026-11-27,Wrong model,142,Online
+WS-026724,P054,1,2026-11-27,Changed mind,140,Online
+WS-026859,P275,1,2026-11-28,Defective,150,Online
+WS-026873,P291,1,2026-11-28,Wrong model,100,Online
+WS-027128,P255,1,2026-11-29,Changed mind,95,Online
+WS-027328,P299,3,2026-11-29,Changed mind,135,Online
+WS-026997,P272,3,2026-11-29,Wrong model,142,Online
+WS-027123,P198,2,2026-11-29,Changed mind,95,Online
+WS-027616,P035,1,2026-11-30,Defective,1680,Online
+WS-027618,P027,1,2026-11-30,Changed mind,95,Online
+WS-027628,P289,1,2026-11-30,Wrong model,136,Online
+WS-027557,P299,1,2026-11-30,Wrong model,98,Online
+WS-027591,P275,2,2026-11-30,Changed mind,100,Online
+WS-027546,P277,1,2026-11-30,Wrong model,91,Online
+WS-027540,P027,1,2026-11-30,Defective,705,Online
+WS-027521,P026,1,2026-11-30,Defective,2208,Online
+WS-027518,P123,1,2026-11-30,Defective,1331,Online
+WS-027515,P222,1,2026-11-30,Defective,225,Online
+WS-027499,P222,1,2026-11-30,Changed mind,95,Online
+WS-027496,P268,1,2026-11-30,Changed mind,95,Online
+WS-027481,P258,2,2026-11-30,Wrong model,107,Online
+WS-027479,P277,1,2026-11-30,Wrong model,136,Online
+WS-027883,P259,1,2026-11-30,Defective,104,Online
+WS-027876,P004,1,2026-11-30,Defective,2409,Online
+WS-027820,P290,2,2026-11-30,Defective,223,Online
+WS-027813,P039,1,2026-11-30,Defective,2485,Online
+WS-027802,P046,1,2026-11-30,Defective,3335,Online
+WS-027797,P195,1,2026-11-30,Changed mind,90,Online
+WS-027781,P292,1,2026-11-30,Wrong model,97,Online
+WS-027777,P256,2,2026-11-30,Defective,114,Online
+WS-027764,P268,2,2026-11-30,Wrong model,154,Online
+WS-027748,P190,1,2026-11-30,Changed mind,100,Online
+WS-027681,P278,3,2026-11-30,Wrong model,106,Online
+WS-027210,P294,1,2026-11-30,Wrong model,108,Online
+WS-027184,P157,1,2026-11-30,Changed mind,95,Online
+WS-027162,P284,1,2026-11-30,Changed mind,95,Online
+WS-027138,P271,2,2026-11-30,Changed mind,90,Online
+WS-027125,P259,1,2026-11-30,Wrong model,137,Online
+WS-027110,P290,2,2026-11-30,Changed mind,90,Online
+WS-027110,P286,1,2026-11-30,Wrong model,92,Online
+WS-027101,P275,1,2026-11-30,Wrong model,91,Online
+WS-027095,P121,1,2026-11-30,Damaged,4062,Online
+WS-027214,P282,1,2026-11-30,Defective,104,Online
+WS-027019,P237,2,2026-11-30,Changed mind,100,Online
+WS-026893,P144,1,2026-11-30,Damaged,8922,Online
+WS-026997,P289,1,2026-11-30,Wrong model,136,Online
+WS-027913,P297,1,2026-11-30,Defective,99,Online
+WS-026976,P278,2,2026-11-30,Changed mind,90,Online
+WS-026913,P251,1,2026-11-30,Wrong model,145,Online
+WS-027458,P262,1,2026-11-30,Wrong model,147,Online
+WS-027215,P278,1,2026-11-30,Wrong model,134,Online
+WS-027432,P023,1,2026-11-30,Changed mind,145,Online
+WS-027430,P282,2,2026-11-30,Wrong model,95,Online
+WS-027426,P275,1,2026-11-30,Wrong model,96,Online
+WS-026906,P259,3,2026-11-30,Wrong model,102,Online
+WS-027412,P076,1,2026-11-30,Defective,2004,Online
+WS-027410,P117,1,2026-11-30,Defective,1566,Online
+WS-027373,P259,1,2026-11-30,Wrong model,152,Online
+WS-027221,P008,1,2026-11-30,Defective,1313,Online
+WS-027351,P272,2,2026-11-30,Wrong model,105,Online
+WS-027327,P258,2,2026-11-30,Wrong model,97,Online
+WS-027311,P125,1,2026-11-30,Changed mind,330,Online
+WS-026665,P262,1,2026-11-30,Wrong model,97,Online
+WS-027269,P259,1,2026-11-30,Defective,99,Online
+WS-027265,P142,1,2026-11-30,Damaged,4361,Online
+WS-027917,P299,1,2026-11-30,Wrong model,103,Online
+WS-000417,P290,2,2025-01-20,Wrong model,72,Offline
+WS-000473,P275,1,2025-01-24,Defective,44,Offline
+WS-000668,P169,2,2025-02-07,Changed mind,40,Offline
+WS-001084,P157,1,2025-02-14,Changed mind,40,Offline
+WS-001123,P279,2,2025-02-18,Wrong model,44,Offline
+WS-001305,P276,1,2025-02-25,Wrong model,42,Offline
+WS-001398,P088,1,2025-03-01,Changed mind,40,Offline
+WS-001360,P195,1,2025-03-03,Changed mind,40,Offline
+WS-001710,P140,1,2025-03-09,Changed mind,40,Offline
+WS-001660,P200,1,2025-03-20,Defective,698,Offline
+WS-001740,P291,1,2025-03-22,Wrong model,44,Offline
+WS-001701,P166,1,2025-03-22,Defective,377,Offline
+WS-001772,P271,1,2025-03-25,Wrong model,42,Offline
+WS-002165,P022,1,2025-03-29,Defective,810,Offline
+WS-002308,P274,2,2025-03-29,Wrong model,47,Offline
+WS-002058,P206,1,2025-04-03,Changed mind,40,Offline
+WS-002567,P282,1,2025-04-06,Wrong model,42,Offline
+WS-002525,P240,1,2025-04-10,Defective,277,Offline
+WS-002586,P298,1,2025-04-12,Wrong model,43,Offline
+WS-003823,P264,1,2025-05-09,Changed mind,40,Offline
+WS-004165,P290,3,2025-05-21,Changed mind,40,Offline
+WS-003945,P076,1,2025-05-23,Changed mind,40,Offline
+WS-004332,P288,3,2025-05-28,Wrong model,60,Offline
+WS-004232,P297,1,2025-06-06,Changed mind,40,Offline
+WS-004685,P290,1,2025-06-20,Wrong model,56,Offline
+WS-004865,P289,1,2025-06-24,Changed mind,40,Offline
+WS-005147,P278,2,2025-06-27,Changed mind,40,Offline
+WS-005217,P060,1,2025-07-01,Defective,2037,Offline
+WS-005375,P290,2,2025-07-04,Wrong model,72,Offline
+WS-005583,P286,1,2025-07-06,Wrong model,42,Offline
+WS-005575,P254,1,2025-07-08,Wrong model,48,Offline
+WS-006002,P262,1,2025-07-18,Wrong model,42,Offline
+WS-006266,P255,1,2025-08-02,Changed mind,40,Offline
+WS-006389,P233,1,2025-08-03,Changed mind,40,Offline
+WS-006342,P253,1,2025-08-04,Wrong model,41,Offline
+WS-006545,P296,1,2025-08-07,Wrong model,49,Offline
+WS-006970,P024,1,2025-08-17,Defective,1013,Offline
+WS-007055,P275,1,2025-08-28,Changed mind,40,Offline
+WS-007006,P213,2,2025-08-29,Changed mind,40,Offline
+WS-007284,P160,1,2025-08-31,Changed mind,40,Offline
+WS-007688,P279,1,2025-09-06,Changed mind,40,Offline
+WS-007830,P296,1,2025-09-09,Wrong model,49,Offline
+WS-007829,P163,1,2025-09-14,Changed mind,40,Offline
+WS-007934,P294,1,2025-09-14,Defective,72,Offline
+WS-007811,P282,1,2025-09-22,Changed mind,40,Offline
+WS-008849,P272,1,2025-10-06,Changed mind,40,Offline
+WS-008540,P272,1,2025-10-08,Wrong model,42,Offline
+WS-009004,P076,1,2025-10-17,Changed mind,40,Offline
+WS-009376,P290,2,2025-10-18,Changed mind,40,Offline
+WS-009486,P167,2,2025-10-22,Changed mind,40,Offline
+WS-009780,P240,1,2025-10-27,Changed mind,40,Offline
+WS-009556,P249,1,2025-11-05,Defective,625,Offline
+WS-010390,P226,2,2025-11-16,Changed mind,40,Offline
+WS-010336,P276,1,2025-11-17,Defective,49,Offline
+WS-010521,P076,1,2025-11-25,Defective,1836,Offline
+WS-011128,P261,1,2025-12-03,Defective,49,Offline
+WS-011385,P299,1,2025-12-04,Changed mind,40,Offline
+WS-010841,P225,2,2025-12-05,Defective,276,Offline
+WS-011622,P266,1,2025-12-13,Wrong model,42,Offline
+WS-011079,P277,1,2025-12-16,Wrong model,41,Offline
+WS-011674,P289,3,2025-12-17,Wrong model,43,Offline
+WS-011817,P218,1,2025-12-19,Changed mind,40,Offline
+WS-011693,P171,1,2025-12-24,Changed mind,40,Offline
+WS-011980,P290,2,2025-12-24,Wrong model,72,Offline
+WS-011862,P120,1,2025-12-25,Changed mind,40,Offline
+WS-011987,P279,3,2025-12-30,Changed mind,40,Offline
+WS-011968,P036,1,2026-01-03,Changed mind,40,Offline
+WS-012415,P282,1,2026-01-03,Wrong model,42,Offline
+WS-012516,P128,1,2026-01-05,Changed mind,40,Offline
+WS-012628,P200,2,2026-01-08,Changed mind,40,Offline
+WS-012526,P296,2,2026-01-10,Wrong model,58,Offline
+WS-012301,P252,1,2026-01-10,Wrong model,42,Offline
+WS-012890,P017,1,2026-01-17,Defective,3367,Offline
+WS-012516,P132,1,2026-01-19,Changed mind,40,Offline
+WS-013133,P209,1,2026-01-19,Changed mind,40,Offline
+WS-013742,P277,1,2026-02-12,Defective,44,Offline
+WS-013894,P298,3,2026-02-19,Wrong model,50,Offline
+WS-014151,P290,1,2026-03-02,Changed mind,40,Offline
+WS-014959,P290,5,2026-03-07,Wrong model,121,Offline
+WS-014967,P300,1,2026-03-08,Wrong model,42,Offline
+WS-014622,P273,2,2026-03-11,Wrong model,42,Offline
+WS-015494,P200,1,2026-03-27,Changed mind,40,Offline
+WS-015922,P225,1,2026-04-02,Defective,160,Offline
+WS-015834,P299,1,2026-04-10,Wrong model,48,Offline
+WS-016499,P288,1,2026-04-13,Changed mind,40,Offline
+WS-016152,P290,2,2026-04-13,Wrong model,72,Offline
+WS-016292,P273,1,2026-04-19,Defective,45,Offline
+WS-016753,P256,1,2026-04-22,Wrong model,42,Offline
+WS-016494,P297,1,2026-04-23,Wrong model,42,Offline
+WS-017225,P255,1,2026-05-12,Wrong model,46,Offline
+WS-017993,P257,1,2026-05-17,Wrong model,43,Offline
+WS-017761,P273,1,2026-05-24,Wrong model,41,Offline
+WS-018126,P278,1,2026-05-29,Wrong model,43,Offline
+WS-018473,P290,1,2026-06-02,Changed mind,40,Offline
+WS-019589,P266,1,2026-06-23,Changed mind,40,Offline
+WS-019877,P279,1,2026-06-28,Changed mind,40,Offline
+WS-019996,P293,1,2026-07-02,Defective,49,Offline
+WS-020025,P290,1,2026-07-09,Wrong model,56,Offline
+WS-019973,P292,1,2026-07-09,Wrong model,47,Offline
+WS-019996,P290,1,2026-07-11,Changed mind,40,Offline
+WS-020706,P278,1,2026-07-14,Wrong model,43,Offline
+WS-020249,P264,3,2026-07-16,Wrong model,57,Offline
+WS-020823,P290,1,2026-07-18,Wrong model,56,Offline
+WS-020616,P254,1,2026-07-23,Wrong model,48,Offline
+WS-020858,P222,1,2026-07-24,Changed mind,40,Offline
+WS-020707,P054,1,2026-07-26,Changed mind,40,Offline
+WS-020853,P285,1,2026-07-28,Defective,49,Offline
+WS-021023,P185,1,2026-07-31,Defective,555,Offline
+WS-021409,P253,1,2026-08-01,Wrong model,41,Offline
+WS-020824,P282,1,2026-08-03,Wrong model,42,Offline
+WS-021124,P018,1,2026-08-04,Defective,2584,Offline
+WS-021204,P272,1,2026-08-08,Wrong model,42,Offline
+WS-021568,P029,1,2026-08-09,Changed mind,40,Offline
+WS-022053,P276,1,2026-08-17,Wrong model,42,Offline
+WS-021535,P297,2,2026-08-19,Wrong model,45,Offline
+WS-022346,P258,3,2026-08-21,Changed mind,40,Offline
+WS-022396,P076,1,2026-08-23,Changed mind,40,Offline
+WS-022462,P259,2,2026-08-24,Changed mind,40,Offline
+WS-021839,P262,1,2026-08-26,Wrong model,42,Offline
+WS-021890,P288,2,2026-08-27,Wrong model,54,Offline
+WS-022807,P280,1,2026-08-29,Wrong model,41,Offline
+WS-022058,P280,1,2026-08-29,Defective,45,Offline
+WS-022549,P291,1,2026-08-31,Wrong model,45,Offline
+WS-023009,P249,1,2026-09-07,Changed mind,40,Offline
+WS-022670,P259,1,2026-09-12,Wrong model,42,Offline
+WS-022977,P291,1,2026-09-17,Changed mind,40,Offline
+WS-023215,P266,2,2026-09-21,Wrong model,45,Offline
+WS-023583,P076,1,2026-09-22,Defective,1944,Offline
+WS-023176,P273,3,2026-09-22,Wrong model,43,Offline
+WS-023376,P065,1,2026-09-26,Defective,5631,Offline
+WS-023995,P050,1,2026-09-30,Changed mind,40,Offline
+WS-024624,P092,1,2026-10-03,Defective,1916,Offline
+WS-024631,P244,1,2026-10-04,Defective,119,Offline
+WS-023854,P112,1,2026-10-04,Changed mind,40,Offline
+WS-024869,P194,1,2026-10-19,Changed mind,40,Offline
+WS-025264,P010,1,2026-10-21,Defective,2816,Offline
+WS-025588,P267,1,2026-10-26,Wrong model,48,Offline
+WS-025242,P249,1,2026-11-02,Changed mind,40,Offline
+WS-025573,P252,1,2026-11-03,Defective,49,Offline
+WS-026024,P042,1,2026-11-05,Defective,968,Offline
+WS-026244,P085,1,2026-11-18,Changed mind,40,Offline
+WS-026520,P269,1,2026-11-20,Wrong model,50,Offline
+WS-026843,P298,1,2026-11-26,Wrong model,44,Offline
+WS-027550,P278,2,2026-11-30,Wrong model,47,Offline
+WS-027798,P205,2,2026-11-30,Changed mind,40,Offline
+WS-027467,P292,1,2026-11-30,Wrong model,47,Offline
+WS-026996,P252,1,2026-11-30,Wrong model,42,Offline
+WS-027341,P278,3,2026-11-30,Changed mind,40,Offline
+WS-000197,P276,2,2025-01-19,Defective,58,Offline
+WS-000339,P290,4,2025-01-19,Wrong model,103,Offline
+WS-000416,P236,1,2025-01-24,Changed mind,40,Offline
+WS-000236,P295,1,2025-01-28,Changed mind,40,Offline
+WS-000640,P252,2,2025-02-06,Changed mind,40,Offline
+WS-000966,P296,1,2025-02-09,Defective,76,Offline
+WS-001054,P290,1,2025-02-20,Wrong model,56,Offline
+WS-001036,P296,2,2025-02-20,Changed mind,40,Offline
+WS-001190,P255,2,2025-02-26,Wrong model,51,Offline
+WS-001313,P221,1,2025-03-01,Changed mind,40,Offline
+WS-001377,P252,1,2025-03-03,Wrong model,42,Offline
+WS-001776,P296,1,2025-03-15,Wrong model,49,Offline
+WS-001553,P274,1,2025-03-17,Defective,53,Offline
+WS-002101,P002,1,2025-03-22,Changed mind,40,Offline
+WS-002099,P225,1,2025-03-24,Changed mind,40,Offline
+WS-002324,P294,1,2025-03-30,Wrong model,48,Offline
+WS-002622,P176,1,2025-04-02,Changed mind,40,Offline
+WS-002793,P257,1,2025-04-06,Wrong model,43,Offline
+WS-002416,P047,1,2025-04-11,Defective,1040,Offline
+WS-002465,P289,1,2025-04-11,Wrong model,41,Offline
+WS-002546,P278,2,2025-04-11,Wrong model,47,Offline
+WS-002793,P289,1,2025-04-14,Changed mind,40,Offline
+WS-003144,P282,2,2025-04-20,Changed mind,40,Offline
+WS-003250,P075,1,2025-04-25,Changed mind,40,Offline
+WS-003601,P290,1,2025-05-01,Wrong model,56,Offline
+WS-003356,P252,1,2025-05-06,Defective,49,Offline
+WS-004268,P291,1,2025-05-30,Wrong model,44,Offline
+WS-004398,P288,3,2025-06-04,Changed mind,40,Offline
+WS-004917,P279,3,2025-06-13,Changed mind,40,Offline
+WS-004813,P041,1,2025-06-22,Defective,1128,Offline
+WS-005225,P185,1,2025-06-30,Defective,545,Offline
+WS-005563,P275,1,2025-07-03,Wrong model,41,Offline
+WS-005397,P260,2,2025-07-12,Wrong model,44,Offline
+WS-005979,P148,1,2025-07-15,Defective,168,Offline
+WS-006563,P293,1,2025-08-03,Defective,49,Offline
+WS-006642,P255,1,2025-08-07,Wrong model,46,Offline
+WS-006654,P278,1,2025-08-11,Wrong model,43,Offline
+WS-006563,P269,1,2025-08-12,Wrong model,49,Offline
+WS-006778,P295,1,2025-08-12,Changed mind,40,Offline
+WS-006563,P274,2,2025-08-13,Defective,67,Offline
+WS-006841,P091,1,2025-08-17,Changed mind,40,Offline
+WS-006742,P274,1,2025-08-19,Wrong model,43,Offline
+WS-007117,P164,1,2025-08-26,Changed mind,40,Offline
+WS-007295,P091,1,2025-08-31,Changed mind,40,Offline
+WS-007642,P275,1,2025-09-06,Wrong model,41,Offline
+WS-007720,P055,1,2025-09-11,Changed mind,40,Offline
+WS-008141,P279,3,2025-09-28,Changed mind,40,Offline
+WS-009922,P279,2,2025-10-31,Changed mind,40,Offline
+WS-009315,P296,3,2025-10-31,Changed mind,40,Offline
+WS-009578,P282,2,2025-11-04,Defective,58,Offline
+WS-009922,P255,2,2025-11-04,Changed mind,40,Offline
+WS-009744,P232,1,2025-11-05,Changed mind,40,Offline
+WS-009579,P230,1,2025-11-07,Defective,82,Offline
+WS-010150,P298,1,2025-11-16,Wrong model,43,Offline
+WS-010112,P261,1,2025-11-19,Wrong model,42,Offline
+WS-010583,P143,1,2025-11-23,Changed mind,40,Offline
+WS-010848,P188,1,2025-11-26,Defective,104,Offline
+WS-011059,P163,1,2025-12-02,Changed mind,40,Offline
+WS-011379,P293,1,2025-12-05,Wrong model,42,Offline
+WS-010889,P022,1,2025-12-07,Changed mind,40,Offline
+WS-011374,P243,1,2025-12-09,Changed mind,40,Offline
+WS-011971,P269,1,2025-12-20,Changed mind,40,Offline
+WS-011472,P290,1,2025-12-21,Wrong model,56,Offline
+WS-011472,P253,3,2025-12-21,Wrong model,43,Offline
+WS-012043,P100,1,2025-12-25,Changed mind,40,Offline
+WS-011828,P290,2,2025-12-31,Wrong model,72,Offline
+WS-012033,P281,1,2025-12-31,Wrong model,44,Offline
+WS-012261,P293,2,2026-01-01,Changed mind,40,Offline
+WS-012293,P238,1,2026-01-04,Changed mind,40,Offline
+WS-012049,P120,1,2026-01-08,Changed mind,40,Offline
+WS-012279,P092,1,2026-01-09,Changed mind,40,Offline
+WS-012469,P187,1,2026-01-14,Defective,112,Offline
+WS-012650,P196,1,2026-01-15,Defective,1083,Offline
+WS-012591,P277,2,2026-01-15,Wrong model,42,Offline
+WS-012897,P270,2,2026-01-24,Wrong model,47,Offline
+WS-012971,P043,1,2026-01-29,Defective,4773,Offline
+WS-013153,P199,1,2026-01-31,Defective,240,Offline
+WS-013529,P026,1,2026-01-31,Defective,1995,Offline
+WS-013422,P279,1,2026-02-02,Defective,49,Offline
+WS-013305,P045,1,2026-02-10,Defective,801,Offline
+WS-013335,P014,1,2026-02-10,Defective,2314,Offline
+WS-014022,P252,2,2026-02-18,Changed mind,40,Offline
+WS-014045,P238,1,2026-02-18,Defective,165,Offline
+WS-014382,P280,1,2026-02-24,Wrong model,41,Offline
+WS-014044,P023,1,2026-02-28,Defective,783,Offline
+WS-014992,P273,1,2026-03-15,Wrong model,41,Offline
+WS-014914,P283,1,2026-03-15,Wrong model,43,Offline
+WS-015057,P292,1,2026-03-22,Changed mind,40,Offline
+WS-015781,P266,1,2026-03-24,Wrong model,42,Offline
+WS-015515,P254,1,2026-03-24,Wrong model,48,Offline
+WS-015818,P017,1,2026-03-25,Changed mind,40,Offline
+WS-015739,P265,1,2026-03-26,Wrong model,52,Offline
+WS-015735,P257,1,2026-03-27,Wrong model,43,Offline
+WS-016034,P020,1,2026-04-03,Changed mind,40,Offline
+WS-016139,P297,1,2026-04-04,Wrong model,42,Offline
+WS-016039,P022,2,2026-04-08,Defective,1621,Offline
+WS-016606,P047,1,2026-04-12,Defective,1068,Offline
+WS-016529,P280,1,2026-04-15,Wrong model,41,Offline
+WS-016336,P257,1,2026-04-18,Wrong model,43,Offline
+WS-016653,P291,3,2026-04-20,Defective,95,Offline
+WS-016632,P041,1,2026-04-21,Changed mind,40,Offline
+WS-017020,P040,1,2026-04-23,Defective,686,Offline
+WS-016936,P182,1,2026-04-25,Changed mind,40,Offline
+WS-016930,P270,1,2026-04-27,Defective,54,Offline
+WS-016784,P290,3,2026-04-29,Wrong model,89,Offline
+WS-017447,P291,1,2026-05-01,Wrong model,45,Offline
+WS-016941,P150,1,2026-05-06,Defective,431,Offline
+WS-017251,P275,1,2026-05-07,Wrong model,41,Offline
+WS-017411,P278,2,2026-05-16,Changed mind,40,Offline
+WS-017586,P051,1,2026-05-19,Changed mind,40,Offline
+WS-018205,P278,1,2026-05-21,Wrong model,43,Offline
+WS-017802,P297,2,2026-05-22,Wrong model,45,Offline
+WS-017909,P051,1,2026-05-23,Changed mind,40,Offline
+WS-018310,P027,1,2026-05-25,Changed mind,40,Offline
+WS-018159,P043,1,2026-05-25,Defective,4918,Offline
+WS-018515,P290,1,2026-05-30,Defective,105,Offline
+WS-018159,P046,1,2026-06-02,Defective,3195,Offline
+WS-018867,P050,1,2026-06-04,Defective,824,Offline
+WS-018662,P252,1,2026-06-08,Defective,49,Offline
+WS-019785,P277,2,2026-06-25,Wrong model,42,Offline
+WS-019888,P151,1,2026-06-27,Changed mind,40,Offline
+WS-019949,P289,1,2026-06-29,Wrong model,41,Offline
+WS-019702,P265,1,2026-07-06,Wrong model,52,Offline
+WS-020700,P155,1,2026-07-21,Changed mind,40,Offline
+WS-021010,P292,1,2026-07-22,Wrong model,47,Offline
+WS-020895,P273,2,2026-07-25,Wrong model,42,Offline
+WS-020717,P115,1,2026-07-27,Changed mind,40,Offline
+WS-021074,P065,1,2026-07-30,Changed mind,40,Offline
+WS-021033,P023,1,2026-08-07,Changed mind,40,Offline
+WS-021010,P259,2,2026-08-07,Wrong model,45,Offline
+WS-021181,P009,1,2026-08-08,Defective,1248,Offline
+WS-021864,P060,1,2026-08-14,Defective,2157,Offline
+WS-021785,P278,2,2026-08-14,Wrong model,47,Offline
+WS-021920,P261,1,2026-08-21,Wrong model,42,Offline
+WS-022281,P156,1,2026-08-23,Changed mind,40,Offline
+WS-022439,P280,1,2026-09-04,Defective,45,Offline
+WS-022867,P041,1,2026-09-06,Changed mind,40,Offline
+WS-022478,P207,2,2026-09-06,Changed mind,40,Offline
+WS-023107,P290,3,2026-09-10,Changed mind,40,Offline
+WS-023161,P289,2,2026-09-17,Wrong model,42,Offline
+WS-023563,P296,1,2026-09-18,Wrong model,50,Offline
+WS-023588,P212,2,2026-09-18,Changed mind,40,Offline
+WS-023698,P252,3,2026-09-24,Wrong model,47,Offline
+WS-024298,P261,1,2026-09-30,Defective,49,Offline
+WS-024191,P297,1,2026-10-04,Wrong model,42,Offline
+WS-024339,P292,1,2026-10-06,Wrong model,47,Offline
+WS-024821,P290,1,2026-10-13,Wrong model,57,Offline
+WS-025432,P279,3,2026-10-25,Changed mind,40,Offline
+WS-025770,P290,1,2026-10-28,Wrong model,57,Offline
+WS-025870,P157,1,2026-10-29,Changed mind,40,Offline
+WS-025517,P160,1,2026-11-02,Changed mind,40,Offline
+WS-025770,P275,1,2026-11-06,Changed mind,40,Offline
+WS-025770,P289,2,2026-11-11,Defective,49,Offline
+WS-026045,P025,1,2026-11-13,Defective,978,Offline
+WS-026572,P269,3,2026-11-14,Changed mind,40,Offline
+WS-027216,P247,1,2026-11-26,Defective,278,Offline
+WS-027631,P290,1,2026-11-30,Wrong model,57,Offline
+WS-027910,P266,3,2026-11-30,Changed mind,40,Offline
+WS-027060,P298,2,2026-11-30,Defective,68,Offline
+WS-027436,P295,1,2026-11-30,Changed mind,40,Offline
+WS-000231,P080,1,2025-01-13,Changed mind,40,Offline
+WS-000335,P022,1,2025-01-18,Changed mind,40,Offline
+WS-000186,P171,1,2025-01-20,Changed mind,40,Offline
+WS-000395,P282,3,2025-01-23,Changed mind,40,Offline
+WS-000371,P264,1,2025-01-24,Wrong model,46,Offline
+WS-000718,P280,1,2025-02-05,Wrong model,41,Offline
+WS-000654,P255,2,2025-02-08,Wrong model,51,Offline
+WS-000819,P105,1,2025-02-20,Changed mind,40,Offline
+WS-001070,P256,1,2025-02-20,Defective,49,Offline
+WS-001013,P173,1,2025-02-23,Defective,273,Offline
+WS-001044,P252,3,2025-02-26,Changed mind,40,Offline
+WS-001166,P275,1,2025-03-06,Wrong model,41,Offline
+WS-001435,P290,1,2025-03-14,Wrong model,56,Offline
+WS-001956,P050,1,2025-03-15,Defective,801,Offline
+WS-001856,P241,1,2025-03-20,Defective,297,Offline
+WS-001837,P290,3,2025-03-21,Wrong model,87,Offline
+WS-002054,P022,1,2025-03-23,Defective,810,Offline
+WS-002247,P026,1,2025-03-25,Changed mind,40,Offline
+WS-001893,P286,1,2025-03-25,Changed mind,40,Offline
+WS-002117,P027,1,2025-03-28,Defective,615,Offline
+WS-002553,P045,1,2025-04-06,Defective,801,Offline
+WS-002790,P263,1,2025-04-12,Changed mind,40,Offline
+WS-002521,P175,2,2025-04-17,Changed mind,40,Offline
+WS-003088,P240,1,2025-04-23,Changed mind,40,Offline
+WS-003210,P272,1,2025-04-24,Changed mind,40,Offline
+WS-003344,P243,1,2025-05-06,Changed mind,40,Offline
+WS-003668,P299,1,2025-05-08,Wrong model,48,Offline
+WS-003744,P202,1,2025-05-11,Defective,158,Offline
+WS-003919,P283,1,2025-05-14,Wrong model,43,Offline
+WS-003683,P037,1,2025-05-15,Defective,1916,Offline
+WS-004279,P206,1,2025-05-22,Changed mind,40,Offline
+WS-004264,P259,1,2025-05-25,Changed mind,40,Offline
+WS-004006,P292,1,2025-05-26,Changed mind,40,Offline
+WS-004407,P194,1,2025-05-31,Changed mind,40,Offline
+WS-004575,P090,1,2025-06-01,Changed mind,40,Offline
+WS-004582,P277,3,2025-06-02,Changed mind,40,Offline
+WS-004523,P300,3,2025-06-03,Wrong model,47,Offline
+WS-004647,P171,1,2025-06-05,Changed mind,40,Offline
+WS-004838,P261,1,2025-06-08,Wrong model,42,Offline
+WS-004803,P239,1,2025-06-10,Changed mind,40,Offline
+WS-004620,P290,1,2025-06-11,Changed mind,40,Offline
+WS-004906,P278,1,2025-06-14,Wrong model,43,Offline
+WS-004679,P161,1,2025-06-17,Changed mind,40,Offline
+WS-004786,P212,2,2025-06-20,Changed mind,40,Offline
+WS-004774,P256,3,2025-06-20,Wrong model,47,Offline
+WS-005415,P028,1,2025-06-29,Defective,801,Offline
+WS-005522,P257,2,2025-07-10,Wrong model,47,Offline
+WS-005846,P290,1,2025-07-13,Wrong model,56,Offline
+WS-006032,P275,2,2025-07-14,Changed mind,40,Offline
+WS-005989,P290,1,2025-07-14,Wrong model,56,Offline
+WS-005693,P042,1,2025-07-15,Defective,916,Offline
+WS-005964,P278,2,2025-07-18,Changed mind,40,Offline
+WS-006076,P294,2,2025-07-24,Changed mind,40,Offline
+WS-006092,P179,1,2025-07-27,Changed mind,40,Offline
+WS-006472,P290,1,2025-07-30,Changed mind,40,Offline
+WS-006122,P290,1,2025-07-30,Wrong model,56,Offline
+WS-006153,P275,1,2025-07-30,Wrong model,41,Offline
+WS-006039,P026,1,2025-07-31,Defective,1995,Offline
+WS-006535,P275,2,2025-08-03,Wrong model,42,Offline
+WS-006595,P297,1,2025-08-04,Changed mind,40,Offline
+WS-006700,P297,1,2025-08-06,Wrong model,42,Offline
+WS-006504,P032,1,2025-08-08,Changed mind,40,Offline
+WS-007243,P090,1,2025-08-25,Changed mind,40,Offline
+WS-007445,P002,2,2025-09-08,Changed mind,40,Offline
+WS-007971,P163,1,2025-09-13,Changed mind,40,Offline
+WS-007853,P259,1,2025-09-15,Defective,49,Offline
+WS-007772,P294,1,2025-09-16,Wrong model,48,Offline
+WS-008143,P292,2,2025-09-16,Wrong model,54,Offline
+WS-007880,P060,1,2025-09-16,Defective,2037,Offline
+WS-008642,P037,1,2025-09-28,Changed mind,40,Offline
+WS-008485,P155,1,2025-09-30,Changed mind,40,Offline
+WS-008168,P299,1,2025-10-03,Wrong model,48,Offline
+WS-008689,P234,1,2025-10-04,Defective,130,Offline
+WS-008822,P045,1,2025-10-04,Changed mind,40,Offline
+WS-008653,P296,1,2025-10-05,Changed mind,40,Offline
+WS-008548,P045,1,2025-10-06,Changed mind,40,Offline
+WS-008997,P257,3,2025-10-10,Changed mind,40,Offline
+WS-008957,P289,1,2025-10-12,Wrong model,41,Offline
+WS-009342,P209,1,2025-10-21,Changed mind,40,Offline
+WS-009109,P163,1,2025-10-23,Defective,80,Offline
+WS-009492,P277,1,2025-10-24,Changed mind,40,Offline
+WS-009373,P171,1,2025-10-24,Changed mind,40,Offline
+WS-009529,P026,1,2025-10-25,Defective,1995,Offline
+WS-009529,P257,1,2025-10-31,Wrong model,43,Offline
+WS-009533,P278,1,2025-11-01,Changed mind,40,Offline
+WS-009390,P264,1,2025-11-03,Changed mind,40,Offline
+WS-009827,P282,1,2025-11-05,Wrong model,42,Offline
+WS-009592,P022,1,2025-11-08,Defective,810,Offline
+WS-009956,P054,1,2025-11-10,Changed mind,40,Offline
+WS-009988,P300,3,2025-11-12,Changed mind,40,Offline
+WS-010306,P183,1,2025-11-14,Changed mind,40,Offline
+WS-010268,P171,1,2025-11-19,Defective,80,Offline
+WS-010805,P032,1,2025-12-01,Defective,686,Offline
+WS-010586,P040,2,2025-12-02,Defective,1296,Offline
+WS-011109,P252,1,2025-12-02,Changed mind,40,Offline
+WS-010514,P100,1,2025-12-03,Defective,2633,Offline
+WS-011109,P266,1,2025-12-03,Wrong model,42,Offline
+WS-011328,P255,2,2025-12-08,Wrong model,51,Offline
+WS-011034,P263,1,2025-12-09,Wrong model,44,Offline
+WS-011302,P272,3,2025-12-17,Changed mind,40,Offline
+WS-011656,P070,2,2025-12-18,Defective,9485,Offline
+WS-011407,P270,1,2025-12-18,Wrong model,43,Offline
+WS-011815,P252,1,2025-12-22,Changed mind,40,Offline
+WS-012291,P290,1,2026-01-01,Defective,103,Offline
+WS-012291,P282,2,2026-01-04,Wrong model,44,Offline
+WS-012100,P279,3,2026-01-07,Wrong model,47,Offline
+WS-012607,P260,1,2026-01-09,Changed mind,40,Offline
+WS-012451,P278,1,2026-01-10,Changed mind,40,Offline
+WS-012742,P282,1,2026-01-10,Wrong model,42,Offline
+WS-012673,P274,1,2026-01-12,Changed mind,40,Offline
+WS-012656,P267,1,2026-01-17,Wrong model,48,Offline
+WS-013024,P289,2,2026-01-18,Wrong model,42,Offline
+WS-013154,P085,1,2026-01-21,Defective,2116,Offline
+WS-012681,P281,1,2026-01-21,Changed mind,40,Offline
+WS-013162,P260,1,2026-01-21,Wrong model,42,Offline
+WS-012934,P289,1,2026-01-22,Wrong model,41,Offline
+WS-013073,P289,1,2026-01-22,Wrong model,41,Offline
+WS-013100,P288,2,2026-01-24,Wrong model,54,Offline
+WS-013143,P292,1,2026-01-25,Changed mind,40,Offline
+WS-013540,P255,1,2026-01-30,Wrong model,46,Offline
+WS-013516,P051,1,2026-02-01,Changed mind,40,Offline
+WS-013261,P263,2,2026-02-04,Defective,76,Offline
+WS-013204,P257,2,2026-02-04,Defective,67,Offline
+WS-013407,P050,2,2026-02-07,Defective,1562,Offline
+WS-013865,P252,2,2026-02-10,Wrong model,44,Offline
+WS-013908,P232,1,2026-02-13,Changed mind,40,Offline
+WS-013640,P055,1,2026-02-16,Changed mind,40,Offline
+WS-013882,P300,2,2026-02-19,Wrong model,44,Offline
+WS-014330,P272,1,2026-02-25,Changed mind,40,Offline
+WS-014388,P079,1,2026-02-26,Defective,2370,Offline
+WS-014222,P263,1,2026-02-26,Wrong model,44,Offline
+WS-014573,P282,2,2026-02-27,Wrong model,44,Offline
+WS-014507,P288,1,2026-02-28,Wrong model,47,Offline
+WS-014910,P275,1,2026-03-04,Defective,44,Offline
+WS-014558,P026,1,2026-03-04,Changed mind,40,Offline
+WS-014646,P292,2,2026-03-07,Wrong model,54,Offline
+WS-014726,P279,1,2026-03-08,Wrong model,42,Offline
+WS-014489,P259,2,2026-03-11,Changed mind,40,Offline
+WS-014881,P278,1,2026-03-17,Changed mind,40,Offline
+WS-015378,P299,2,2026-03-18,Changed mind,40,Offline
+WS-014999,P258,1,2026-03-21,Wrong model,43,Offline
+WS-015453,P259,1,2026-03-23,Wrong model,42,Offline
+WS-015511,P286,1,2026-03-23,Changed mind,40,Offline
+WS-015644,P024,1,2026-04-01,Defective,1039,Offline
+WS-015607,P278,1,2026-04-03,Changed mind,40,Offline
+WS-015812,P290,1,2026-04-04,Changed mind,40,Offline
+WS-016261,P268,2,2026-04-06,Changed mind,40,Offline
+WS-016221,P293,1,2026-04-10,Wrong model,42,Offline
+WS-016478,P199,1,2026-04-14,Changed mind,40,Offline
+WS-016571,P026,1,2026-04-15,Changed mind,40,Offline
+WS-016120,P198,1,2026-04-17,Changed mind,40,Offline
+WS-016678,P095,1,2026-04-20,Changed mind,40,Offline
+WS-016540,P290,1,2026-04-20,Wrong model,56,Offline
+WS-016535,P013,1,2026-04-21,Changed mind,40,Offline
+WS-016439,P271,1,2026-04-23,Wrong model,42,Offline
+WS-017194,P252,2,2026-04-27,Wrong model,45,Offline
+WS-017140,P155,1,2026-05-03,Changed mind,40,Offline
+WS-017494,P080,1,2026-05-05,Changed mind,40,Offline
+WS-017354,P232,1,2026-05-08,Changed mind,40,Offline
+WS-017369,P296,3,2026-05-09,Defective,151,Offline
+WS-017725,P056,1,2026-05-15,Defective,2704,Offline
+WS-017725,P089,1,2026-05-24,Defective,1701,Offline
+WS-017966,P252,1,2026-05-26,Wrong model,42,Offline
+WS-018149,P290,2,2026-05-26,Defective,170,Offline
+WS-018599,P001,1,2026-05-30,Defective,7636,Offline
+WS-018131,P141,1,2026-05-31,Changed mind,40,Offline
+WS-018851,P268,2,2026-06-06,Wrong model,49,Offline
+WS-018540,P279,2,2026-06-06,Changed mind,40,Offline
+WS-018946,P290,2,2026-06-08,Changed mind,40,Offline
+WS-018487,P274,1,2026-06-09,Changed mind,40,Offline
+WS-018729,P293,2,2026-06-15,Changed mind,40,Offline
+WS-019433,P289,2,2026-06-16,Wrong model,42,Offline
+WS-019400,P273,2,2026-06-17,Changed mind,40,Offline
+WS-019383,P297,1,2026-06-18,Defective,49,Offline
+WS-019135,P255,2,2026-06-19,Changed mind,40,Offline
+WS-019545,P270,3,2026-06-19,Wrong model,50,Offline
+WS-019294,P291,3,2026-06-19,Wrong model,54,Offline
+WS-019400,P261,1,2026-06-26,Changed mind,40,Offline
+WS-020371,P209,2,2026-07-08,Changed mind,40,Offline
+WS-020292,P279,1,2026-07-11,Wrong model,42,Offline
+WS-020267,P289,1,2026-07-13,Defective,45,Offline
+WS-020275,P282,3,2026-07-14,Changed mind,40,Offline
+WS-020381,P293,1,2026-07-16,Wrong model,42,Offline
+WS-020874,P081,1,2026-07-21,Defective,2414,Offline
+WS-020703,P261,1,2026-07-21,Wrong model,42,Offline
+WS-021110,P126,1,2026-07-24,Changed mind,40,Offline
+WS-020946,P073,1,2026-07-28,Changed mind,40,Offline
+WS-021136,P292,1,2026-07-29,Wrong model,47,Offline
+WS-020807,P275,3,2026-07-29,Wrong model,43,Offline
+WS-021552,P280,1,2026-08-03,Wrong model,41,Offline
+WS-021037,P268,3,2026-08-06,Changed mind,40,Offline
+WS-021697,P157,1,2026-08-10,Changed mind,40,Offline
+WS-021941,P288,1,2026-08-12,Changed mind,40,Offline
+WS-021938,P100,1,2026-08-13,Changed mind,40,Offline
+WS-021492,P231,1,2026-08-13,Changed mind,40,Offline
+WS-021552,P256,1,2026-08-19,Wrong model,42,Offline
+WS-021896,P290,1,2026-08-19,Changed mind,40,Offline
+WS-022817,P292,1,2026-08-31,Wrong model,47,Offline
+WS-022254,P290,2,2026-09-01,Wrong model,73,Offline
+WS-022848,P266,1,2026-09-02,Defective,49,Offline
+WS-022817,P175,1,2026-09-03,Changed mind,40,Offline
+WS-023039,P278,1,2026-09-03,Wrong model,44,Offline
+WS-022230,P098,1,2026-09-04,Defective,4377,Offline
+WS-023025,P284,3,2026-09-07,Wrong model,104,Offline
+WS-022444,P290,2,2026-09-08,Wrong model,73,Offline
+WS-023081,P279,1,2026-09-13,Wrong model,42,Offline
+WS-022881,P294,1,2026-09-14,Wrong model,48,Offline
+WS-023680,P276,1,2026-09-16,Changed mind,40,Offline
+WS-022901,P291,1,2026-09-17,Changed mind,40,Offline
+WS-023292,P282,1,2026-09-21,Changed mind,40,Offline
+WS-023901,P257,1,2026-09-24,Changed mind,40,Offline
+WS-023366,P249,1,2026-09-24,Changed mind,40,Offline
+WS-024138,P282,1,2026-10-01,Wrong model,42,Offline
+WS-024449,P278,1,2026-10-04,Wrong model,44,Offline
+WS-024477,P022,3,2026-10-05,Changed mind,40,Offline
+WS-024773,P262,1,2026-10-08,Wrong model,42,Offline
+WS-024939,P278,1,2026-10-14,Changed mind,40,Offline
+WS-025131,P017,1,2026-10-16,Defective,3566,Offline
+WS-024939,P287,3,2026-10-17,Changed mind,40,Offline
+WS-024862,P076,1,2026-10-20,Defective,1944,Offline
+WS-025710,P036,1,2026-10-31,Changed mind,40,Offline
+WS-025860,P290,1,2026-11-03,Wrong model,57,Offline
+WS-025474,P092,1,2026-11-04,Defective,1916,Offline
+WS-026216,P024,1,2026-11-06,Changed mind,40,Offline
+WS-025986,P027,1,2026-11-08,Defective,650,Offline
+WS-026452,P275,1,2026-11-10,Wrong model,41,Offline
+WS-025801,P278,1,2026-11-10,Changed mind,40,Offline
+WS-025662,P085,1,2026-11-10,Changed mind,40,Offline
+WS-025817,P261,1,2026-11-11,Defective,49,Offline
+WS-026541,P292,1,2026-11-15,Changed mind,40,Offline
+WS-026081,P274,1,2026-11-15,Wrong model,44,Offline
+WS-026486,P287,1,2026-11-18,Wrong model,45,Offline
+WS-026213,P292,3,2026-11-20,Wrong model,61,Offline
+WS-026283,P254,3,2026-11-20,Wrong model,65,Offline
+WS-026642,P268,1,2026-11-29,Changed mind,40,Offline
+WS-027818,P244,1,2026-11-30,Changed mind,40,Offline
+WS-027726,P288,2,2026-11-30,Defective,97,Offline
+WS-027080,P282,4,2026-11-30,Wrong model,49,Offline
+WS-000228,P253,1,2025-01-27,Wrong model,41,Offline
+WS-000453,P278,1,2025-01-29,Changed mind,40,Offline
+WS-000575,P269,3,2025-01-29,Wrong model,67,Offline
+WS-000408,P010,1,2025-02-02,Defective,2659,Offline
+WS-000408,P032,2,2025-02-02,Changed mind,40,Offline
+WS-000915,P297,2,2025-02-07,Wrong model,44,Offline
+WS-000712,P049,2,2025-02-08,Defective,2552,Offline
+WS-000804,P292,1,2025-02-08,Changed mind,40,Offline
+WS-000959,P184,1,2025-02-09,Changed mind,40,Offline
+WS-001026,P099,1,2025-02-13,Changed mind,40,Offline
+WS-001298,P261,2,2025-02-23,Wrong model,44,Offline
+WS-000954,P278,1,2025-02-25,Wrong model,43,Offline
+WS-001431,P275,2,2025-02-26,Wrong model,42,Offline
+WS-001224,P196,1,2025-02-27,Changed mind,40,Offline
+WS-001175,P259,3,2025-03-02,Wrong model,47,Offline
+WS-001333,P297,2,2025-03-05,Wrong model,44,Offline
+WS-001518,P069,1,2025-03-11,Changed mind,40,Offline
+WS-001746,P150,1,2025-03-14,Changed mind,40,Offline
+WS-001916,P300,3,2025-03-19,Defective,67,Offline
+WS-001682,P097,1,2025-03-20,Defective,1713,Offline
+WS-002268,P289,1,2025-03-29,Changed mind,40,Offline
+WS-002211,P278,1,2025-03-30,Wrong model,43,Offline
+WS-002426,P254,3,2025-04-03,Wrong model,64,Offline
+WS-002648,P290,1,2025-04-04,Wrong model,56,Offline
+WS-002562,P047,1,2025-04-05,Changed mind,40,Offline
+WS-002746,P293,1,2025-04-08,Wrong model,42,Offline
+WS-002617,P298,1,2025-04-09,Defective,53,Offline
+WS-002341,P273,1,2025-04-10,Changed mind,40,Offline
+WS-002617,P257,1,2025-04-14,Wrong model,43,Offline
+WS-002960,P225,1,2025-04-15,Changed mind,40,Offline
+WS-002817,P298,1,2025-04-15,Changed mind,40,Offline
+WS-002965,P290,1,2025-04-16,Changed mind,40,Offline
+WS-002735,P297,2,2025-04-17,Wrong model,44,Offline
+WS-003073,P274,1,2025-04-19,Defective,53,Offline
+WS-002638,P276,2,2025-04-20,Changed mind,40,Offline
+WS-003141,P269,1,2025-04-22,Defective,76,Offline
+WS-003261,P278,1,2025-04-22,Changed mind,40,Offline
+WS-003270,P178,2,2025-04-29,Changed mind,40,Offline
+WS-003317,P229,1,2025-05-01,Changed mind,40,Offline
+WS-003178,P255,2,2025-05-01,Wrong model,51,Offline
+WS-003499,P225,2,2025-05-05,Changed mind,40,Offline
+WS-003457,P256,2,2025-05-07,Defective,58,Offline
+WS-003750,P199,1,2025-05-08,Changed mind,40,Offline
+WS-003491,P290,1,2025-05-09,Wrong model,56,Offline
+WS-003490,P271,1,2025-05-13,Changed mind,40,Offline
+WS-003532,P290,1,2025-05-13,Wrong model,56,Offline
+WS-003597,P278,1,2025-05-16,Wrong model,43,Offline
+WS-004117,P292,3,2025-05-19,Wrong model,60,Offline
+WS-003653,P262,1,2025-05-20,Wrong model,42,Offline
+WS-004117,P290,1,2025-05-29,Wrong model,56,Offline
+WS-004140,P027,1,2025-05-29,Changed mind,40,Offline
+WS-004579,P278,3,2025-05-31,Wrong model,50,Offline
+WS-004462,P271,3,2025-06-02,Wrong model,47,Offline
+WS-004662,P181,1,2025-06-11,Changed mind,40,Offline
+WS-004821,P196,1,2025-06-16,Changed mind,40,Offline
+WS-004561,P279,2,2025-06-16,Defective,58,Offline
+WS-004966,P260,2,2025-06-25,Wrong model,44,Offline
+WS-005099,P172,1,2025-07-01,Defective,104,Offline
+WS-005237,P014,1,2025-07-02,Changed mind,40,Offline
+WS-005567,P222,1,2025-07-03,Changed mind,40,Offline
+WS-005239,P243,1,2025-07-07,Changed mind,40,Offline
+WS-005664,P049,1,2025-07-12,Changed mind,40,Offline
+WS-005909,P279,1,2025-07-16,Changed mind,40,Offline
+WS-006077,P167,1,2025-07-20,Changed mind,40,Offline
+WS-006184,P171,1,2025-07-22,Changed mind,40,Offline
+WS-006082,P253,1,2025-07-22,Wrong model,41,Offline
+WS-005995,P084,1,2025-07-29,Changed mind,40,Offline
+WS-006401,P266,1,2025-07-29,Changed mind,40,Offline
+WS-006469,P037,1,2025-08-03,Changed mind,40,Offline
+WS-006670,P279,2,2025-08-08,Changed mind,40,Offline
+WS-006640,P196,1,2025-08-09,Defective,1083,Offline
+WS-006807,P189,1,2025-08-12,Changed mind,40,Offline
+WS-006960,P060,1,2025-08-15,Changed mind,40,Offline
+WS-006908,P203,1,2025-08-16,Defective,89,Offline
+WS-006605,P221,1,2025-08-16,Changed mind,40,Offline
+WS-006794,P032,1,2025-08-18,Defective,686,Offline
+WS-006680,P290,1,2025-08-18,Defective,103,Offline
+WS-007201,P295,3,2025-08-21,Wrong model,47,Offline
+WS-006913,P189,1,2025-08-24,Changed mind,40,Offline
+WS-007042,P033,1,2025-08-25,Defective,1199,Offline
+WS-007235,P029,1,2025-08-27,Defective,2438,Offline
+WS-007119,P198,1,2025-09-02,Defective,144,Offline
+WS-007353,P253,1,2025-09-06,Wrong model,41,Offline
+WS-007678,P293,1,2025-09-09,Wrong model,42,Offline
+WS-007516,P291,2,2025-09-13,Changed mind,40,Offline
+WS-007719,P297,1,2025-09-15,Wrong model,42,Offline
+WS-008518,P043,1,2025-10-02,Changed mind,40,Offline
+WS-008377,P268,1,2025-10-03,Wrong model,44,Offline
+WS-008495,P280,1,2025-10-05,Wrong model,41,Offline
+WS-008482,P026,1,2025-10-05,Defective,1995,Offline
+WS-008506,P300,2,2025-10-06,Defective,58,Offline
+WS-008906,P257,1,2025-10-07,Changed mind,40,Offline
+WS-009051,P199,1,2025-10-10,Changed mind,40,Offline
+WS-008986,P257,1,2025-10-11,Changed mind,40,Offline
+WS-008836,P243,1,2025-10-12,Changed mind,40,Offline
+WS-008776,P290,1,2025-10-17,Defective,103,Offline
+WS-008781,P292,1,2025-10-17,Wrong model,47,Offline
+WS-009424,P176,1,2025-10-21,Changed mind,40,Offline
+WS-009585,P249,1,2025-10-22,Changed mind,40,Offline
+WS-009673,P279,3,2025-10-27,Wrong model,47,Offline
+WS-009690,P281,2,2025-11-01,Wrong model,49,Offline
+WS-010111,P266,1,2025-11-09,Defective,49,Offline
+WS-010010,P100,2,2025-11-13,Defective,5226,Offline
+WS-010356,P258,1,2025-11-18,Wrong model,43,Offline
+WS-010090,P289,1,2025-11-18,Changed mind,40,Offline
+WS-010121,P198,1,2025-11-21,Changed mind,40,Offline
+WS-010494,P283,3,2025-11-22,Changed mind,40,Offline
+WS-011313,P290,3,2025-12-05,Wrong model,87,Offline
+WS-011111,P043,1,2025-12-10,Changed mind,40,Offline
+WS-011271,P255,2,2025-12-12,Changed mind,40,Offline
+WS-011170,P125,1,2025-12-13,Defective,1370,Offline
+WS-011297,P243,1,2025-12-15,Changed mind,40,Offline
+WS-011463,P275,1,2025-12-16,Changed mind,40,Offline
+WS-011284,P284,1,2025-12-19,Defective,121,Offline
+WS-011840,P281,1,2025-12-23,Wrong model,44,Offline
+WS-012000,P280,1,2025-12-24,Wrong model,41,Offline
+WS-011827,P093,2,2025-12-27,Changed mind,40,Offline
+WS-012232,P290,1,2026-01-03,Wrong model,56,Offline
+WS-012203,P296,1,2026-01-05,Changed mind,40,Offline
+WS-012593,P170,1,2026-01-06,Changed mind,40,Offline
+WS-012098,P255,1,2026-01-07,Defective,63,Offline
+WS-012262,P255,1,2026-01-12,Wrong model,46,Offline
+WS-012760,P293,1,2026-01-13,Wrong model,42,Offline
+WS-012793,P259,1,2026-01-14,Changed mind,40,Offline
+WS-012672,P023,1,2026-01-19,Defective,783,Offline
+WS-012913,P300,1,2026-01-23,Changed mind,40,Offline
+WS-012640,P171,1,2026-01-23,Changed mind,40,Offline
+WS-013015,P018,1,2026-01-24,Changed mind,40,Offline
+WS-012769,P289,1,2026-01-24,Changed mind,40,Offline
+WS-013140,P026,1,2026-01-25,Defective,1995,Offline
+WS-013196,P274,3,2026-01-26,Changed mind,40,Offline
+WS-013072,P263,1,2026-01-28,Changed mind,40,Offline
+WS-013523,P278,2,2026-01-30,Defective,67,Offline
+WS-013370,P263,1,2026-02-02,Changed mind,40,Offline
+WS-013563,P231,1,2026-02-04,Defective,291,Offline
+WS-013620,P290,2,2026-02-04,Wrong model,72,Offline
+WS-013547,P257,1,2026-02-07,Changed mind,40,Offline
+WS-013543,P191,1,2026-02-07,Changed mind,40,Offline
+WS-013773,P273,2,2026-02-07,Wrong model,42,Offline
+WS-013566,P275,2,2026-02-09,Wrong model,42,Offline
+WS-013479,P032,1,2026-02-10,Defective,686,Offline
+WS-013773,P291,2,2026-02-11,Defective,76,Offline
+WS-013441,P276,2,2026-02-13,Wrong model,44,Offline
+WS-014061,P268,1,2026-02-24,Defective,58,Offline
+WS-014683,P261,2,2026-03-01,Wrong model,44,Offline
+WS-014249,P292,1,2026-03-01,Wrong model,47,Offline
+WS-014406,P292,1,2026-03-01,Wrong model,47,Offline
+WS-014408,P094,1,2026-03-02,Changed mind,40,Offline
+WS-014717,P163,2,2026-03-07,Changed mind,40,Offline
+WS-014420,P268,2,2026-03-07,Defective,76,Offline
+WS-014953,P028,1,2026-03-10,Defective,821,Offline
+WS-015222,P255,1,2026-03-15,Defective,63,Offline
+WS-014814,P097,1,2026-03-17,Defective,1713,Offline
+WS-015203,P285,1,2026-03-17,Wrong model,42,Offline
+WS-014840,P039,1,2026-03-17,Defective,2252,Offline
+WS-015399,P174,1,2026-03-19,Changed mind,40,Offline
+WS-015168,P034,1,2026-03-23,Changed mind,40,Offline
+WS-015564,P290,3,2026-03-26,Wrong model,88,Offline
+WS-015285,P276,1,2026-03-28,Changed mind,40,Offline
+WS-016035,P023,1,2026-03-29,Defective,803,Offline
+WS-015733,P297,2,2026-03-29,Wrong model,45,Offline
+WS-015517,P027,1,2026-03-29,Changed mind,40,Offline
+WS-015373,P276,1,2026-03-30,Wrong model,42,Offline
+WS-015830,P154,1,2026-04-04,Changed mind,40,Offline
+WS-016262,P002,1,2026-04-05,Changed mind,40,Offline
+WS-015675,P029,1,2026-04-06,Changed mind,40,Offline
+WS-016227,P029,1,2026-04-09,Changed mind,40,Offline
+WS-015875,P001,1,2026-04-10,Defective,7609,Offline
+WS-016350,P273,2,2026-04-11,Wrong model,42,Offline
+WS-016066,P297,2,2026-04-14,Wrong model,45,Offline
+WS-016778,P026,1,2026-04-15,Changed mind,40,Offline
+WS-016417,P283,2,2026-04-16,Wrong model,47,Offline
+WS-016262,P022,1,2026-04-19,Defective,830,Offline
+WS-016962,P255,1,2026-04-21,Changed mind,40,Offline
+WS-017114,P042,1,2026-04-23,Defective,941,Offline
+WS-016446,P259,2,2026-04-24,Wrong model,45,Offline
+WS-016945,P178,1,2026-04-25,Changed mind,40,Offline
+WS-016778,P042,1,2026-04-30,Defective,941,Offline
+WS-016872,P196,2,2026-05-01,Changed mind,40,Offline
+WS-017075,P196,1,2026-05-08,Changed mind,40,Offline
+WS-017918,P272,1,2026-05-11,Wrong model,42,Offline
+WS-018024,P017,1,2026-05-14,Defective,3468,Offline
+WS-017899,P148,1,2026-05-14,Changed mind,40,Offline
+WS-017769,P277,2,2026-05-15,Wrong model,42,Offline
+WS-017740,P258,3,2026-05-15,Wrong model,50,Offline
+WS-017707,P178,1,2026-05-16,Changed mind,40,Offline
+WS-018083,P033,1,2026-05-16,Defective,1234,Offline
+WS-017819,P297,2,2026-05-18,Changed mind,40,Offline
+WS-018343,P166,1,2026-05-21,Changed mind,40,Offline
+WS-018237,P206,1,2026-05-23,Changed mind,40,Offline
+WS-017977,P019,1,2026-05-26,Defective,1608,Offline
+WS-017916,P273,1,2026-05-26,Wrong model,41,Offline
+WS-018406,P290,1,2026-05-28,Changed mind,40,Offline
+WS-018352,P296,2,2026-05-30,Changed mind,40,Offline
+WS-018106,P081,1,2026-06-01,Changed mind,40,Offline
+WS-018665,P290,2,2026-06-02,Wrong model,72,Offline
+WS-018311,P032,1,2026-06-03,Defective,706,Offline
+WS-018342,P297,1,2026-06-06,Wrong model,42,Offline
+WS-018886,P292,1,2026-06-08,Changed mind,40,Offline
+WS-019082,P280,3,2026-06-09,Wrong model,43,Offline
+WS-018900,P294,1,2026-06-11,Wrong model,48,Offline
+WS-019093,P292,1,2026-06-11,Wrong model,47,Offline
+WS-018817,P076,1,2026-06-11,Changed mind,40,Offline
+WS-018808,P292,1,2026-06-11,Wrong model,47,Offline
+WS-018682,P239,1,2026-06-11,Changed mind,40,Offline
+WS-019309,P180,1,2026-06-19,Defective,195,Offline
+WS-019171,P051,1,2026-06-23,Changed mind,40,Offline
+WS-019898,P188,1,2026-06-25,Changed mind,40,Offline
+WS-020069,P260,2,2026-06-29,Changed mind,40,Offline
+WS-019742,P290,1,2026-06-29,Wrong model,56,Offline
+WS-019707,P271,1,2026-07-04,Wrong model,42,Offline
+WS-020073,P142,1,2026-07-04,Changed mind,40,Offline
+WS-020389,P115,1,2026-07-14,Defective,1433,Offline
+WS-020254,P221,1,2026-07-17,Changed mind,40,Offline
+WS-020208,P252,2,2026-07-18,Changed mind,40,Offline
+WS-020517,P051,1,2026-07-19,Defective,1385,Offline
+WS-020959,P268,1,2026-07-22,Changed mind,40,Offline
+WS-020888,P289,1,2026-07-26,Wrong model,41,Offline
+WS-020668,P249,1,2026-07-30,Changed mind,40,Offline
+WS-021371,P243,1,2026-08-03,Defective,168,Offline
+WS-021381,P014,1,2026-08-03,Changed mind,40,Offline
+WS-021871,P281,1,2026-08-10,Wrong model,45,Offline
+WS-021834,P026,2,2026-08-11,Changed mind,40,Offline
+WS-021244,P290,3,2026-08-12,Wrong model,89,Offline
+WS-021834,P049,1,2026-08-12,Defective,1372,Offline
+WS-021652,P293,1,2026-08-13,Changed mind,40,Offline
+WS-021967,P026,1,2026-08-13,Defective,2113,Offline
+WS-021809,P047,1,2026-08-14,Defective,1100,Offline
+WS-021811,P275,1,2026-08-20,Changed mind,40,Offline
+WS-022016,P298,1,2026-08-29,Wrong model,44,Offline
+WS-022136,P276,1,2026-08-31,Wrong model,42,Offline
+WS-022877,P163,2,2026-08-31,Changed mind,40,Offline
+WS-023007,P252,3,2026-09-05,Wrong model,47,Offline
+WS-022541,P088,1,2026-09-07,Changed mind,40,Offline
+WS-022858,P051,1,2026-09-11,Defective,1418,Offline
+WS-022681,P089,1,2026-09-11,Defective,1749,Offline
+WS-023531,P213,1,2026-09-19,Changed mind,40,Offline
+WS-023397,P268,1,2026-09-21,Wrong model,45,Offline
+WS-023397,P078,1,2026-09-24,Changed mind,40,Offline
+WS-023400,P032,2,2026-09-24,Defective,1409,Offline
+WS-024275,P293,1,2026-10-02,Wrong model,42,Offline
+WS-024535,P277,1,2026-10-05,Wrong model,41,Offline
+WS-023922,P042,1,2026-10-05,Defective,968,Offline
+WS-024379,P171,1,2026-10-05,Changed mind,40,Offline
+WS-024865,P290,1,2026-10-07,Wrong model,57,Offline
+WS-024633,P297,3,2026-10-07,Wrong model,47,Offline
+WS-025152,P200,1,2026-10-15,Changed mind,40,Offline
+WS-024588,P290,2,2026-10-15,Changed mind,40,Offline
+WS-024731,P015,1,2026-10-17,Defective,790,Offline
+WS-025129,P293,1,2026-10-21,Wrong model,42,Offline
+WS-025216,P155,1,2026-10-22,Defective,98,Offline
+WS-025412,P254,1,2026-10-24,Wrong model,48,Offline
+WS-026013,P270,1,2026-11-04,Wrong model,44,Offline
+WS-026396,P133,1,2026-11-09,Changed mind,40,Offline
+WS-026528,P155,1,2026-11-16,Defective,98,Offline
+WS-026355,P268,1,2026-11-16,Wrong model,45,Offline
+WS-026295,P291,1,2026-11-17,Wrong model,45,Offline
+WS-026706,P293,1,2026-11-21,Wrong model,42,Offline
+WS-026518,P243,1,2026-11-24,Defective,170,Offline
+WS-027198,P238,1,2026-11-28,Changed mind,40,Offline
+WS-027534,P289,2,2026-11-30,Wrong model,42,Offline
+WS-027498,P274,1,2026-11-30,Wrong model,44,Offline
+WS-027675,P279,5,2026-11-30,Wrong model,52,Offline
+WS-027902,P275,1,2026-11-30,Wrong model,41,Offline
+WS-027827,P287,2,2026-11-30,Wrong model,49,Offline
+WS-027471,P035,1,2026-11-30,Changed mind,40,Offline
+WS-027637,P279,2,2026-11-30,Wrong model,45,Offline
+WS-027194,P001,1,2026-11-30,Defective,7852,Offline
+WS-027320,P278,2,2026-11-30,Changed mind,40,Offline
+WS-027277,P027,1,2026-11-30,Defective,650,Offline
+WS-000263,P002,1,2025-01-14,Changed mind,40,Offline
+WS-000226,P263,2,2025-01-15,Changed mind,40,Offline
+WS-000288,P263,3,2025-01-16,Defective,94,Offline
+WS-000542,P221,1,2025-01-26,Changed mind,40,Offline
+WS-000520,P266,1,2025-01-27,Wrong model,42,Offline
+WS-000751,P279,2,2025-02-11,Defective,58,Offline
+WS-001069,P279,1,2025-02-14,Changed mind,40,Offline
+WS-000978,P029,2,2025-02-20,Defective,4835,Offline
+WS-001157,P300,1,2025-02-25,Wrong model,42,Offline
+WS-001399,P151,1,2025-02-25,Changed mind,40,Offline
+WS-001397,P268,1,2025-02-25,Wrong model,44,Offline
+WS-001308,P121,1,2025-02-26,Defective,2144,Offline
+WS-001201,P283,1,2025-02-26,Wrong model,43,Offline
+WS-001229,P290,3,2025-03-01,Wrong model,87,Offline
+WS-001630,P274,1,2025-03-04,Wrong model,43,Offline
+WS-001598,P229,1,2025-03-07,Defective,123,Offline
+WS-002368,P271,1,2025-03-27,Changed mind,40,Offline
+WS-001910,P094,1,2025-03-29,Changed mind,40,Offline
+WS-002436,P274,1,2025-03-30,Changed mind,40,Offline
+WS-002011,P168,1,2025-03-31,Changed mind,40,Offline
+WS-002276,P292,1,2025-04-05,Wrong model,47,Offline
+WS-002563,P290,2,2025-04-13,Wrong model,72,Offline
+WS-003049,P298,1,2025-04-16,Defective,53,Offline
+WS-003019,P164,1,2025-04-19,Changed mind,40,Offline
+WS-003179,P114,1,2025-04-22,Changed mind,40,Offline
+WS-003126,P259,1,2025-04-28,Wrong model,42,Offline
+WS-003212,P165,1,2025-05-04,Defective,160,Offline
+WS-003578,P291,1,2025-05-06,Wrong model,44,Offline
+WS-003562,P263,1,2025-05-09,Wrong model,44,Offline
+WS-003728,P279,1,2025-05-11,Wrong model,42,Offline
+WS-003837,P249,1,2025-05-12,Changed mind,40,Offline
+WS-004148,P216,1,2025-05-20,Defective,116,Offline
+WS-003876,P001,1,2025-05-27,Defective,7410,Offline
+WS-004242,P103,2,2025-05-31,Changed mind,40,Offline
+WS-004356,P237,1,2025-06-02,Changed mind,40,Offline
+WS-004605,P276,2,2025-06-05,Wrong model,44,Offline
+WS-004198,P042,1,2025-06-05,Defective,916,Offline
+WS-004841,P290,1,2025-06-12,Defective,103,Offline
+WS-004408,P206,1,2025-06-12,Changed mind,40,Offline
+WS-005090,P271,1,2025-06-17,Defective,49,Offline
+WS-005132,P013,1,2025-06-19,Defective,1234,Offline
+WS-004835,P243,1,2025-06-21,Changed mind,40,Offline
+WS-004826,P289,2,2025-06-22,Changed mind,40,Offline
+WS-005109,P253,1,2025-06-23,Wrong model,41,Offline
+WS-005063,P027,2,2025-06-25,Defective,1190,Offline
+WS-005291,P292,1,2025-06-29,Wrong model,47,Offline
+WS-005166,P252,2,2025-07-04,Wrong model,44,Offline
+WS-005472,P279,1,2025-07-05,Changed mind,40,Offline
+WS-005394,P047,1,2025-07-06,Changed mind,40,Offline
+WS-005823,P023,1,2025-07-10,Changed mind,40,Offline
+WS-005609,P023,1,2025-07-11,Defective,783,Offline
+WS-005481,P043,1,2025-07-12,Defective,4773,Offline
+WS-005545,P196,1,2025-07-17,Defective,1083,Offline
+WS-005957,P282,1,2025-07-19,Wrong model,42,Offline
+WS-005857,P299,1,2025-07-20,Wrong model,48,Offline
+WS-006370,P278,1,2025-07-26,Changed mind,40,Offline
+WS-006420,P277,1,2025-07-28,Wrong model,41,Offline
+WS-006740,P193,1,2025-08-08,Changed mind,40,Offline
+WS-006682,P278,1,2025-08-11,Changed mind,40,Offline
+WS-006730,P274,1,2025-08-12,Wrong model,43,Offline
+WS-006980,P271,1,2025-08-19,Wrong model,42,Offline
+WS-007228,P225,1,2025-08-23,Changed mind,40,Offline
+WS-006980,P288,2,2025-08-25,Wrong model,54,Offline
+WS-006906,P280,2,2025-08-25,Wrong model,42,Offline
+WS-007408,P297,2,2025-08-27,Wrong model,44,Offline
+WS-007050,P259,1,2025-09-01,Changed mind,40,Offline
+WS-007120,P297,1,2025-09-05,Defective,49,Offline
+WS-007335,P291,1,2025-09-06,Changed mind,40,Offline
+WS-007864,P166,1,2025-09-13,Changed mind,40,Offline
+WS-007910,P237,1,2025-09-13,Changed mind,40,Offline
+WS-007580,P092,1,2025-09-18,Defective,1810,Offline
+WS-007625,P271,1,2025-09-18,Changed mind,40,Offline
+WS-007858,P299,1,2025-09-19,Wrong model,48,Offline
+WS-007721,P294,1,2025-09-19,Wrong model,48,Offline
+WS-008062,P282,2,2025-09-20,Wrong model,44,Offline
+WS-008035,P275,2,2025-09-23,Changed mind,40,Offline
+WS-008363,P199,1,2025-09-25,Changed mind,40,Offline
+WS-008578,P264,1,2025-09-26,Changed mind,40,Offline
+WS-008877,P225,2,2025-10-08,Changed mind,40,Offline
+WS-008932,P290,1,2025-10-10,Wrong model,56,Offline
+WS-009056,P076,2,2025-10-11,Defective,3632,Offline
+WS-008922,P289,1,2025-10-14,Changed mind,40,Offline
+WS-009170,P130,1,2025-10-15,Defective,2826,Offline
+WS-009400,P121,1,2025-10-20,Defective,2144,Offline
+WS-009284,P298,1,2025-10-21,Wrong model,43,Offline
+WS-009081,P284,2,2025-10-24,Defective,203,Offline
+WS-009840,P255,1,2025-10-29,Changed mind,40,Offline
+WS-009914,P298,1,2025-11-01,Defective,53,Offline
+WS-010149,P017,1,2025-11-22,Changed mind,40,Offline
+WS-010584,P167,2,2025-11-25,Changed mind,40,Offline
+WS-010753,P260,1,2025-11-27,Wrong model,42,Offline
+WS-010639,P055,1,2025-11-27,Changed mind,40,Offline
+WS-010753,P295,1,2025-12-05,Changed mind,40,Offline
+WS-011369,P276,1,2025-12-07,Changed mind,40,Offline
+WS-010999,P293,1,2025-12-11,Changed mind,40,Offline
+WS-010945,P269,1,2025-12-12,Changed mind,40,Offline
+WS-011749,P272,1,2025-12-14,Changed mind,40,Offline
+WS-011624,P157,1,2025-12-16,Changed mind,40,Offline
+WS-011179,P284,2,2025-12-16,Changed mind,40,Offline
+WS-011365,P255,1,2025-12-21,Changed mind,40,Offline
+WS-011746,P255,3,2025-12-27,Wrong model,57,Offline
+WS-012267,P297,1,2025-12-29,Changed mind,40,Offline
+WS-012211,P041,1,2026-01-02,Defective,1128,Offline
+WS-012552,P266,2,2026-01-07,Wrong model,44,Offline
+WS-012902,P071,1,2026-01-17,Changed mind,40,Offline
+WS-012407,P065,1,2026-01-18,Defective,5314,Offline
+WS-012887,P253,1,2026-01-19,Wrong model,41,Offline
+WS-012558,P026,1,2026-01-22,Changed mind,40,Offline
+WS-012726,P279,1,2026-01-24,Wrong model,42,Offline
+WS-012887,P285,2,2026-01-26,Wrong model,44,Offline
+WS-013384,P027,1,2026-01-30,Defective,615,Offline
+WS-013615,P290,3,2026-02-07,Changed mind,40,Offline
+WS-013384,P043,1,2026-02-07,Defective,4773,Offline
+WS-013495,P051,1,2026-02-10,Defective,1340,Offline
+WS-013461,P169,1,2026-02-11,Changed mind,40,Offline
+WS-013710,P047,1,2026-02-13,Defective,1040,Offline
+WS-013993,P207,1,2026-02-16,Defective,116,Offline
+WS-014010,P291,1,2026-02-17,Changed mind,40,Offline
+WS-013740,P278,1,2026-02-22,Wrong model,43,Offline
+WS-014111,P300,1,2026-02-24,Wrong model,42,Offline
+WS-014197,P279,1,2026-02-25,Defective,49,Offline
+WS-014498,P253,1,2026-03-09,Wrong model,41,Offline
+WS-014384,P065,1,2026-03-10,Defective,5314,Offline
+WS-014685,P278,2,2026-03-11,Wrong model,47,Offline
+WS-014640,P237,1,2026-03-11,Changed mind,40,Offline
+WS-014632,P043,1,2026-03-12,Defective,4773,Offline
+WS-014660,P163,1,2026-03-14,Changed mind,40,Offline
+WS-015283,P275,1,2026-03-16,Wrong model,41,Offline
+WS-015538,P257,3,2026-03-22,Changed mind,40,Offline
+WS-015064,P258,1,2026-03-22,Wrong model,43,Offline
+WS-015771,P290,1,2026-03-26,Defective,105,Offline
+WS-015851,P261,3,2026-03-28,Wrong model,47,Offline
+WS-015367,P290,1,2026-04-01,Wrong model,56,Offline
+WS-016033,P290,1,2026-04-03,Wrong model,56,Offline
+WS-015573,P060,1,2026-04-04,Defective,2091,Offline
+WS-015874,P049,1,2026-04-07,Defective,1330,Offline
+WS-016015,P051,1,2026-04-09,Defective,1376,Offline
+WS-015973,P009,1,2026-04-10,Defective,1239,Offline
+WS-016635,P292,1,2026-04-12,Changed mind,40,Offline
+WS-015941,P290,3,2026-04-13,Wrong model,88,Offline
+WS-016215,P281,1,2026-04-14,Changed mind,40,Offline
+WS-016322,P252,2,2026-04-15,Wrong model,45,Offline
+WS-016493,P008,1,2026-04-22,Defective,1169,Offline
+WS-016795,P258,2,2026-04-23,Changed mind,40,Offline
+WS-016954,P256,1,2026-04-24,Changed mind,40,Offline
+WS-017200,P290,3,2026-04-27,Wrong model,89,Offline
+WS-016816,P259,1,2026-05-03,Defective,49,Offline
+WS-017120,P278,1,2026-05-05,Wrong model,43,Offline
+WS-017346,P196,1,2026-05-08,Changed mind,40,Offline
+WS-017605,P286,1,2026-05-09,Changed mind,40,Offline
+WS-017663,P062,1,2026-05-09,Changed mind,40,Offline
+WS-017435,P289,2,2026-05-10,Changed mind,40,Offline
+WS-017215,P290,1,2026-05-12,Wrong model,56,Offline
+WS-017601,P289,2,2026-05-14,Wrong model,42,Offline
+WS-017810,P254,1,2026-05-14,Changed mind,40,Offline
+WS-017887,P256,1,2026-05-19,Changed mind,40,Offline
+WS-018091,P170,1,2026-05-19,Changed mind,40,Offline
+WS-017852,P257,1,2026-05-23,Changed mind,40,Offline
+WS-018620,P288,1,2026-05-29,Defective,68,Offline
+WS-018844,P290,1,2026-06-01,Wrong model,56,Offline
+WS-018464,P282,1,2026-06-01,Wrong model,42,Offline
+WS-018711,P183,1,2026-06-02,Changed mind,40,Offline
+WS-018762,P282,2,2026-06-07,Wrong model,45,Offline
+WS-018789,P055,1,2026-06-08,Defective,797,Offline
+WS-019230,P297,1,2026-06-10,Changed mind,40,Offline
+WS-018708,P001,1,2026-06-13,Defective,7636,Offline
+WS-018878,P270,1,2026-06-15,Wrong model,43,Offline
+WS-019041,P284,1,2026-06-16,Wrong model,61,Offline
+WS-019167,P234,1,2026-06-18,Defective,132,Offline
+WS-019656,P268,2,2026-06-25,Wrong model,49,Offline
+WS-019863,P021,1,2026-06-25,Changed mind,40,Offline
+WS-019732,P028,1,2026-06-29,Defective,825,Offline
+WS-020029,P272,1,2026-06-30,Wrong model,42,Offline
+WS-020180,P047,1,2026-07-04,Defective,1072,Offline
+WS-019935,P280,2,2026-07-05,Wrong model,42,Offline
+WS-019976,P296,2,2026-07-06,Changed mind,40,Offline
+WS-020059,P274,3,2026-07-08,Wrong model,50,Offline
+WS-020148,P290,3,2026-07-09,Wrong model,89,Offline
+WS-020247,P299,1,2026-07-16,Changed mind,40,Offline
+WS-020307,P165,1,2026-07-17,Changed mind,40,Offline
+WS-020336,P026,1,2026-07-17,Defective,2062,Offline
+WS-020386,P160,1,2026-07-18,Changed mind,40,Offline
+WS-020466,P157,1,2026-07-19,Changed mind,40,Offline
+WS-020398,P289,1,2026-07-20,Changed mind,40,Offline
+WS-020939,P252,2,2026-07-21,Wrong model,45,Offline
+WS-021065,P271,1,2026-07-22,Wrong model,42,Offline
+WS-021007,P009,1,2026-07-23,Defective,1248,Offline
+WS-020765,P300,1,2026-07-25,Wrong model,42,Offline
+WS-021078,P238,1,2026-07-26,Changed mind,40,Offline
+WS-021257,P179,1,2026-07-28,Changed mind,40,Offline
+WS-021200,P078,1,2026-08-03,Changed mind,40,Offline
+WS-021757,P290,1,2026-08-10,Wrong model,57,Offline
+WS-022129,P277,1,2026-08-18,Wrong model,41,Offline
+WS-022043,P200,1,2026-08-18,Changed mind,40,Offline
+WS-021897,P249,1,2026-08-21,Changed mind,40,Offline
+WS-021881,P100,1,2026-08-22,Changed mind,40,Offline
+WS-021948,P255,2,2026-08-22,Wrong model,52,Offline
+WS-022380,P051,1,2026-08-24,Defective,1418,Offline
+WS-022026,P169,1,2026-08-24,Changed mind,40,Offline
+WS-022055,P275,1,2026-08-24,Wrong model,41,Offline
+WS-022963,P050,1,2026-09-03,Defective,846,Offline
+WS-023172,P040,1,2026-09-12,Changed mind,40,Offline
+WS-023483,P042,1,2026-09-15,Changed mind,40,Offline
+WS-023791,P293,1,2026-09-26,Wrong model,42,Offline
+WS-024827,P289,2,2026-10-09,Wrong model,42,Offline
+WS-024811,P002,1,2026-10-09,Defective,725,Offline
+WS-024971,P210,1,2026-10-12,Changed mind,40,Offline
+WS-024790,P194,1,2026-10-16,Changed mind,40,Offline
+WS-024790,P170,2,2026-10-23,Defective,1186,Offline
+WS-025164,P296,1,2026-10-27,Changed mind,40,Offline
+WS-025703,P286,3,2026-10-29,Wrong model,47,Offline
+WS-025759,P293,1,2026-11-02,Wrong model,42,Offline
+WS-025379,P258,2,2026-11-02,Changed mind,40,Offline
+WS-025912,P275,1,2026-11-02,Wrong model,41,Offline
+WS-025685,P273,1,2026-11-04,Wrong model,41,Offline
+WS-025707,P270,2,2026-11-11,Wrong model,47,Offline
+WS-025957,P121,1,2026-11-13,Changed mind,40,Offline
+WS-026651,P255,1,2026-11-14,Changed mind,40,Offline
+WS-026413,P009,1,2026-11-15,Defective,1278,Offline
+WS-026524,P272,2,2026-11-15,Defective,59,Offline
+WS-026169,P001,1,2026-11-19,Defective,7852,Offline
+WS-026416,P272,1,2026-11-19,Wrong model,42,Offline
+WS-026479,P290,1,2026-11-21,Defective,106,Offline
+WS-026479,P293,1,2026-11-25,Wrong model,42,Offline
+WS-027594,P051,1,2026-11-30,Changed mind,40,Offline
+WS-027566,P273,1,2026-11-30,Wrong model,41,Offline
+WS-027826,P060,1,2026-11-30,Defective,2157,Offline
+WS-027791,P256,1,2026-11-30,Defective,49,Offline
+WS-027740,P060,1,2026-11-30,Changed mind,40,Offline
+WS-027702,P155,1,2026-11-30,Changed mind,40,Offline
+WS-027413,P296,3,2026-11-30,Defective,154,Offline
+WS-027457,P280,1,2026-11-30,Wrong model,41,Offline
+WS-027044,P280,2,2026-11-30,Wrong model,42,Offline
+WS-027356,P261,1,2026-11-30,Wrong model,42,Offline
+WS-027318,P272,1,2026-11-30,Defective,49,Offline
+WS-000083,P273,1,2025-01-13,Changed mind,40,Offline
+WS-000287,P255,1,2025-01-26,Wrong model,46,Offline
+WS-000210,P295,1,2025-01-27,Wrong model,42,Offline
+WS-000406,P252,3,2025-01-31,Wrong model,47,Offline
+WS-000437,P273,1,2025-02-01,Wrong model,41,Offline
+WS-000356,P171,1,2025-02-01,Defective,80,Offline
+WS-000912,P162,1,2025-02-09,Defective,273,Offline
+WS-000699,P070,1,2025-02-09,Defective,4762,Offline
+WS-000873,P244,1,2025-02-10,Changed mind,40,Offline
+WS-001051,P171,1,2025-02-13,Defective,80,Offline
+WS-000857,P234,1,2025-02-13,Defective,130,Offline
+WS-000895,P272,3,2025-02-20,Changed mind,40,Offline
+WS-001301,P027,1,2025-03-09,Changed mind,40,Offline
+WS-001461,P092,1,2025-03-09,Defective,1810,Offline
+WS-001422,P255,1,2025-03-10,Wrong model,46,Offline
+WS-001382,P285,2,2025-03-11,Changed mind,40,Offline
+WS-002017,P283,1,2025-03-16,Changed mind,40,Offline
+WS-001621,P279,2,2025-03-16,Wrong model,44,Offline
+WS-001461,P096,2,2025-03-16,Defective,3684,Offline
+WS-001832,P279,1,2025-03-18,Wrong model,42,Offline
+WS-002261,P085,1,2025-03-27,Defective,2116,Offline
+WS-002119,P289,3,2025-03-28,Wrong model,43,Offline
+WS-002046,P164,1,2025-03-31,Changed mind,40,Offline
+WS-002004,P159,1,2025-04-02,Changed mind,40,Offline
+WS-002293,P257,2,2025-04-03,Wrong model,47,Offline
+WS-002798,P237,1,2025-04-10,Defective,235,Offline
+WS-002772,P278,1,2025-04-11,Wrong model,43,Offline
+WS-003048,P225,1,2025-04-22,Changed mind,40,Offline
+WS-003391,P212,1,2025-04-29,Defective,673,Offline
+WS-003354,P257,2,2025-05-03,Wrong model,47,Offline
+WS-003623,P297,1,2025-05-19,Wrong model,42,Offline
+WS-004205,P278,1,2025-05-20,Wrong model,43,Offline
+WS-004370,P297,2,2025-05-25,Wrong model,44,Offline
+WS-003975,P262,1,2025-05-29,Wrong model,42,Offline
+WS-004336,P027,1,2025-05-30,Defective,615,Offline
+WS-004205,P289,2,2025-06-01,Wrong model,42,Offline
+WS-004388,P173,1,2025-06-03,Changed mind,40,Offline
+WS-004428,P150,1,2025-06-12,Changed mind,40,Offline
+WS-004758,P040,1,2025-06-12,Changed mind,40,Offline
+WS-005103,P171,1,2025-06-24,Changed mind,40,Offline
+WS-005785,P289,1,2025-07-09,Changed mind,40,Offline
+WS-005576,P076,1,2025-07-09,Defective,1836,Offline
+WS-005307,P244,1,2025-07-10,Changed mind,40,Offline
+WS-005809,P049,1,2025-07-19,Defective,1296,Offline
+WS-005700,P295,2,2025-07-22,Defective,58,Offline
+WS-006316,P252,3,2025-07-24,Changed mind,40,Offline
+WS-006315,P277,3,2025-07-24,Changed mind,40,Offline
+WS-006315,P255,1,2025-07-24,Wrong model,46,Offline
+WS-006442,P241,2,2025-07-28,Defective,555,Offline
+WS-006067,P296,1,2025-07-29,Changed mind,40,Offline
+WS-006277,P299,2,2025-08-09,Wrong model,56,Offline
+WS-006551,P097,1,2025-08-13,Changed mind,40,Offline
+WS-007318,P297,1,2025-08-26,Wrong model,42,Offline
+WS-007511,P296,1,2025-09-03,Defective,76,Offline
+WS-007622,P277,1,2025-09-09,Wrong model,41,Offline
+WS-007697,P238,2,2025-09-10,Changed mind,40,Offline
+WS-007868,P292,1,2025-09-19,Changed mind,40,Offline
+WS-007677,P282,3,2025-09-21,Changed mind,40,Offline
+WS-007958,P258,1,2025-09-24,Wrong model,43,Offline
+WS-008606,P261,2,2025-09-28,Wrong model,44,Offline
+WS-009347,P261,1,2025-10-23,Defective,49,Offline
+WS-009719,P276,1,2025-10-25,Changed mind,40,Offline
+WS-009462,P214,1,2025-11-04,Changed mind,40,Offline
+WS-009681,P196,1,2025-11-06,Defective,1083,Offline
+WS-009513,P221,1,2025-11-06,Changed mind,40,Offline
+WS-010528,P196,2,2025-11-18,Changed mind,40,Offline
+WS-010651,P245,1,2025-11-28,Defective,799,Offline
+WS-010866,P260,1,2025-11-30,Defective,49,Offline
+WS-010500,P290,1,2025-11-30,Wrong model,56,Offline
+WS-011285,P276,1,2025-12-04,Changed mind,40,Offline
+WS-011092,P282,2,2025-12-04,Changed mind,40,Offline
+WS-011372,P169,1,2025-12-05,Changed mind,40,Offline
+WS-010947,P290,1,2025-12-14,Wrong model,56,Offline
+WS-011641,P065,1,2025-12-26,Changed mind,40,Offline
+WS-012180,P229,1,2025-12-28,Defective,123,Offline
+WS-011963,P260,3,2025-12-29,Changed mind,40,Offline
+WS-012235,P089,1,2025-12-30,Changed mind,40,Offline
+WS-012142,P268,1,2025-12-31,Wrong model,44,Offline
+WS-012031,P139,1,2026-01-02,Changed mind,40,Offline
+WS-011963,P291,1,2026-01-03,Changed mind,40,Offline
+WS-013051,P279,1,2026-01-19,Wrong model,42,Offline
+WS-012908,P282,1,2026-01-23,Wrong model,42,Offline
+WS-012991,P204,1,2026-01-23,Changed mind,40,Offline
+WS-012779,P278,1,2026-01-24,Changed mind,40,Offline
+WS-012969,P053,1,2026-01-29,Changed mind,40,Offline
+WS-012908,P277,1,2026-01-29,Changed mind,40,Offline
+WS-013363,P252,1,2026-02-05,Wrong model,42,Offline
+WS-014132,P042,1,2026-02-17,Defective,916,Offline
+WS-014248,P199,1,2026-02-21,Changed mind,40,Offline
+WS-014294,P282,3,2026-03-05,Wrong model,47,Offline
+WS-014546,P200,1,2026-03-07,Changed mind,40,Offline
+WS-014789,P060,1,2026-03-07,Changed mind,40,Offline
+WS-014810,P171,1,2026-03-08,Defective,80,Offline
+WS-015019,P280,1,2026-03-10,Changed mind,40,Offline
+WS-014909,P268,1,2026-03-11,Changed mind,40,Offline
+WS-015254,P022,1,2026-03-12,Changed mind,40,Offline
+WS-015307,P274,1,2026-03-14,Wrong model,43,Offline
+WS-014875,P279,1,2026-03-15,Wrong model,42,Offline
+WS-015205,P289,2,2026-03-16,Wrong model,42,Offline
+WS-015375,P053,1,2026-03-19,Changed mind,40,Offline
+WS-015482,P185,1,2026-03-22,Changed mind,40,Offline
+WS-015216,P266,1,2026-03-25,Wrong model,42,Offline
+WS-015800,P262,1,2026-03-26,Wrong model,42,Offline
+WS-016044,P290,4,2026-04-05,Wrong model,105,Offline
+WS-016219,P278,1,2026-04-07,Wrong model,43,Offline
+WS-015783,P277,1,2026-04-08,Changed mind,40,Offline
+WS-015988,P289,1,2026-04-11,Defective,44,Offline
+WS-016612,P267,3,2026-04-15,Wrong model,64,Offline
+WS-016324,P045,1,2026-04-18,Changed mind,40,Offline
+WS-016418,P017,1,2026-04-19,Defective,3462,Offline
+WS-016525,P253,3,2026-04-21,Wrong model,43,Offline
+WS-016580,P159,1,2026-04-24,Changed mind,40,Offline
+WS-017141,P059,1,2026-04-24,Changed mind,40,Offline
+WS-017014,P022,1,2026-04-24,Changed mind,40,Offline
+WS-017039,P284,1,2026-04-25,Changed mind,40,Offline
+WS-016769,P276,1,2026-04-27,Changed mind,40,Offline
+WS-017014,P047,1,2026-04-28,Changed mind,40,Offline
+WS-017014,P043,1,2026-04-29,Defective,4910,Offline
+WS-017201,P063,1,2026-05-04,Defective,3276,Offline
+WS-017373,P282,1,2026-05-05,Wrong model,42,Offline
+WS-017252,P266,2,2026-05-06,Wrong model,45,Offline
+WS-017039,P206,1,2026-05-07,Changed mind,40,Offline
+WS-017752,P023,1,2026-05-10,Defective,806,Offline
+WS-017437,P297,1,2026-05-14,Wrong model,42,Offline
+WS-017666,P257,2,2026-05-18,Wrong model,47,Offline
+WS-018317,P266,1,2026-05-21,Wrong model,42,Offline
+WS-018778,P266,1,2026-06-03,Wrong model,42,Offline
+WS-018209,P010,1,2026-06-03,Defective,2739,Offline
+WS-018741,P278,1,2026-06-04,Defective,54,Offline
+WS-018777,P254,1,2026-06-06,Changed mind,40,Offline
+WS-018974,P289,1,2026-06-09,Wrong model,41,Offline
+WS-018741,P277,1,2026-06-11,Defective,45,Offline
+WS-018616,P257,3,2026-06-11,Changed mind,40,Offline
+WS-019021,P161,1,2026-06-15,Changed mind,40,Offline
+WS-019749,P271,1,2026-06-23,Wrong model,42,Offline
+WS-019342,P261,2,2026-06-23,Wrong model,45,Offline
+WS-019416,P289,1,2026-06-28,Wrong model,41,Offline
+WS-019985,P163,1,2026-07-05,Defective,81,Offline
+WS-020165,P002,1,2026-07-05,Defective,707,Offline
+WS-020162,P290,1,2026-07-12,Wrong model,56,Offline
+WS-020305,P272,2,2026-07-14,Defective,58,Offline
+WS-020452,P277,1,2026-07-14,Changed mind,40,Offline
+WS-020332,P290,1,2026-07-16,Wrong model,56,Offline
+WS-020146,P130,1,2026-07-16,Defective,2916,Offline
+WS-021213,P093,1,2026-08-01,Defective,2314,Offline
+WS-021823,P066,1,2026-08-11,Defective,1749,Offline
+WS-021441,P194,1,2026-08-17,Defective,130,Offline
+WS-022133,P300,1,2026-08-17,Wrong model,42,Offline
+WS-022458,P260,2,2026-09-02,Changed mind,40,Offline
+WS-023035,P262,1,2026-09-12,Wrong model,42,Offline
+WS-023019,P262,2,2026-09-19,Wrong model,45,Offline
+WS-023383,P274,1,2026-09-21,Wrong model,44,Offline
+WS-023850,P288,2,2026-09-22,Defective,97,Offline
+WS-023884,P290,2,2026-09-23,Changed mind,40,Offline
+WS-023611,P283,1,2026-09-26,Wrong model,44,Offline
+WS-023636,P268,1,2026-09-27,Changed mind,40,Offline
+WS-023898,P069,1,2026-09-27,Defective,1814,Offline
+WS-024096,P285,1,2026-09-30,Defective,49,Offline
+WS-024189,P060,1,2026-10-01,Changed mind,40,Offline
+WS-024165,P270,1,2026-10-02,Defective,54,Offline
+WS-024199,P282,1,2026-10-03,Changed mind,40,Offline
+WS-024318,P023,2,2026-10-04,Changed mind,40,Offline
+WS-024741,P298,1,2026-10-05,Changed mind,40,Offline
+WS-024303,P018,1,2026-10-09,Defective,2647,Offline
+WS-024648,P277,1,2026-10-13,Changed mind,40,Offline
+WS-024674,P163,1,2026-10-15,Defective,81,Offline
+WS-024875,P296,1,2026-10-20,Wrong model,50,Offline
+WS-025765,P015,1,2026-10-28,Defective,790,Offline
+WS-026031,P028,1,2026-11-08,Defective,846,Offline
+WS-026021,P263,1,2026-11-13,Wrong model,45,Offline
+WS-026523,P279,3,2026-11-24,Wrong model,47,Offline
+WS-027352,P289,1,2026-11-29,Wrong model,41,Offline
+WS-027743,P282,1,2026-11-30,Wrong model,42,Offline
+WS-027338,P275,2,2026-11-30,Wrong model,42,Offline
+WS-000091,P278,1,2025-01-12,Changed mind,40,Offline
+WS-000148,P272,1,2025-01-23,Wrong model,42,Offline
+WS-000173,P155,1,2025-01-25,Defective,96,Offline
+WS-000230,P257,1,2025-01-28,Wrong model,43,Offline
+WS-000840,P163,1,2025-02-07,Defective,80,Offline
+WS-000942,P282,1,2025-02-18,Changed mind,40,Offline
+WS-000848,P060,1,2025-02-22,Defective,2037,Offline
+WS-001670,P210,1,2025-03-20,Changed mind,40,Offline
+WS-001955,P295,1,2025-03-22,Changed mind,40,Offline
+WS-002042,P114,1,2025-03-28,Defective,3217,Offline
+WS-002414,P026,1,2025-03-28,Defective,1995,Offline
+WS-002515,P045,1,2025-04-06,Changed mind,40,Offline
+WS-002518,P290,1,2025-04-06,Defective,103,Offline
+WS-002509,P291,1,2025-04-12,Defective,58,Offline
+WS-002550,P129,1,2025-04-14,Defective,1445,Offline
+WS-002782,P164,1,2025-04-16,Changed mind,40,Offline
+WS-003197,P258,2,2025-04-22,Wrong model,47,Offline
+WS-002865,P207,1,2025-04-22,Changed mind,40,Offline
+WS-003118,P017,2,2025-04-24,Changed mind,40,Offline
+WS-003280,P274,1,2025-04-28,Changed mind,40,Offline
+WS-002950,P144,1,2025-04-28,Changed mind,40,Offline
+WS-003839,P001,1,2025-05-16,Defective,7410,Offline
+WS-004455,P290,2,2025-05-31,Wrong model,72,Offline
+WS-004473,P296,1,2025-05-31,Wrong model,49,Offline
+WS-004466,P263,3,2025-06-05,Wrong model,54,Offline
+WS-004691,P196,1,2025-06-10,Changed mind,40,Offline
+WS-004504,P065,1,2025-06-13,Defective,5314,Offline
+WS-004526,P273,2,2025-06-14,Wrong model,42,Offline
+WS-004701,P268,1,2025-06-15,Changed mind,40,Offline
+WS-005258,P272,1,2025-06-22,Changed mind,40,Offline
+WS-005183,P222,1,2025-06-29,Changed mind,40,Offline
+WS-005777,P023,1,2025-07-17,Changed mind,40,Offline
+WS-005968,P055,1,2025-07-21,Changed mind,40,Offline
+WS-006228,P122,1,2025-07-24,Changed mind,40,Offline
+WS-006225,P023,2,2025-07-29,Changed mind,40,Offline
+WS-005976,P296,1,2025-07-30,Changed mind,40,Offline
+WS-006646,P283,2,2025-08-11,Defective,67,Offline
+WS-006679,P011,1,2025-08-13,Changed mind,40,Offline
+WS-006989,P053,1,2025-08-18,Defective,2048,Offline
+WS-007402,P009,1,2025-08-29,Defective,1208,Offline
+WS-007153,P296,1,2025-08-30,Wrong model,49,Offline
+WS-007509,P269,3,2025-09-06,Changed mind,40,Offline
+WS-008072,P085,1,2025-09-15,Changed mind,40,Offline
+WS-008077,P067,1,2025-09-16,Changed mind,40,Offline
+WS-008162,P100,1,2025-09-18,Changed mind,40,Offline
+WS-008051,P282,1,2025-09-24,Changed mind,40,Offline
+WS-008284,P290,2,2025-09-30,Changed mind,40,Offline
+WS-008537,P257,3,2025-10-03,Changed mind,40,Offline
+WS-008308,P278,2,2025-10-07,Wrong model,47,Offline
+WS-008970,P252,2,2025-10-13,Changed mind,40,Offline
+WS-009246,P098,1,2025-10-18,Changed mind,40,Offline
+WS-009281,P252,1,2025-10-19,Wrong model,42,Offline
+WS-009166,P286,1,2025-10-28,Wrong model,42,Offline
+WS-009697,P252,3,2025-11-07,Changed mind,40,Offline
+WS-010526,P049,1,2025-11-19,Changed mind,40,Offline
+WS-010255,P030,1,2025-11-20,Changed mind,40,Offline
+WS-010563,P051,2,2025-11-21,Defective,2641,Offline
+WS-010363,P027,1,2025-11-21,Changed mind,40,Offline
+WS-010707,P289,1,2025-11-24,Wrong model,41,Offline
+WS-010917,P293,1,2025-11-29,Wrong model,42,Offline
+WS-010399,P255,1,2025-11-29,Wrong model,46,Offline
+WS-010537,P270,2,2025-12-05,Wrong model,47,Offline
+WS-010950,P291,1,2025-12-06,Defective,58,Offline
+WS-010818,P199,1,2025-12-08,Defective,240,Offline
+WS-011553,P255,1,2025-12-13,Wrong model,46,Offline
+WS-011786,P273,1,2025-12-16,Wrong model,41,Offline
+WS-011786,P285,1,2025-12-20,Changed mind,40,Offline
+WS-011783,P268,1,2025-12-30,Wrong model,44,Offline
+WS-012103,P296,2,2026-01-07,Wrong model,58,Offline
+WS-012480,P292,1,2026-01-07,Wrong model,47,Offline
+WS-012634,P278,1,2026-01-10,Changed mind,40,Offline
+WS-012422,P253,3,2026-01-15,Defective,53,Offline
+WS-012926,P300,1,2026-01-16,Wrong model,42,Offline
+WS-012514,P290,2,2026-01-18,Wrong model,72,Offline
+WS-012494,P279,1,2026-01-18,Wrong model,42,Offline
+WS-012838,P011,1,2026-01-23,Defective,2800,Offline
+WS-012733,P252,1,2026-01-25,Wrong model,42,Offline
+WS-013103,P101,1,2026-01-26,Changed mind,40,Offline
+WS-012961,P276,2,2026-01-30,Changed mind,40,Offline
+WS-013583,P200,2,2026-02-07,Defective,1356,Offline
+WS-014322,P043,1,2026-02-21,Changed mind,40,Offline
+WS-014745,P049,2,2026-03-05,Changed mind,40,Offline
+WS-014838,P176,1,2026-03-10,Changed mind,40,Offline
+WS-014663,P268,1,2026-03-14,Wrong model,44,Offline
+WS-014768,P022,1,2026-03-15,Changed mind,40,Offline
+WS-014863,P151,1,2026-03-19,Changed mind,40,Offline
+WS-015434,P162,1,2026-03-26,Changed mind,40,Offline
+WS-015762,P254,2,2026-04-01,Defective,105,Offline
+WS-015634,P169,1,2026-04-02,Changed mind,40,Offline
+WS-016146,P278,1,2026-04-13,Wrong model,43,Offline
+WS-016388,P278,1,2026-04-17,Wrong model,43,Offline
+WS-016427,P290,2,2026-04-19,Wrong model,72,Offline
+WS-016563,P158,1,2026-04-20,Defective,113,Offline
+WS-017095,P243,1,2026-04-23,Changed mind,40,Offline
+WS-016995,P172,2,2026-05-01,Changed mind,40,Offline
+WS-017033,P290,2,2026-05-04,Changed mind,40,Offline
+WS-017142,P290,1,2026-05-05,Wrong model,56,Offline
+WS-017434,P034,1,2026-05-06,Changed mind,40,Offline
+WS-018104,P160,1,2026-05-17,Changed mind,40,Offline
+WS-017829,P291,2,2026-05-17,Wrong model,49,Offline
+WS-018527,P297,1,2026-05-25,Wrong model,42,Offline
+WS-018203,P241,1,2026-05-25,Changed mind,40,Offline
+WS-018779,P272,1,2026-05-30,Wrong model,42,Offline
+WS-018136,P280,1,2026-06-01,Wrong model,41,Offline
+WS-018383,P285,2,2026-06-01,Wrong model,45,Offline
+WS-018968,P286,1,2026-06-03,Wrong model,42,Offline
+WS-018933,P150,1,2026-06-11,Defective,432,Offline
+WS-018650,P199,1,2026-06-12,Changed mind,40,Offline
+WS-018779,P016,1,2026-06-12,Changed mind,40,Offline
+WS-019057,P185,1,2026-06-14,Changed mind,40,Offline
+WS-019462,P297,1,2026-06-15,Wrong model,42,Offline
+WS-019156,P290,1,2026-06-18,Wrong model,56,Offline
+WS-019352,P047,1,2026-06-23,Changed mind,40,Offline
+WS-021202,P290,1,2026-07-31,Wrong model,56,Offline
+WS-021527,P290,1,2026-08-03,Wrong model,56,Offline
+WS-021609,P258,2,2026-08-05,Wrong model,47,Offline
+WS-021254,P259,2,2026-08-07,Wrong model,45,Offline
+WS-022139,P209,1,2026-08-18,Changed mind,40,Offline
+WS-021826,P126,1,2026-08-22,Changed mind,40,Offline
+WS-021625,P050,1,2026-08-22,Changed mind,40,Offline
+WS-022367,P299,2,2026-08-22,Wrong model,57,Offline
+WS-021781,P292,1,2026-08-25,Changed mind,40,Offline
+WS-022367,P289,1,2026-08-31,Changed mind,40,Offline
+WS-022498,P260,1,2026-09-03,Wrong model,42,Offline
+WS-022863,P017,1,2026-09-11,Changed mind,40,Offline
+WS-024152,P255,2,2026-09-24,Wrong model,52,Offline
+WS-024224,P278,1,2026-09-29,Wrong model,44,Offline
+WS-023820,P238,1,2026-09-29,Changed mind,40,Offline
+WS-024461,P269,1,2026-09-30,Defective,78,Offline
+WS-024548,P271,1,2026-10-01,Wrong model,42,Offline
+WS-024353,P019,1,2026-10-01,Changed mind,40,Offline
+WS-023678,P282,3,2026-10-01,Changed mind,40,Offline
+WS-024432,P028,1,2026-10-02,Changed mind,40,Offline
+WS-024014,P160,1,2026-10-08,Changed mind,40,Offline
+WS-024595,P261,1,2026-10-11,Wrong model,42,Offline
+WS-025022,P259,1,2026-10-13,Changed mind,40,Offline
+WS-024834,P296,2,2026-10-14,Wrong model,59,Offline
+WS-024794,P290,1,2026-10-16,Changed mind,40,Offline
+WS-024975,P004,1,2026-10-17,Defective,2319,Offline
+WS-024778,P229,2,2026-10-18,Changed mind,40,Offline
+WS-025102,P282,1,2026-10-18,Defective,49,Offline
+WS-025180,P284,3,2026-10-20,Wrong model,104,Offline
+WS-025021,P205,1,2026-10-21,Changed mind,40,Offline
+WS-024739,P296,1,2026-10-22,Changed mind,40,Offline
+WS-025421,P045,2,2026-10-27,Defective,1653,Offline
+WS-025188,P195,1,2026-10-29,Changed mind,40,Offline
+WS-025741,P150,1,2026-10-30,Changed mind,40,Offline
+WS-025340,P171,1,2026-10-31,Defective,81,Offline
+WS-025515,P289,1,2026-11-07,Wrong model,41,Offline
+WS-026598,P076,1,2026-11-16,Defective,1944,Offline
+WS-026488,P275,1,2026-11-17,Wrong model,41,Offline
+WS-026689,P013,1,2026-11-17,Defective,1306,Offline
+WS-026351,P298,1,2026-11-19,Defective,54,Offline
+WS-027272,P292,1,2026-11-26,Changed mind,40,Offline
+WS-026896,P004,1,2026-11-30,Changed mind,40,Offline
+WS-027500,P255,3,2026-11-30,Wrong model,58,Offline
+WS-027021,P273,1,2026-11-30,Wrong model,41,Offline
+WS-027234,P275,1,2026-11-30,Wrong model,41,Offline
+WS-000199,P291,1,2025-01-14,Wrong model,44,Offline
+WS-000270,P268,1,2025-01-15,Changed mind,40,Offline
+WS-000313,P246,1,2025-01-17,Changed mind,40,Offline
+WS-000039,P253,1,2025-01-19,Changed mind,40,Offline
+WS-000159,P292,1,2025-01-22,Wrong model,47,Offline
+WS-000314,P169,1,2025-01-23,Changed mind,40,Offline
+WS-000494,P293,1,2025-01-25,Defective,49,Offline
+WS-000306,P151,1,2025-01-26,Changed mind,40,Offline
+WS-000379,P171,1,2025-01-27,Defective,80,Offline
+WS-000459,P297,3,2025-02-07,Changed mind,40,Offline
+WS-000850,P009,1,2025-02-17,Changed mind,40,Offline
+WS-000957,P278,1,2025-02-19,Changed mind,40,Offline
+WS-001511,P034,1,2025-03-02,Changed mind,40,Offline
+WS-001779,P262,1,2025-03-17,Wrong model,42,Offline
+WS-001875,P252,1,2025-03-17,Wrong model,42,Offline
+WS-001578,P168,2,2025-03-18,Changed mind,40,Offline
+WS-002139,P278,1,2025-03-25,Wrong model,43,Offline
+WS-001979,P273,1,2025-03-28,Wrong model,41,Offline
+WS-002522,P277,1,2025-03-31,Wrong model,41,Offline
+WS-002637,P282,2,2025-04-09,Changed mind,40,Offline
+WS-002615,P196,2,2025-04-12,Changed mind,40,Offline
+WS-002492,P013,1,2025-04-14,Defective,1234,Offline
+WS-002801,P279,1,2025-04-18,Changed mind,40,Offline
+WS-002821,P026,1,2025-04-21,Changed mind,40,Offline
+WS-002882,P289,1,2025-04-25,Wrong model,41,Offline
+WS-003348,P050,1,2025-04-25,Changed mind,40,Offline
+WS-003609,P209,1,2025-05-08,Changed mind,40,Offline
+WS-003800,P263,2,2025-05-10,Wrong model,49,Offline
+WS-003630,P280,1,2025-05-11,Wrong model,41,Offline
+WS-003879,P259,1,2025-05-14,Wrong model,42,Offline
+WS-003968,P259,1,2025-05-14,Wrong model,42,Offline
+WS-003707,P291,1,2025-05-17,Wrong model,44,Offline
+WS-003993,P277,2,2025-05-17,Changed mind,40,Offline
+WS-003846,P297,3,2025-05-20,Wrong model,47,Offline
+WS-004253,P275,1,2025-05-23,Changed mind,40,Offline
+WS-003813,P099,1,2025-05-23,Changed mind,40,Offline
+WS-004238,P019,1,2025-05-25,Defective,1562,Offline
+WS-004194,P259,1,2025-05-25,Wrong model,42,Offline
+WS-004425,P294,2,2025-05-29,Changed mind,40,Offline
+WS-004425,P293,1,2025-06-08,Changed mind,40,Offline
+WS-004868,P035,1,2025-06-09,Defective,1535,Offline
+WS-004863,P288,1,2025-06-11,Defective,67,Offline
+WS-004493,P279,1,2025-06-12,Wrong model,42,Offline
+WS-004608,P044,1,2025-06-18,Changed mind,40,Offline
+WS-005079,P033,1,2025-06-19,Defective,1199,Offline
+WS-004659,P050,1,2025-06-20,Changed mind,40,Offline
+WS-005440,P253,1,2025-06-30,Wrong model,41,Offline
+WS-005642,P116,1,2025-07-03,Changed mind,40,Offline
+WS-005266,P171,1,2025-07-03,Changed mind,40,Offline
+WS-005673,P265,1,2025-07-05,Wrong model,51,Offline
+WS-005442,P264,1,2025-07-07,Changed mind,40,Offline
+WS-005699,P262,2,2025-07-09,Defective,58,Offline
+WS-005808,P296,2,2025-07-09,Wrong model,58,Offline
+WS-005511,P239,1,2025-07-16,Changed mind,40,Offline
+WS-005923,P279,1,2025-07-19,Changed mind,40,Offline
+WS-005797,P300,1,2025-07-21,Changed mind,40,Offline
+WS-006009,P274,1,2025-07-24,Wrong model,43,Offline
+WS-006461,P257,1,2025-08-02,Wrong model,43,Offline
+WS-006318,P252,1,2025-08-07,Changed mind,40,Offline
+WS-006495,P278,1,2025-08-08,Changed mind,40,Offline
+WS-006761,P126,1,2025-08-10,Changed mind,40,Offline
+WS-006585,P290,1,2025-08-14,Defective,103,Offline
+WS-006837,P278,1,2025-08-21,Wrong model,43,Offline
+WS-007409,P282,1,2025-08-27,Wrong model,42,Offline
+WS-006865,P268,1,2025-08-27,Wrong model,44,Offline
+WS-007440,P171,1,2025-09-07,Changed mind,40,Offline
+WS-007247,P200,1,2025-09-08,Changed mind,40,Offline
+WS-007620,P265,1,2025-09-12,Changed mind,40,Offline
+WS-007704,P164,1,2025-09-15,Changed mind,40,Offline
+WS-008140,P291,1,2025-09-16,Changed mind,40,Offline
+WS-007899,P130,1,2025-09-17,Defective,2826,Offline
+WS-008443,P292,1,2025-09-23,Changed mind,40,Offline
+WS-008497,P198,1,2025-10-04,Changed mind,40,Offline
+WS-008811,P273,1,2025-10-06,Changed mind,40,Offline
+WS-008881,P263,1,2025-10-07,Wrong model,44,Offline
+WS-009233,P297,1,2025-10-15,Changed mind,40,Offline
+WS-009019,P209,1,2025-10-19,Changed mind,40,Offline
+WS-009539,P290,1,2025-10-21,Wrong model,56,Offline
+WS-008984,P114,1,2025-10-23,Changed mind,40,Offline
+WS-009701,P290,1,2025-10-24,Changed mind,40,Offline
+WS-009615,P278,1,2025-10-24,Wrong model,43,Offline
+WS-009208,P069,1,2025-10-25,Defective,1713,Offline
+WS-009693,P272,1,2025-10-27,Changed mind,40,Offline
+WS-009584,P046,1,2025-10-30,Changed mind,40,Offline
+WS-009539,P283,1,2025-10-31,Wrong model,43,Offline
+WS-009604,P287,1,2025-11-03,Changed mind,40,Offline
+WS-009700,P284,1,2025-11-06,Wrong model,60,Offline
+WS-009687,P275,1,2025-11-07,Changed mind,40,Offline
+WS-010025,P261,1,2025-11-11,Wrong model,42,Offline
+WS-010333,P261,2,2025-11-17,Wrong model,44,Offline
+WS-010259,P282,1,2025-11-26,Wrong model,42,Offline
+WS-010317,P290,1,2025-11-26,Wrong model,56,Offline
+WS-010959,P042,1,2025-12-02,Defective,916,Offline
+WS-011242,P284,1,2025-12-02,Changed mind,40,Offline
+WS-011323,P266,1,2025-12-03,Defective,49,Offline
+WS-010659,P274,2,2025-12-09,Changed mind,40,Offline
+WS-011018,P193,1,2025-12-10,Changed mind,40,Offline
+WS-011108,P163,1,2025-12-14,Changed mind,40,Offline
+WS-011323,P290,1,2025-12-18,Wrong model,56,Offline
+WS-011878,P042,1,2025-12-20,Defective,916,Offline
+WS-011378,P282,1,2025-12-21,Wrong model,42,Offline
+WS-011526,P290,1,2025-12-22,Wrong model,56,Offline
+WS-012050,P297,2,2025-12-24,Wrong model,44,Offline
+WS-011871,P244,1,2025-12-28,Changed mind,40,Offline
+WS-012028,P290,1,2025-12-31,Wrong model,56,Offline
+WS-011900,P133,1,2026-01-01,Changed mind,40,Offline
+WS-012348,P268,1,2026-01-03,Changed mind,40,Offline
+WS-012421,P213,1,2026-01-04,Changed mind,40,Offline
+WS-012574,P296,1,2026-01-07,Wrong model,49,Offline
+WS-012868,P275,1,2026-01-14,Changed mind,40,Offline
+WS-012894,P284,2,2026-01-17,Wrong model,81,Offline
+WS-013005,P168,1,2026-01-28,Defective,144,Offline
+WS-013238,P126,1,2026-02-07,Changed mind,40,Offline
+WS-013815,P289,2,2026-02-12,Wrong model,42,Offline
+WS-014091,P274,2,2026-02-15,Wrong model,47,Offline
+WS-013667,P290,1,2026-02-17,Wrong model,56,Offline
+WS-014417,P275,2,2026-02-27,Wrong model,42,Offline
+WS-013953,P255,1,2026-02-27,Changed mind,40,Offline
+WS-014576,P290,2,2026-03-01,Wrong model,72,Offline
+WS-014655,P170,1,2026-03-01,Changed mind,40,Offline
+WS-014553,P009,1,2026-03-04,Changed mind,40,Offline
+WS-014580,P163,1,2026-03-10,Defective,80,Offline
+WS-015146,P272,1,2026-03-10,Wrong model,42,Offline
+WS-014750,P249,1,2026-03-16,Changed mind,40,Offline
+WS-015188,P031,1,2026-03-28,Changed mind,40,Offline
+WS-015561,P008,1,2026-03-29,Changed mind,40,Offline
+WS-015949,P263,1,2026-03-29,Wrong model,45,Offline
+WS-016088,P289,1,2026-04-08,Wrong model,41,Offline
+WS-016188,P271,1,2026-04-09,Wrong model,42,Offline
+WS-016473,P293,2,2026-04-10,Wrong model,45,Offline
+WS-015983,P263,1,2026-04-12,Wrong model,45,Offline
+WS-016498,P272,3,2026-04-12,Changed mind,40,Offline
+WS-016511,P289,3,2026-04-13,Wrong model,43,Offline
+WS-016188,P276,1,2026-04-14,Wrong model,42,Offline
+WS-016661,P300,1,2026-04-27,Changed mind,40,Offline
+WS-017107,P291,1,2026-04-30,Wrong model,45,Offline
+WS-017475,P234,1,2026-05-06,Changed mind,40,Offline
+WS-017781,P292,1,2026-05-14,Wrong model,47,Offline
+WS-017965,P266,3,2026-05-15,Wrong model,47,Offline
+WS-017781,P252,2,2026-05-19,Wrong model,45,Offline
+WS-017753,P258,1,2026-05-20,Wrong model,43,Offline
+WS-018350,P177,1,2026-05-21,Defective,228,Offline
+WS-018541,P255,1,2026-05-27,Wrong model,46,Offline
+WS-018735,P282,1,2026-05-31,Wrong model,42,Offline
+WS-018796,P240,2,2026-06-02,Changed mind,40,Offline
+WS-018740,P297,1,2026-06-05,Wrong model,42,Offline
+WS-018557,P200,1,2026-06-06,Changed mind,40,Offline
+WS-018726,P053,1,2026-06-11,Defective,2110,Offline
+WS-019016,P023,1,2026-06-16,Defective,807,Offline
+WS-019682,P169,2,2026-06-22,Defective,138,Offline
+WS-019541,P262,1,2026-06-23,Wrong model,42,Offline
+WS-019332,P022,1,2026-06-28,Defective,835,Offline
+WS-019474,P067,1,2026-06-29,Defective,1930,Offline
+WS-019593,P008,1,2026-07-02,Changed mind,40,Offline
+WS-020168,P049,1,2026-07-08,Defective,1337,Offline
+WS-020168,P282,1,2026-07-08,Wrong model,42,Offline
+WS-020021,P270,1,2026-07-09,Wrong model,43,Offline
+WS-020245,P060,1,2026-07-11,Changed mind,40,Offline
+WS-020078,P290,1,2026-07-12,Changed mind,40,Offline
+WS-020216,P248,1,2026-07-20,Changed mind,40,Offline
+WS-020537,P159,2,2026-07-20,Changed mind,40,Offline
+WS-021130,P254,1,2026-07-25,Changed mind,40,Offline
+WS-020538,P018,1,2026-07-25,Changed mind,40,Offline
+WS-021141,P290,1,2026-07-27,Wrong model,56,Offline
+WS-021357,P277,1,2026-07-30,Wrong model,41,Offline
+WS-021133,P280,1,2026-08-08,Wrong model,41,Offline
+WS-021338,P275,1,2026-08-11,Changed mind,40,Offline
+WS-021841,P279,1,2026-08-13,Changed mind,40,Offline
+WS-021572,P256,1,2026-08-14,Wrong model,42,Offline
+WS-021511,P255,1,2026-08-14,Wrong model,46,Offline
+WS-021783,P243,1,2026-08-18,Defective,170,Offline
+WS-021656,P282,1,2026-08-20,Wrong model,42,Offline
+WS-021799,P163,1,2026-08-21,Changed mind,40,Offline
+WS-022028,P281,1,2026-08-30,Wrong model,45,Offline
+WS-022153,P296,1,2026-09-01,Wrong model,50,Offline
+WS-022603,P252,2,2026-09-05,Wrong model,45,Offline
+WS-022874,P275,1,2026-09-08,Wrong model,41,Offline
+WS-022509,P050,1,2026-09-08,Defective,846,Offline
+WS-022835,P042,1,2026-09-10,Changed mind,40,Offline
+WS-023433,P281,1,2026-09-19,Wrong model,45,Offline
+WS-023069,P273,2,2026-09-21,Changed mind,40,Offline
+WS-023294,P278,1,2026-09-26,Wrong model,44,Offline
+WS-023322,P275,3,2026-09-26,Defective,54,Offline
+WS-024170,P194,2,2026-09-27,Changed mind,40,Offline
+WS-023537,P282,3,2026-09-28,Wrong model,47,Offline
+WS-023923,P196,2,2026-09-29,Defective,2198,Offline
+WS-024391,P288,2,2026-09-29,Defective,97,Offline
+WS-024870,P290,2,2026-10-09,Wrong model,73,Offline
+WS-024465,P290,1,2026-10-10,Wrong model,57,Offline
+WS-024968,P018,1,2026-10-12,Defective,2647,Offline
+WS-024503,P271,1,2026-10-15,Wrong model,42,Offline
+WS-024877,P026,1,2026-10-24,Changed mind,40,Offline
+WS-025760,P258,1,2026-10-26,Wrong model,44,Offline
+WS-025203,P290,2,2026-10-27,Changed mind,40,Offline
+WS-025330,P290,3,2026-10-27,Wrong model,90,Offline
+WS-025308,P290,1,2026-10-28,Wrong model,57,Offline
+WS-025082,P257,1,2026-10-29,Wrong model,44,Offline
+WS-025726,P039,1,2026-11-01,Changed mind,40,Offline
+WS-025591,P290,2,2026-11-05,Changed mind,40,Offline
+WS-026289,P271,1,2026-11-08,Changed mind,40,Offline
+WS-026128,P277,1,2026-11-09,Wrong model,41,Offline
+WS-026163,P262,1,2026-11-10,Wrong model,42,Offline
+WS-026079,P299,1,2026-11-10,Changed mind,40,Offline
+WS-026487,P255,1,2026-11-11,Wrong model,46,Offline
+WS-026709,P271,2,2026-11-17,Wrong model,45,Offline
+WS-027151,P262,1,2026-11-27,Wrong model,42,Offline
+WS-027176,P276,3,2026-11-28,Wrong model,47,Offline
+WS-026964,P255,2,2026-11-28,Wrong model,52,Offline
+WS-027504,P079,1,2026-11-30,Defective,2510,Offline
+WS-027688,P206,1,2026-11-30,Changed mind,40,Offline
+WS-027092,P266,3,2026-11-30,Wrong model,47,Offline
+WS-027374,P259,1,2026-11-30,Changed mind,40,Offline
+WS-027295,P237,1,2026-11-30,Changed mind,40,Offline

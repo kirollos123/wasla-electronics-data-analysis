@@ -1,0 +1,723 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": [
+          "\"C:\\Wasla\\Wasla_Deliverables\\data_clean\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "Orders",
+        "columns": [
+          {
+            "name": "OrderID",
+            "dataType": "string",
+            "sourceColumn": "OrderID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CustomerID",
+            "dataType": "string",
+            "sourceColumn": "CustomerID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OrderDate",
+            "dataType": "dateTime",
+            "sourceColumn": "OrderDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Channel",
+            "dataType": "string",
+            "sourceColumn": "Channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "StoreName",
+            "dataType": "string",
+            "sourceColumn": "StoreName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DeliveryCity",
+            "dataType": "string",
+            "sourceColumn": "DeliveryCity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Payment",
+            "dataType": "string",
+            "sourceColumn": "Payment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CouponCode",
+            "dataType": "string",
+            "sourceColumn": "CouponCode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ShippingCost",
+            "dataType": "int64",
+            "sourceColumn": "ShippingCost",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SourceSystem",
+            "dataType": "string",
+            "sourceColumn": "SourceSystem",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "City",
+            "dataType": "string",
+            "sourceColumn": "City",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "HasCoupon",
+            "dataType": "int64",
+            "sourceColumn": "HasCoupon",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Orders",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Orders_All.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Blanks = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {{\"OrderID\", type text}, {\"CustomerID\", type text}, {\"OrderDate\", type date}, {\"Channel\", type text}, {\"StoreName\", type text}, {\"DeliveryCity\", type text}, {\"Payment\", type text}, {\"CouponCode\", type text}, {\"Status\", type text}, {\"ShippingCost\", Int64.Type}, {\"SourceSystem\", type text}}, \"en-US\"),",
+                "    WithStore = Table.NestedJoin(Typed, {\"StoreName\"}, Stores, {\"StoreName\"}, \"S\", JoinKind.LeftOuter),\n    StoreCity = Table.ExpandTableColumn(WithStore, \"S\", {\"City\"}, {\"StoreCity\"}),\n    City = Table.AddColumn(StoreCity, \"City\", each if [DeliveryCity] <> null then [DeliveryCity] else [StoreCity], type text),\n    Coupon = Table.AddColumn(City, \"HasCoupon\", each if [CouponCode] = null then 0 else 1, Int64.Type),\n    Result = Table.RemoveColumns(Coupon, {\"StoreCity\"})",
+                "in",
+                "    Result"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "OrderItems",
+        "columns": [
+          {
+            "name": "OrderID",
+            "dataType": "string",
+            "sourceColumn": "OrderID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProductID",
+            "dataType": "string",
+            "sourceColumn": "ProductID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quantity",
+            "dataType": "int64",
+            "sourceColumn": "Quantity",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UnitPrice",
+            "dataType": "int64",
+            "sourceColumn": "UnitPrice",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Discount",
+            "dataType": "double",
+            "sourceColumn": "Discount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SourceSystem",
+            "dataType": "string",
+            "sourceColumn": "SourceSystem",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProductKey",
+            "dataType": "string",
+            "sourceColumn": "ProductKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "LineNet",
+            "dataType": "double",
+            "sourceColumn": "LineNet",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "LineCost",
+            "dataType": "double",
+            "sourceColumn": "LineCost",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "IsReturned",
+            "dataType": "int64",
+            "sourceColumn": "IsReturned",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "OrderItems",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\OrderItems_All.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Blanks = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {{\"OrderID\", type text}, {\"ProductID\", type text}, {\"Quantity\", Int64.Type}, {\"UnitPrice\", Int64.Type}, {\"Discount\", type number}, {\"SourceSystem\", type text}, {\"ProductKey\", type text}, {\"LineNet\", type number}, {\"LineCost\", type number}, {\"IsReturned\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Returns",
+        "columns": [
+          {
+            "name": "OrderID",
+            "dataType": "string",
+            "sourceColumn": "OrderID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProductID",
+            "dataType": "string",
+            "sourceColumn": "ProductID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quantity",
+            "dataType": "int64",
+            "sourceColumn": "Quantity",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ReturnDate",
+            "dataType": "dateTime",
+            "sourceColumn": "ReturnDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Reason",
+            "dataType": "string",
+            "sourceColumn": "Reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "HandlingCost",
+            "dataType": "int64",
+            "sourceColumn": "HandlingCost",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SourceSystem",
+            "dataType": "string",
+            "sourceColumn": "SourceSystem",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Returns",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Returns_All.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Blanks = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {{\"OrderID\", type text}, {\"ProductID\", type text}, {\"Quantity\", Int64.Type}, {\"ReturnDate\", type date}, {\"Reason\", type text}, {\"HandlingCost\", Int64.Type}, {\"SourceSystem\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Customers",
+        "columns": [
+          {
+            "name": "CustomerID",
+            "dataType": "string",
+            "sourceColumn": "CustomerID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Name",
+            "dataType": "string",
+            "sourceColumn": "Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "City",
+            "dataType": "string",
+            "sourceColumn": "City",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SignUpDate",
+            "dataType": "dateTime",
+            "sourceColumn": "SignUpDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "SignUpSource",
+            "dataType": "string",
+            "sourceColumn": "SignUpSource",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Customers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Customers.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Blanks = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {{\"CustomerID\", type text}, {\"Name\", type text}, {\"City\", type text}, {\"SignUpDate\", type date}, {\"SignUpSource\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Products",
+        "columns": [
+          {
+            "name": "ProductID",
+            "dataType": "string",
+            "sourceColumn": "ProductID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProductName",
+            "dataType": "string",
+            "sourceColumn": "ProductName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Brand",
+            "dataType": "string",
+            "sourceColumn": "Brand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month",
+            "dataType": "dateTime",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "CostPrice",
+            "dataType": "int64",
+            "sourceColumn": "CostPrice",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ProductKey",
+            "dataType": "string",
+            "sourceColumn": "ProductKey",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Products",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Products.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Blanks = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {{\"ProductID\", type text}, {\"ProductName\", type text}, {\"Category\", type text}, {\"Brand\", type text}, {\"Month\", type date}, {\"CostPrice\", Int64.Type}, {\"ProductKey\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Stores",
+        "columns": [
+          {
+            "name": "StoreName",
+            "dataType": "string",
+            "sourceColumn": "StoreName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "City",
+            "dataType": "string",
+            "sourceColumn": "City",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OpenDate",
+            "dataType": "dateTime",
+            "sourceColumn": "OpenDate",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Stores",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\Stores.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Blanks = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {{\"StoreName\", type text}, {\"City\", type text}, {\"OpenDate\", type date}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Date",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "isKey": true,
+            "formatString": "yyyy-mm-dd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthNo",
+            "dataType": "int64",
+            "sourceColumn": "MonthNo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthName",
+            "dataType": "string",
+            "sourceColumn": "MonthName",
+            "summarizeBy": "none",
+            "sortByColumn": "MonthNo"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Dates = List.Dates(#date(2025, 1, 1), Duration.Days(#date(2026, 12, 31) - #date(2025, 1, 1)) + 1, #duration(1, 0, 0, 0)),",
+                "    T = Table.FromList(Dates, Splitter.SplitByNothing(), {\"Date\"}),",
+                "    Typed = Table.TransformColumnTypes(T, {{\"Date\", type date}}),",
+                "    Year = Table.AddColumn(Typed, \"Year\", each Date.Year([Date]), Int64.Type),",
+                "    MonthNo = Table.AddColumn(Year, \"MonthNo\", each Date.Month([Date]), Int64.Type),",
+                "    Month = Table.AddColumn(MonthNo, \"Month\", each Date.ToText([Date], \"yyyy-MM\"), type text),",
+                "    MonthName = Table.AddColumn(Month, \"MonthName\", each Date.ToText([Date], \"MMM\"), type text),",
+                "    Quarter = Table.AddColumn(MonthName, \"Quarter\", each \"Q\" & Text.From(Date.QuarterOfYear([Date])), type text)",
+                "in",
+                "    Quarter"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Value",
+            "dataType": "int64",
+            "sourceColumn": "Value",
+            "isHidden": true,
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Value = Int64.Type], {{1}})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Net Revenue",
+            "expression": "CALCULATE ( SUM ( OrderItems[LineNet] ), OrderItems[IsReturned] = 0, Orders[Status] = \"Completed\", KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Product Cost",
+            "expression": "CALCULATE ( SUM ( OrderItems[LineCost] ), OrderItems[IsReturned] = 0, Orders[Status] = \"Completed\", KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Shipping Cost",
+            "expression": "CALCULATE ( SUM ( Orders[ShippingCost] ), KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Handling Cost",
+            "expression": "CALCULATE ( SUM ( Returns[HandlingCost] ), KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Gross Profit",
+            "expression": "[Net Revenue] - [Product Cost]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Profit",
+            "expression": "[Net Revenue] - [Product Cost] - [Shipping Cost] - [Handling Cost]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Profit Margin %",
+            "expression": "DIVIDE ( [Profit], [Net Revenue] )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Gross Margin %",
+            "expression": "DIVIDE ( [Net Revenue] - [Product Cost], [Net Revenue] )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Net Revenue SPLY",
+            "expression": "CALCULATE ( [Net Revenue], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Revenue Growth %",
+            "expression": "DIVIDE ( [Net Revenue] - [Net Revenue SPLY], [Net Revenue SPLY] )",
+            "formatString": "+0.0%;-0.0%"
+          },
+          {
+            "name": "Online Share %",
+            "expression": "DIVIDE ( CALCULATE ( [Net Revenue], Orders[SourceSystem] = \"Online\" ), CALCULATE ( [Net Revenue], REMOVEFILTERS ( Orders[SourceSystem] ), REMOVEFILTERS ( Orders[Channel] ) ) )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Coupon Orders Share %",
+            "expression": "DIVIDE ( CALCULATE ( COUNTROWS ( Orders ), Orders[HasCoupon] = 1, Orders[SourceSystem] = \"Online\", KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) ), CALCULATE ( COUNTROWS ( Orders ), Orders[SourceSystem] = \"Online\", KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) ) )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Return Rate %",
+            "expression": "DIVIDE ( CALCULATE ( COUNTROWS ( OrderItems ), OrderItems[IsReturned] = 1, Orders[Status] = \"Completed\", KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) ), CALCULATE ( COUNTROWS ( OrderItems ), Orders[Status] = \"Completed\", KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) ) )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Orders",
+            "expression": "CALCULATE ( COUNTROWS ( Orders ), KEEPFILTERS ( 'Date'[MonthNo] <= 11 ) )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Shipping per Order",
+            "expression": "DIVIDE ( [Shipping Cost], [Orders] )",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Store Profit",
+            "expression": "CALCULATE ( [Profit], Orders[SourceSystem] = \"Offline\" )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Repeat Customer Rate",
+            "expression": "VAR c = ADDCOLUMNS ( VALUES ( Orders[CustomerID] ), \"@done\", CALCULATE ( COUNTROWS ( Orders ), Orders[Status] = \"Completed\" ) ) RETURN DIVIDE ( COUNTROWS ( FILTER ( c, [@done] >= 2 ) ), COUNTROWS ( c ) )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Net Revenue 2025",
+            "expression": "CALCULATE ( [Net Revenue], 'Date'[Year] = 2025 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Net Revenue 2026",
+            "expression": "CALCULATE ( [Net Revenue], 'Date'[Year] = 2026 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Profit 2025",
+            "expression": "CALCULATE ( [Profit], 'Date'[Year] = 2025 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Profit 2026",
+            "expression": "CALCULATE ( [Profit], 'Date'[Year] = 2026 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Profit Margin 2025",
+            "expression": "CALCULATE ( [Profit Margin %], 'Date'[Year] = 2025 )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Profit Margin 2026",
+            "expression": "CALCULATE ( [Profit Margin %], 'Date'[Year] = 2026 )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Revenue Growth 2026 vs 2025",
+            "expression": "DIVIDE ( [Net Revenue 2026], [Net Revenue 2025] ) - 1",
+            "formatString": "+0.0%;-0.0%"
+          },
+          {
+            "name": "Profit Growth 2026 vs 2025",
+            "expression": "DIVIDE ( [Profit 2026], [Profit 2025] ) - 1",
+            "formatString": "+0.0%;-0.0%"
+          },
+          {
+            "name": "Online Share 2026",
+            "expression": "CALCULATE ( [Online Share %], 'Date'[Year] = 2026 )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Coupon Orders Share 2026",
+            "expression": "CALCULATE ( [Coupon Orders Share %], 'Date'[Year] = 2026 )",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Return Rate 2026",
+            "expression": "CALCULATE ( [Return Rate %], 'Date'[Year] = 2026 )",
+            "formatString": "0.0%"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Customers_Orders",
+        "fromTable": "Orders",
+        "fromColumn": "CustomerID",
+        "toTable": "Customers",
+        "toColumn": "CustomerID"
+      },
+      {
+        "name": "Stores_Orders",
+        "fromTable": "Orders",
+        "fromColumn": "StoreName",
+        "toTable": "Stores",
+        "toColumn": "StoreName"
+      },
+      {
+        "name": "Orders_OrderItems",
+        "fromTable": "OrderItems",
+        "fromColumn": "OrderID",
+        "toTable": "Orders",
+        "toColumn": "OrderID"
+      },
+      {
+        "name": "Orders_Returns",
+        "fromTable": "Returns",
+        "fromColumn": "OrderID",
+        "toTable": "Orders",
+        "toColumn": "OrderID"
+      },
+      {
+        "name": "Products_OrderItems",
+        "fromTable": "OrderItems",
+        "fromColumn": "ProductKey",
+        "toTable": "Products",
+        "toColumn": "ProductKey"
+      },
+      {
+        "name": "Date_Orders",
+        "fromTable": "Orders",
+        "fromColumn": "OrderDate",
+        "toTable": "Date",
+        "toColumn": "Date"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"Stores\", \"Orders\", \"OrderItems\", \"Returns\", \"Customers\", \"Products\", \"Date\", \"_Measures\"]"
+      }
+    ]
+  }
+}

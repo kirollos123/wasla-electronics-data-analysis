@@ -1,0 +1,373 @@
+{
+ "bridge": {
+  "start": 12.383258997917054,
+  "end": 9.486567008826082,
+  "Bigger discounts": -1.3503304838366592,
+  "Cost rose": -0.9338457321247384,
+  "Return": -0.40483205943351924,
+  "Shipping": -0.20768371369603464,
+  "disc25": 0.027669822442479397,
+  "disc26": 0.04245488611721859,
+  "costlist25": 0.8412545974855306,
+  "costlist26": 0.8503346613508124
+ },
+ "channel": [
+  {
+   "Year": 2025,
+   "Channel": "App",
+   "NetRevenue": 9204511.0,
+   "ProductCost": 8044206,
+   "Shipping": 116620,
+   "Handling": 65787,
+   "GrossProfit": 1160305.0,
+   "Profit": 977898.0,
+   "GrossMargin": 0.1261,
+   "ProfitMargin": 0.1062,
+   "RevShare": 0.1486
+  },
+  {
+   "Year": 2025,
+   "Channel": "Store",
+   "NetRevenue": 36487979.5,
+   "ProductCost": 31325080,
+   "Shipping": 0,
+   "Handling": 170544,
+   "GrossProfit": 5162899.5,
+   "Profit": 4992355.5,
+   "GrossMargin": 0.1415,
+   "ProfitMargin": 0.1368,
+   "RevShare": 0.5891
+  },
+  {
+   "Year": 2025,
+   "Channel": "Website",
+   "NetRevenue": 16248150.5,
+   "ProductCost": 14221408,
+   "Shipping": 203895,
+   "Handling": 122831,
+   "GrossProfit": 2026742.5,
+   "Profit": 1700016.5,
+   "GrossMargin": 0.1247,
+   "ProfitMargin": 0.1046,
+   "RevShare": 0.2623
+  },
+  {
+   "Year": 2026,
+   "Channel": "App",
+   "NetRevenue": 19060565.5,
+   "ProductCost": 17087993,
+   "Shipping": 271115,
+   "Handling": 234302,
+   "GrossProfit": 1972572.5,
+   "Profit": 1467155.5,
+   "GrossMargin": 0.1035,
+   "ProfitMargin": 0.077,
+   "RevShare": 0.2354
+  },
+  {
+   "Year": 2026,
+   "Channel": "Store",
+   "NetRevenue": 39907152.4,
+   "ProductCost": 35064909,
+   "Shipping": 0,
+   "Handling": 278858,
+   "GrossProfit": 4842243.4,
+   "Profit": 4563385.4,
+   "GrossMargin": 0.1213,
+   "ProfitMargin": 0.1144,
+   "RevShare": 0.4929
+  },
+  {
+   "Year": 2026,
+   "Channel": "Website",
+   "NetRevenue": 21999539.2,
+   "ProductCost": 19748948,
+   "Shipping": 316010,
+   "Handling": 284109,
+   "GrossProfit": 2250591.2,
+   "Profit": 1650472.2,
+   "GrossMargin": 0.1023,
+   "ProfitMargin": 0.075,
+   "RevShare": 0.2717
+  }
+ ],
+ "index_end": {
+  "cost": 1.0566802305853178,
+  "price": 1.0424093376362447
+ },
+ "payment": {
+  "2025_Card": {
+   "margin": 0.1445131777235754,
+   "share": 0.36808994275664664,
+   "disc": 0.01048434767135535,
+   "discEGP": 241573.0
+  },
+  "2025_Cash": {
+   "margin": 0.1403690852028884,
+   "share": 0.23656189641305134,
+   "disc": 0.01480565454178713,
+   "discEGP": 220204.5
+  },
+  "2025_Wallet": {
+   "margin": 0.14175317882428523,
+   "share": 0.14298616961358213,
+   "disc": 0.011197450024841045,
+   "discEGP": 100295.0
+  },
+  "2025_Installments": {
+   "margin": 0.0680134972646675,
+   "share": 0.25236199121671987,
+   "disc": 0.0713274081291346,
+   "discEGP": 1200586.5
+  },
+  "2026_Card": {
+   "margin": 0.1313145562649547,
+   "share": 0.30497100043172887,
+   "disc": 0.013776663897498162,
+   "discEGP": 344934.6
+  },
+  "2026_Cash": {
+   "margin": 0.12327258248290546,
+   "share": 0.19719968382132586,
+   "disc": 0.022447463351080242,
+   "discEGP": 366642.5
+  },
+  "2026_Wallet": {
+   "margin": 0.1333583319183982,
+   "share": 0.09083033269753683,
+   "disc": 0.017962437239611155,
+   "discEGP": 134517.1
+  },
+  "2026_Installments": {
+   "margin": 0.045199726076593054,
+   "share": 0.4069989830494085,
+   "disc": 0.07686195001535127,
+   "discEGP": 2743768.6999999997
+  }
+ },
+ "coupon": [
+  {
+   "Year": 2025,
+   "Code": "EID15",
+   "Orders": 91,
+   "Rev": 271477.0,
+   "Cost": 253101.0,
+   "Ship": 6340,
+   "Handling": 7806.0,
+   "Profit": 4230.0,
+   "DiscountEGP": 38623.0,
+   "GrossSales": 310100.0,
+   "Margin": 0.0156,
+   "GrossMargin": 0.0677,
+   "DiscountRate": 0.1246,
+   "OrderShare": 0.0195
+  },
+  {
+   "Year": 2025,
+   "Code": "None",
+   "Orders": 3552,
+   "Rev": 19281721.0,
+   "Cost": 16576594.0,
+   "Ship": 245320,
+   "Handling": 138107.0,
+   "Profit": 2321700.0,
+   "DiscountEGP": 383729.0,
+   "GrossSales": 19665450.0,
+   "Margin": 0.1204,
+   "GrossMargin": 0.1403,
+   "DiscountRate": 0.0195,
+   "OrderShare": 0.7593
+  },
+  {
+   "Year": 2025,
+   "Code": "WELCOME10",
+   "Orders": 1035,
+   "Rev": 5899463.5,
+   "Cost": 5435919.0,
+   "Ship": 68855,
+   "Handling": 42705.0,
+   "Profit": 351984.5,
+   "DiscountEGP": 529586.5,
+   "GrossSales": 6429050.0,
+   "Margin": 0.0597,
+   "GrossMargin": 0.0786,
+   "DiscountRate": 0.0824,
+   "OrderShare": 0.2212
+  },
+  {
+   "Year": 2026,
+   "Code": "EID15",
+   "Orders": 227,
+   "Rev": 1054024.5,
+   "Cost": 1024865.0,
+   "Ship": 15940,
+   "Handling": 17685.0,
+   "Profit": -4465.5,
+   "DiscountEGP": 142685.5,
+   "GrossSales": 1196710.0,
+   "Margin": -0.0042,
+   "GrossMargin": 0.0277,
+   "DiscountRate": 0.1192,
+   "OrderShare": 0.0274
+  },
+  {
+   "Year": 2026,
+   "Code": "None",
+   "Orders": 5722,
+   "Rev": 27113567.2,
+   "Cost": 23635481.0,
+   "Ship": 406715,
+   "Handling": 321625.0,
+   "Profit": 2749746.2,
+   "DiscountEGP": 849012.8,
+   "GrossSales": 27962580.0,
+   "Margin": 0.1014,
+   "GrossMargin": 0.1283,
+   "DiscountRate": 0.0304,
+   "OrderShare": 0.691
+  },
+  {
+   "Year": 2026,
+   "Code": "WELCOME10",
+   "Orders": 2332,
+   "Rev": 12892513.0,
+   "Cost": 12176595.0,
+   "Ship": 164470,
+   "Handling": 179101.0,
+   "Profit": 372347.0,
+   "DiscountEGP": 1301467.0,
+   "GrossSales": 14193980.0,
+   "Margin": 0.0289,
+   "GrossMargin": 0.0555,
+   "DiscountRate": 0.0917,
+   "OrderShare": 0.2816
+  }
+ ],
+ "stores": {
+  "annual26": {
+   "Sidi Gaber": 460230.0,
+   "6th October": 461923.0,
+   "Dokki": 482703.0,
+   "New Cairo": 545973.0,
+   "Smouha": 644531.0,
+   "Maadi": 716767.0,
+   "Nasr City": 765982.0,
+   "Mansoura Downtown": 900129.0
+  },
+  "annual25": {
+   "Sidi Gaber": 588249.0,
+   "6th October": 394681.0,
+   "Dokki": 470095.0,
+   "New Cairo": 656551.0,
+   "Smouha": 751103.0,
+   "Maadi": 804676.0,
+   "Nasr City": 787750.0,
+   "Mansoura Downtown": 993100.0
+  },
+  "margin26": 0.1143500632232532,
+  "margin25": 0.13682192240872093,
+  "best_margin26": 0.12069793975884971
+ },
+ "new_store": {
+  "assiut_rev": 5872917.490909091,
+  "assiut_margin": 0.07607729436330149,
+  "cairo_avg_rev": 6006489.054545454,
+  "breakeven_rev": 7870568.451220446,
+  "scenarios": [
+   [
+    "Assiut \u00b7 cautious",
+    2936458.7454545456,
+    112386.40683156559,
+    -787613.5931684345
+   ],
+   [
+    "Assiut \u00b7 base",
+    7341146.863636364,
+    392664.9352607322,
+    -507335.0647392678
+   ],
+   [
+    "Assiut \u00b7 optimistic",
+    11745834.981818182,
+    970902.4103256076,
+    70902.41032560763
+   ],
+   [
+    "4th Cairo \u00b7 cautious",
+    4204542.338181817,
+    288473.8093175614,
+    -611526.1906824387
+   ],
+   [
+    "4th Cairo \u00b7 base",
+    5105515.696363635,
+    437862.03199986997,
+    -462137.96800013003
+   ],
+   [
+    "4th Cairo \u00b7 optimistic",
+    6006489.054545454,
+    652473.7686609456,
+    -247526.23133905442
+   ]
+  ]
+ },
+ "headline": {
+  "2025": {
+   "NetRevenue": 61940641.0,
+   "ProductCost": 53590694.0,
+   "Shipping": 320515.0,
+   "Handling": 359162.0,
+   "GrossProfit": 8349947.0,
+   "Profit": 7670270.0,
+   "GrossMargin": 0.1348056278590982,
+   "ProfitMargin": 0.12383258997917054
+  },
+  "2026": {
+   "NetRevenue": 80967257.1,
+   "ProductCost": 71901850.0,
+   "Shipping": 587125.0,
+   "Handling": 797269.0,
+   "GrossProfit": 9065407.099999994,
+   "Profit": 7681013.099999994,
+   "GrossMargin": 0.11196386569948402,
+   "ProfitMargin": 0.09486567008826083
+  }
+ },
+ "res": {
+  "headline": {
+   "2025": {
+    "NetRevenue": 61940641.0,
+    "ProductCost": 53590694,
+    "Shipping": 320515,
+    "Handling": 359162,
+    "GrossProfit": 8349947.0,
+    "Profit": 7670270.0,
+    "GrossMargin": 0.1348,
+    "ProfitMargin": 0.1238
+   },
+   "2026": {
+    "NetRevenue": 80967257.1,
+    "ProductCost": 71901850,
+    "Shipping": 587125,
+    "Handling": 797269,
+    "GrossProfit": 9065407.1,
+    "Profit": 7681013.1,
+    "GrossMargin": 0.112,
+    "ProfitMargin": 0.0949
+   }
+  },
+  "gm_bridge": {
+   "gm2025": 0.1348056278590982,
+   "gm2026": 0.11196386569948413,
+   "mix_effect": 0.0003991228544461679,
+   "rate_effect": -0.023240885014060228
+  },
+  "products_with_price_change": 275,
+  "customers_any_order": 19170,
+  "customers_completed": 18856,
+  "repeat_rate": 0.2618153364632238,
+  "median_recency": 292.0,
+  "champions": 649
+ }
+}
